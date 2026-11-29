@@ -1,10 +1,50 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "apod": {
     "error": "500 Server Error: Internal Server Error for url: https://api.nasa.gov/planetary/apod?api_key=yfd7roIVefAGFw0bhPilw6Wnby8oweeCEga8asPl"
   },
   "events": {
     "events": [
+      {
+        "id": "us6000ue8i",
+        "title": "M5.4 Earthquake - 170 km NW of Tobelo, Indonesia",
+        "category": "Earthquake",
+        "date": "2026-11-29T01:30:50.463000Z",
+        "coordinates": [
+          126.851,
+          2.734
+        ]
+      },
+      {
+        "id": "us6000ue77",
+        "title": "M5.1 Earthquake - 191 km NW of Tobelo, Indonesia",
+        "category": "Earthquake",
+        "date": "2026-11-28T21:14:25.196000Z",
+        "coordinates": [
+          126.6526,
+          2.7907
+        ]
+      },
+      {
+        "id": "us6000ue76",
+        "title": "M5.0 Earthquake - 174 km NW of Tobelo, Indonesia",
+        "category": "Earthquake",
+        "date": "2026-11-28T21:12:46.768000Z",
+        "coordinates": [
+          126.934,
+          2.8818
+        ]
+      },
+      {
+        "id": "us6000ue72",
+        "title": "M5.2 Earthquake - 171 km NW of Tobelo, Indonesia",
+        "category": "Earthquake",
+        "date": "2026-11-28T21:03:26.866000Z",
+        "coordinates": [
+          126.9632,
+          2.8645
+        ]
+      },
       {
         "id": "us6000ue6n",
         "title": "M5.1 Earthquake - 53 km SSW of Watson Lake, Canada",
@@ -114,99 +154,11 @@
           141.2639,
           28.3661
         ]
-      },
-      {
-        "id": "us6000udq5",
-        "title": "M5.7 Earthquake - Revilla Gigedo Islands region",
-        "category": "Earthquake",
-        "date": "2026-11-26T15:26:44.294000Z",
-        "coordinates": [
-          -109.2958,
-          19.8135
-        ]
-      },
-      {
-        "id": "us6000udmc",
-        "title": "M5.2 Earthquake - 265 km WNW of Houma, Tonga",
-        "category": "Earthquake",
-        "date": "2026-11-26T09:22:45.352000Z",
-        "coordinates": [
-          -177.7629,
-          -20.5363
-        ]
-      },
-      {
-        "id": "us6000udm8",
-        "title": "M5.5 Earthquake - 204 km S of Taliwang, Indonesia",
-        "category": "Earthquake",
-        "date": "2026-11-26T09:08:40.640000Z",
-        "coordinates": [
-          117.1955,
-          -10.5618
-        ]
-      },
-      {
-        "id": "us6000udjz",
-        "title": "M5.0 Earthquake - 184 km N of Hicks Bay, New Zealand",
-        "category": "Earthquake",
-        "date": "2026-11-26T02:09:17.972000Z",
-        "coordinates": [
-          178.26,
-          -35.934
-        ]
       }
     ]
   },
   "asteroids": {
     "asteroids": [
-      {
-        "name": "217628 Lugh (1990 HA)",
-        "hazardous": true,
-        "diameter_m": 2742,
-        "close_approach_date": "2026-11-28",
-        "miss_distance_km": 10586568,
-        "velocity_kmh": 63754
-      },
-      {
-        "name": "(2011 UE305)",
-        "hazardous": true,
-        "diameter_m": 337,
-        "close_approach_date": "2026-11-28",
-        "miss_distance_km": 22973338,
-        "velocity_kmh": 71797
-      },
-      {
-        "name": "(2005 JQ81)",
-        "hazardous": false,
-        "diameter_m": 565,
-        "close_approach_date": "2026-11-28",
-        "miss_distance_km": 33956055,
-        "velocity_kmh": 79193
-      },
-      {
-        "name": "(2015 FU284)",
-        "hazardous": false,
-        "diameter_m": 13,
-        "close_approach_date": "2026-11-28",
-        "miss_distance_km": 47173474,
-        "velocity_kmh": 95059
-      },
-      {
-        "name": "(2016 CN248)",
-        "hazardous": false,
-        "diameter_m": 21,
-        "close_approach_date": "2026-11-28",
-        "miss_distance_km": 66246803,
-        "velocity_kmh": 40022
-      },
-      {
-        "name": "(2008 WK60)",
-        "hazardous": false,
-        "diameter_m": 197,
-        "close_approach_date": "2026-11-28",
-        "miss_distance_km": 72250447,
-        "velocity_kmh": 84099
-      },
       {
         "name": "(2019 WU1)",
         "hazardous": false,
@@ -238,158 +190,206 @@
         "close_approach_date": "2026-11-29",
         "miss_distance_km": 48520536,
         "velocity_kmh": 9715
+      },
+      {
+        "name": "(2018 PN22)",
+        "hazardous": false,
+        "diameter_m": 19,
+        "close_approach_date": "2026-11-29",
+        "miss_distance_km": 64692880,
+        "velocity_kmh": 50998
+      },
+      {
+        "name": "(2014 WZ365)",
+        "hazardous": false,
+        "diameter_m": 38,
+        "close_approach_date": "2026-11-29",
+        "miss_distance_km": 68783501,
+        "velocity_kmh": 94455
+      },
+      {
+        "name": "(2016 VR)",
+        "hazardous": false,
+        "diameter_m": 33,
+        "close_approach_date": "2026-11-30",
+        "miss_distance_km": 17697438,
+        "velocity_kmh": 22252
+      },
+      {
+        "name": "(2019 VH5)",
+        "hazardous": false,
+        "diameter_m": 134,
+        "close_approach_date": "2026-11-30",
+        "miss_distance_km": 19458525,
+        "velocity_kmh": 53776
+      },
+      {
+        "name": "504680 (2009 EO2)",
+        "hazardous": true,
+        "diameter_m": 658,
+        "close_approach_date": "2026-11-30",
+        "miss_distance_km": 22046930,
+        "velocity_kmh": 55647
+      },
+      {
+        "name": "(2016 WU7)",
+        "hazardous": false,
+        "diameter_m": 54,
+        "close_approach_date": "2026-11-30",
+        "miss_distance_km": 27683932,
+        "velocity_kmh": 45279
       }
     ]
   },
   "weather": {
-    "city": "City of Zagreb",
-    "temp_c": 2.6,
-    "feels_c": -1.2,
-    "humidity": 77,
+    "city": "Zagreb",
+    "temp_c": 3.1,
+    "feels_c": -0.5,
+    "humidity": 79,
     "condition": "Clouds",
     "description": "overcast clouds",
     "icon": "04n",
     "wind_kmh": 14.8
   },
   "forecast_today": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "city": "Zagreb",
-    "temp_min_c": 2.6,
-    "temp_max_c": 2.6,
-    "humidity": 77,
+    "temp_min_c": 1.8,
+    "temp_max_c": 3.1,
+    "humidity": 88,
     "condition": "Clouds",
     "description": "clouds",
     "icon": "04n",
-    "wind_kmh": 12.0,
-    "samples": 2
+    "wind_kmh": 8.2,
+    "samples": 8
   },
   "forecast": {
-    "date": "2026-11-29",
-    "city": "Zagreb",
-    "temp_min_c": 0.7,
-    "temp_max_c": 2.5,
-    "humidity": 90,
-    "condition": "Clouds",
-    "description": "overcast clouds",
-    "icon": "04d",
-    "wind_kmh": 8.3
-  },
-  "forecast_day_after": {
     "date": "2026-11-30",
     "city": "Zagreb",
-    "temp_min_c": -4.3,
-    "temp_max_c": 0.3,
-    "humidity": 91,
+    "temp_min_c": -4.7,
+    "temp_max_c": 2,
+    "humidity": 92,
     "condition": "Clouds",
     "description": "overcast clouds",
     "icon": "04d",
     "wind_kmh": 7.2
   },
+  "forecast_day_after": {
+    "date": "2026-12-01",
+    "city": "Zagreb",
+    "temp_min_c": -6.2,
+    "temp_max_c": -0.7,
+    "humidity": 92,
+    "condition": "Clouds",
+    "description": "clear sky",
+    "icon": "01d",
+    "wind_kmh": 4.2
+  },
   "uv": {
     "uv": 0.0,
     "band": "low",
     "daily_max": 1.0,
-    "peak_time": "2026-11-28T12:00",
+    "peak_time": "2026-11-29T11:00",
     "safe_minutes": null,
     "skin_type": 2,
     "hourly": [
       {
-        "time": "2026-11-28T00:00",
+        "time": "2026-11-29T00:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-28T01:00",
+        "time": "2026-11-29T01:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-28T02:00",
+        "time": "2026-11-29T02:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-28T03:00",
+        "time": "2026-11-29T03:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-28T04:00",
+        "time": "2026-11-29T04:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-28T05:00",
+        "time": "2026-11-29T05:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-28T06:00",
+        "time": "2026-11-29T06:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-28T07:00",
+        "time": "2026-11-29T07:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-28T08:00",
+        "time": "2026-11-29T08:00",
         "uv": 0.1
       },
       {
-        "time": "2026-11-28T09:00",
-        "uv": 0.2
+        "time": "2026-11-29T09:00",
+        "uv": 0.3
       },
       {
-        "time": "2026-11-28T10:00",
+        "time": "2026-11-29T10:00",
         "uv": 0.5
       },
       {
-        "time": "2026-11-28T11:00",
-        "uv": 0.8
-      },
-      {
-        "time": "2026-11-28T12:00",
+        "time": "2026-11-29T11:00",
         "uv": 1.0
       },
       {
-        "time": "2026-11-28T13:00",
-        "uv": 0.9
+        "time": "2026-11-29T12:00",
+        "uv": 0.8
       },
       {
-        "time": "2026-11-28T14:00",
+        "time": "2026-11-29T13:00",
+        "uv": 0.8
+      },
+      {
+        "time": "2026-11-29T14:00",
         "uv": 0.7
       },
       {
-        "time": "2026-11-28T15:00",
+        "time": "2026-11-29T15:00",
         "uv": 0.4
       },
       {
-        "time": "2026-11-28T16:00",
-        "uv": 0.1
+        "time": "2026-11-29T16:00",
+        "uv": 0.2
       },
       {
-        "time": "2026-11-28T17:00",
+        "time": "2026-11-29T17:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-28T18:00",
+        "time": "2026-11-29T18:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-28T19:00",
+        "time": "2026-11-29T19:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-28T20:00",
+        "time": "2026-11-29T20:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-28T21:00",
+        "time": "2026-11-29T21:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-28T22:00",
+        "time": "2026-11-29T22:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-28T23:00",
+        "time": "2026-11-29T23:00",
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-11-28T21:44:04+01:00"
+    "fetched_at": "2026-11-29T02:51:02+01:00"
   }
 }
