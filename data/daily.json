@@ -1,10 +1,135 @@
 {
   "generated": "2026-11-30",
   "apod": {
-    "error": "500 Server Error: Internal Server Error for url: https://api.nasa.gov/planetary/apod?api_key=yfd7roIVefAGFw0bhPilw6Wnby8oweeCEga8asPl"
+    "title": "NASA Science",
+    "date": "2026-11-30",
+    "explanation": "Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster, which is far in the distance. The technical term for the event is a conjunction, and the Moon is famous for its passings near all planets and several well-known bright stars. The Moon's tilted and precessing orbit makes occultations -- when it passes directly in front of part of the Seven Sisters star cluster -- bunchy, with the current epoch starting in 2023 and continuing monthly until 2029. After that, though, the next occultation won't occur until 2042. Taken from Dhaka, Bangladesh, last week, the featured image is a composite where previous exposures of the Pleiades taken nearby were digitally added to bring up the star cluster's iconic blue glow. The full Moon captured, known in some cultures as a Beaver Moon, was slightly closer than usual, causing its larger-than-usual appearance known as a supermoon.Tomorrow's picture: open space\t\t\t\t\t\t",
+    "media_type": "image",
+    "url": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
+    "hdurl": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png"
   },
   "events": {
     "events": [
+      {
+        "id": "us6000uehk",
+        "title": "M5.3 Earthquake - northern Mid-Atlantic Ridge",
+        "category": "Earthquake",
+        "date": "2026-11-30T10:33:59.363000Z",
+        "coordinates": [
+          -46.3452,
+          23.8036
+        ]
+      },
+      {
+        "id": "us6000uehf",
+        "title": "M5.0 Earthquake - 63 km NNE of Isangel, Vanuatu",
+        "category": "Earthquake",
+        "date": "2026-11-30T10:32:20.269000Z",
+        "coordinates": [
+          169.5922,
+          -19.0523
+        ]
+      },
+      {
+        "id": "us6000uegc",
+        "title": "M5.2 Earthquake - Kermadec Islands region",
+        "category": "Earthquake",
+        "date": "2026-11-30T07:12:25.239000Z",
+        "coordinates": [
+          -178.1296,
+          -28.1181
+        ]
+      },
+      {
+        "id": "us6000ueg6",
+        "title": "M5.4 Earthquake - 287 km ESE of Attu Station, Alaska",
+        "category": "Earthquake",
+        "date": "2026-11-30T06:52:54.844000Z",
+        "coordinates": [
+          177.278,
+          52.178
+        ]
+      },
+      {
+        "id": "us6000uefc",
+        "title": "M5.3 Earthquake - 281 km ESE of Attu Station, Alaska",
+        "category": "Earthquake",
+        "date": "2026-11-30T05:21:59.417000Z",
+        "coordinates": [
+          176.7996,
+          51.6339
+        ]
+      },
+      {
+        "id": "us6000uef8",
+        "title": "M5.0 Earthquake - Rat Islands, Aleutian Islands, Alaska",
+        "category": "Earthquake",
+        "date": "2026-11-30T05:18:25.936000Z",
+        "coordinates": [
+          177.2714,
+          51.7009
+        ]
+      },
+      {
+        "id": "us6000ueee",
+        "title": "M5.6 Earthquake - 287 km ESE of Attu Station, Alaska",
+        "category": "Earthquake",
+        "date": "2026-11-30T03:35:07.213000Z",
+        "coordinates": [
+          177.0082,
+          51.7667
+        ]
+      },
+      {
+        "id": "us6000ueea",
+        "title": "M5.4 Earthquake - 284 km ESE of Attu Station, Alaska",
+        "category": "Earthquake",
+        "date": "2026-11-30T03:18:11.468000Z",
+        "coordinates": [
+          176.7658,
+          51.5397
+        ]
+      },
+      {
+        "id": "us6000uee7",
+        "title": "M6.0 Earthquake - 287 km ESE of Attu Station, Alaska",
+        "category": "Earthquake",
+        "date": "2026-11-30T03:12:50.907000Z",
+        "coordinates": [
+          177.1265,
+          51.9239
+        ]
+      },
+      {
+        "id": "us6000uee5",
+        "title": "M7.4 Earthquake - 295 km ESE of Attu Station, Alaska",
+        "category": "Earthquake",
+        "date": "2026-11-30T03:07:41.480000Z",
+        "coordinates": [
+          177.1494,
+          51.7693
+        ]
+      },
+      {
+        "id": "us6000uee1",
+        "title": "M5.1 Earthquake - 78 km NNW of Thang, India",
+        "category": "Earthquake",
+        "date": "2026-11-30T02:48:30.339000Z",
+        "coordinates": [
+          76.535,
+          35.598
+        ]
+      },
+      {
+        "id": "us6000ued7",
+        "title": "M5.0 Earthquake - 104 km ENE of Georgetown, Saint Helena",
+        "category": "Earthquake",
+        "date": "2026-11-29T21:48:19.702000Z",
+        "coordinates": [
+          -13.5129,
+          -7.6218
+        ]
+      },
       {
         "id": "us6000uecw",
         "title": "M5.2 Earthquake - 173 km NW of Sola, Vanuatu",
@@ -33,126 +158,6 @@
         "coordinates": [
           127.3433,
           26.3381
-        ]
-      },
-      {
-        "id": "us6000ue96",
-        "title": "M5.1 Earthquake - 78 km SSW of Lakatoro, Vanuatu",
-        "category": "Earthquake",
-        "date": "2026-11-29T04:14:10.013000Z",
-        "coordinates": [
-          167.1811,
-          -16.7684
-        ]
-      },
-      {
-        "id": "us6000ue8s",
-        "title": "M5.1 Earthquake - 182 km N of Hicks Bay, New Zealand",
-        "category": "Earthquake",
-        "date": "2026-11-29T02:27:59.301000Z",
-        "coordinates": [
-          178.4101,
-          -35.9585
-        ]
-      },
-      {
-        "id": "us6000ue8i",
-        "title": "M5.4 Earthquake - 170 km NW of Tobelo, Indonesia",
-        "category": "Earthquake",
-        "date": "2026-11-29T01:30:50.463000Z",
-        "coordinates": [
-          126.851,
-          2.734
-        ]
-      },
-      {
-        "id": "us6000ue77",
-        "title": "M5.1 Earthquake - 191 km NW of Tobelo, Indonesia",
-        "category": "Earthquake",
-        "date": "2026-11-28T21:14:25.196000Z",
-        "coordinates": [
-          126.6526,
-          2.7907
-        ]
-      },
-      {
-        "id": "us6000ue76",
-        "title": "M5.0 Earthquake - 174 km NW of Tobelo, Indonesia",
-        "category": "Earthquake",
-        "date": "2026-11-28T21:12:46.768000Z",
-        "coordinates": [
-          126.934,
-          2.8818
-        ]
-      },
-      {
-        "id": "us6000ue72",
-        "title": "M5.2 Earthquake - 171 km NW of Tobelo, Indonesia",
-        "category": "Earthquake",
-        "date": "2026-11-28T21:03:26.866000Z",
-        "coordinates": [
-          126.9632,
-          2.8645
-        ]
-      },
-      {
-        "id": "us6000ue6n",
-        "title": "M5.1 Earthquake - 53 km SSW of Watson Lake, Canada",
-        "category": "Earthquake",
-        "date": "2026-11-28T20:13:33.040000Z",
-        "coordinates": [
-          -129.1415,
-          59.632
-        ]
-      },
-      {
-        "id": "us6000ue52",
-        "title": "M5.2 Earthquake - 169 km N of Hicks Bay, New Zealand",
-        "category": "Earthquake",
-        "date": "2026-11-28T17:38:14.430000Z",
-        "coordinates": [
-          178.3801,
-          -36.0716
-        ]
-      },
-      {
-        "id": "ci41581136",
-        "title": "M5.0 Earthquake - 5 km SW of Manhattan Beach, CA",
-        "category": "Earthquake",
-        "date": "2026-11-28T17:30:29.730000Z",
-        "coordinates": [
-          -118.45983,
-          33.85717
-        ]
-      },
-      {
-        "id": "us6000ue4w",
-        "title": "M5.5 Earthquake - 189 km N of Hicks Bay, New Zealand",
-        "category": "Earthquake",
-        "date": "2026-11-28T17:10:04.081000Z",
-        "coordinates": [
-          178.3801,
-          -35.8894
-        ]
-      },
-      {
-        "id": "us6000ue3p",
-        "title": "M6.7 Earthquake - 62 km NNW of Yelizovo, Russia",
-        "category": "Earthquake",
-        "date": "2026-11-28T13:15:07.475000Z",
-        "coordinates": [
-          157.9928,
-          53.7048
-        ]
-      },
-      {
-        "id": "us6000ue1h",
-        "title": "M5.2 Earthquake - 93 km W of San Antonio de los Cobres, Argentina",
-        "category": "Earthquake",
-        "date": "2026-11-28T02:25:05.520000Z",
-        "coordinates": [
-          -67.2363,
-          -24.299
         ]
       }
     ]
@@ -242,55 +247,55 @@
     ]
   },
   "weather": {
-    "city": "City of Zagreb",
-    "temp_c": 0.5,
-    "feels_c": -3.0,
-    "humidity": 77,
-    "condition": "Clear",
-    "description": "clear sky",
-    "icon": "01n",
-    "wind_kmh": 11.1
+    "city": "Donji grad",
+    "temp_c": -0.2,
+    "feels_c": -2.8,
+    "humidity": 72,
+    "condition": "Clouds",
+    "description": "broken clouds",
+    "icon": "04d",
+    "wind_kmh": 7.4
   },
   "forecast_today": {
     "date": "2026-11-30",
     "city": "Zagreb",
-    "temp_min_c": -0.8,
-    "temp_max_c": 2.3,
-    "humidity": 87,
+    "temp_min_c": -1.8,
+    "temp_max_c": 0.1,
+    "humidity": 81,
     "condition": "Clouds",
     "description": "clouds",
-    "icon": "01n",
-    "wind_kmh": 8.1,
-    "samples": 8
+    "icon": "04d",
+    "wind_kmh": 7.7,
+    "samples": 5
   },
   "forecast": {
     "date": "2026-12-01",
     "city": "Zagreb",
-    "temp_min_c": -4.1,
-    "temp_max_c": 1.5,
-    "humidity": 90,
+    "temp_min_c": -3.4,
+    "temp_max_c": 1.4,
+    "humidity": 92,
     "condition": "Clouds",
     "description": "few clouds",
     "icon": "02d",
-    "wind_kmh": 4.7
+    "wind_kmh": 4.4
   },
   "forecast_day_after": {
     "date": "2026-12-02",
     "city": "Zagreb",
-    "temp_min_c": -5.9,
-    "temp_max_c": 0.9,
-    "humidity": 88,
-    "condition": "Clear",
+    "temp_min_c": -5.8,
+    "temp_max_c": 1.1,
+    "humidity": 89,
+    "condition": "Clouds",
     "description": "clear sky",
     "icon": "01d",
     "wind_kmh": 1.8
   },
   "uv": {
-    "uv": 0.0,
+    "uv": 1.6,
     "band": "low",
     "daily_max": 1.6,
     "peak_time": "2026-11-30T12:00",
-    "safe_minutes": null,
+    "safe_minutes": 104,
     "skin_type": 2,
     "hourly": [
       {
@@ -390,6 +395,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-11-30T02:04:08+01:00"
+    "fetched_at": "2026-11-30T12:00:15+01:00"
   }
 }
