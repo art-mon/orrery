@@ -1,15 +1,60 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "apod": {
-    "title": "NASA Science",
-    "date": "2026-11-30",
-    "explanation": "Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit of our Moon takes it nearly in front of the famous Pleiades star cluster, which is far in the distance. The technical term for the event is a conjunction, and the Moon is famous for its passings near all planets and several well-known bright stars. The Moon's tilted and precessing orbit makes occultations -- when it passes directly in front of part of the Seven Sisters star cluster -- bunchy, with the current epoch starting in 2023 and continuing monthly until 2029. After that, though, the next occultation won't occur until 2042. Taken from Dhaka, Bangladesh, last week, the featured image is a composite where previous exposures of the Pleiades taken nearby were digitally added to bring up the star cluster's iconic blue glow. The full Moon captured, known in some cultures as a Beaver Moon, was slightly closer than usual, causing its larger-than-usual appearance known as a supermoon.Tomorrow's picture: open space\t\t\t\t\t\t",
-    "media_type": "image",
-    "url": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png",
-    "hdurl": "https://science.nasa.gov/wp-content/themes/nasa-child/assets/images/nasa-logo@2x.png"
+    "error": "500 Server Error: Internal Server Error for url: https://api.nasa.gov/planetary/apod?api_key=yfd7roIVefAGFw0bhPilw6Wnby8oweeCEga8asPl"
   },
   "events": {
     "events": [
+      {
+        "id": "us6000uemg",
+        "title": "M5.0 Earthquake - South Sandwich Islands region",
+        "category": "Earthquake",
+        "date": "2026-11-30T21:52:35.625000Z",
+        "coordinates": [
+          -26.1739,
+          -58.2301
+        ]
+      },
+      {
+        "id": "us6000ueli",
+        "title": "M5.2 Earthquake - 269 km ESE of Attu Station, Alaska",
+        "category": "Earthquake",
+        "date": "2026-11-30T20:24:18.219000Z",
+        "coordinates": [
+          176.6398,
+          51.668
+        ]
+      },
+      {
+        "id": "us6000uei4",
+        "title": "M6.8 Earthquake - 4 km ESE of Nueva Palestina, Mexico",
+        "category": "Earthquake",
+        "date": "2026-11-30T13:36:01.024000Z",
+        "coordinates": [
+          -93.598,
+          16.475
+        ]
+      },
+      {
+        "id": "us6000uei0",
+        "title": "M5.0 Earthquake - 275 km ESE of Attu Station, Alaska",
+        "category": "Earthquake",
+        "date": "2026-11-30T13:00:00.599000Z",
+        "coordinates": [
+          177.0991,
+          52.1757
+        ]
+      },
+      {
+        "id": "us6000uehy",
+        "title": "M5.2 Earthquake - 261 km ESE of Attu Station, Alaska",
+        "category": "Earthquake",
+        "date": "2026-11-30T12:53:16.359000Z",
+        "coordinates": [
+          176.5827,
+          51.7523
+        ]
+      },
       {
         "id": "us6000uehk",
         "title": "M5.3 Earthquake - northern Mid-Atlantic Ridge",
@@ -91,6 +136,16 @@
         ]
       },
       {
+        "id": "aka2026xrhvwc",
+        "title": "M5.1 Earthquake - Rat Islands, Aleutian Islands, Alaska",
+        "category": "Earthquake",
+        "date": "2026-11-30T03:16:45.696000Z",
+        "coordinates": [
+          177.404,
+          51.856
+        ]
+      },
+      {
         "id": "us6000uee7",
         "title": "M6.0 Earthquake - 287 km ESE of Attu Station, Alaska",
         "category": "Earthquake",
@@ -98,66 +153,6 @@
         "coordinates": [
           177.1265,
           51.9239
-        ]
-      },
-      {
-        "id": "us6000uee5",
-        "title": "M7.4 Earthquake - 295 km ESE of Attu Station, Alaska",
-        "category": "Earthquake",
-        "date": "2026-11-30T03:07:41.480000Z",
-        "coordinates": [
-          177.1494,
-          51.7693
-        ]
-      },
-      {
-        "id": "us6000uee1",
-        "title": "M5.1 Earthquake - 78 km NNW of Thang, India",
-        "category": "Earthquake",
-        "date": "2026-11-30T02:48:30.339000Z",
-        "coordinates": [
-          76.535,
-          35.598
-        ]
-      },
-      {
-        "id": "us6000ued7",
-        "title": "M5.0 Earthquake - 104 km ENE of Georgetown, Saint Helena",
-        "category": "Earthquake",
-        "date": "2026-11-29T21:48:19.702000Z",
-        "coordinates": [
-          -13.5129,
-          -7.6218
-        ]
-      },
-      {
-        "id": "us6000uecw",
-        "title": "M5.2 Earthquake - 173 km NW of Sola, Vanuatu",
-        "category": "Earthquake",
-        "date": "2026-11-29T20:29:07.811000Z",
-        "coordinates": [
-          166.345,
-          -12.8423
-        ]
-      },
-      {
-        "id": "us6000uea9",
-        "title": "M5.3 Earthquake - central Mid-Atlantic Ridge",
-        "category": "Earthquake",
-        "date": "2026-11-29T07:34:59.746000Z",
-        "coordinates": [
-          -39.5199,
-          8.2395
-        ]
-      },
-      {
-        "id": "us6000ue97",
-        "title": "M5.0 Earthquake - 36 km WNW of Naha, Japan",
-        "category": "Earthquake",
-        "date": "2026-11-29T04:17:11.625000Z",
-        "coordinates": [
-          127.3433,
-          26.3381
         ]
       }
     ]
@@ -247,154 +242,154 @@
     ]
   },
   "weather": {
-    "city": "Donji grad",
+    "city": "City of Zagreb",
     "temp_c": -0.2,
-    "feels_c": -2.8,
-    "humidity": 72,
+    "feels_c": -3.3,
+    "humidity": 65,
     "condition": "Clouds",
-    "description": "broken clouds",
-    "icon": "04d",
-    "wind_kmh": 7.4
+    "description": "overcast clouds",
+    "icon": "04n",
+    "wind_kmh": 9.3
   },
   "forecast_today": {
-    "date": "2026-11-30",
-    "city": "Zagreb",
-    "temp_min_c": -1.8,
-    "temp_max_c": 0.1,
-    "humidity": 81,
-    "condition": "Clouds",
-    "description": "clouds",
-    "icon": "04d",
-    "wind_kmh": 7.7,
-    "samples": 5
-  },
-  "forecast": {
     "date": "2026-12-01",
     "city": "Zagreb",
-    "temp_min_c": -3.4,
-    "temp_max_c": 1.4,
-    "humidity": 92,
+    "temp_min_c": -2.6,
+    "temp_max_c": 0.7,
+    "humidity": 82,
     "condition": "Clouds",
-    "description": "few clouds",
-    "icon": "02d",
-    "wind_kmh": 4.4
+    "description": "clouds",
+    "icon": "04n",
+    "wind_kmh": 5.0,
+    "samples": 9
   },
-  "forecast_day_after": {
+  "forecast": {
     "date": "2026-12-02",
     "city": "Zagreb",
-    "temp_min_c": -5.8,
-    "temp_max_c": 1.1,
+    "temp_min_c": -3.5,
+    "temp_max_c": 2.2,
     "humidity": 89,
-    "condition": "Clouds",
+    "condition": "Clear",
     "description": "clear sky",
     "icon": "01d",
     "wind_kmh": 1.8
   },
+  "forecast_day_after": {
+    "date": "2026-12-03",
+    "city": "Zagreb",
+    "temp_min_c": -6.1,
+    "temp_max_c": 2.3,
+    "humidity": 85,
+    "condition": "Clear",
+    "description": "clear sky",
+    "icon": "01d",
+    "wind_kmh": 1.5
+  },
   "uv": {
-    "uv": 1.6,
+    "uv": 0.0,
     "band": "low",
-    "daily_max": 1.6,
-    "peak_time": "2026-11-30T12:00",
-    "safe_minutes": 104,
+    "daily_max": 1.9,
+    "peak_time": "2026-12-01T12:00",
+    "safe_minutes": null,
     "skin_type": 2,
     "hourly": [
       {
-        "time": "2026-11-30T00:00",
+        "time": "2026-12-01T00:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-30T01:00",
+        "time": "2026-12-01T01:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-30T02:00",
+        "time": "2026-12-01T02:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-30T03:00",
+        "time": "2026-12-01T03:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-30T04:00",
+        "time": "2026-12-01T04:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-30T05:00",
+        "time": "2026-12-01T05:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-30T06:00",
+        "time": "2026-12-01T06:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-30T07:00",
+        "time": "2026-12-01T07:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-30T08:00",
+        "time": "2026-12-01T08:00",
         "uv": 0.1
       },
       {
-        "time": "2026-11-30T09:00",
+        "time": "2026-12-01T09:00",
         "uv": 0.5
       },
       {
-        "time": "2026-11-30T10:00",
-        "uv": 0.9
+        "time": "2026-12-01T10:00",
+        "uv": 1.1
       },
       {
-        "time": "2026-11-30T11:00",
-        "uv": 1.4
-      },
-      {
-        "time": "2026-11-30T12:00",
+        "time": "2026-12-01T11:00",
         "uv": 1.6
       },
       {
-        "time": "2026-11-30T13:00",
-        "uv": 1.5
+        "time": "2026-12-01T12:00",
+        "uv": 1.9
       },
       {
-        "time": "2026-11-30T14:00",
-        "uv": 1.2
+        "time": "2026-12-01T13:00",
+        "uv": 1.8
       },
       {
-        "time": "2026-11-30T15:00",
-        "uv": 0.7
+        "time": "2026-12-01T14:00",
+        "uv": 1.4
       },
       {
-        "time": "2026-11-30T16:00",
+        "time": "2026-12-01T15:00",
+        "uv": 0.8
+      },
+      {
+        "time": "2026-12-01T16:00",
         "uv": 0.2
       },
       {
-        "time": "2026-11-30T17:00",
+        "time": "2026-12-01T17:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-30T18:00",
+        "time": "2026-12-01T18:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-30T19:00",
+        "time": "2026-12-01T19:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-30T20:00",
+        "time": "2026-12-01T20:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-30T21:00",
+        "time": "2026-12-01T21:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-30T22:00",
+        "time": "2026-12-01T22:00",
         "uv": 0.0
       },
       {
-        "time": "2026-11-30T23:00",
+        "time": "2026-12-01T23:00",
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-11-30T12:00:15+01:00"
+    "fetched_at": "2026-12-01T00:59:57+01:00"
   }
 }
