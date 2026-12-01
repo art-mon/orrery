@@ -6,13 +6,23 @@
   "events": {
     "events": [
       {
+        "id": "us6000uesn",
+        "title": "M5.0 Earthquake - south of the Fiji Islands",
+        "category": "Earthquake",
+        "date": "2026-12-01T09:26:47.046000Z",
+        "coordinates": [
+          179.0002,
+          -23.5039
+        ]
+      },
+      {
         "id": "us6000uemg",
         "title": "M5.0 Earthquake - South Sandwich Islands region",
         "category": "Earthquake",
-        "date": "2026-11-30T21:52:35.625000Z",
+        "date": "2026-11-30T21:52:37.421000Z",
         "coordinates": [
-          -26.1739,
-          -58.2301
+          -26.2283,
+          -58.2571
         ]
       },
       {
@@ -144,146 +154,136 @@
           177.404,
           51.856
         ]
-      },
-      {
-        "id": "us6000uee7",
-        "title": "M6.0 Earthquake - 287 km ESE of Attu Station, Alaska",
-        "category": "Earthquake",
-        "date": "2026-11-30T03:12:50.907000Z",
-        "coordinates": [
-          177.1265,
-          51.9239
-        ]
       }
     ]
   },
   "asteroids": {
     "asteroids": [
       {
-        "name": "(2016 VR)",
-        "hazardous": false,
-        "diameter_m": 33,
-        "close_approach_date": "2026-11-30",
-        "miss_distance_km": 17697438,
-        "velocity_kmh": 22252
-      },
-      {
-        "name": "(2019 VH5)",
-        "hazardous": false,
-        "diameter_m": 134,
-        "close_approach_date": "2026-11-30",
-        "miss_distance_km": 19458525,
-        "velocity_kmh": 53776
-      },
-      {
-        "name": "504680 (2009 EO2)",
+        "name": "480883 (2001 YE4)",
         "hazardous": true,
-        "diameter_m": 658,
-        "close_approach_date": "2026-11-30",
-        "miss_distance_km": 22046931,
-        "velocity_kmh": 55647
+        "diameter_m": 393,
+        "close_approach_date": "2026-12-01",
+        "miss_distance_km": 10693017,
+        "velocity_kmh": 41696
       },
       {
-        "name": "(2016 WU7)",
+        "name": "(2015 XY261)",
         "hazardous": false,
-        "diameter_m": 54,
-        "close_approach_date": "2026-11-30",
-        "miss_distance_km": 27683932,
-        "velocity_kmh": 45279
+        "diameter_m": 22,
+        "close_approach_date": "2026-12-01",
+        "miss_distance_km": 32686282,
+        "velocity_kmh": 66294
       },
       {
-        "name": "(2010 TC47)",
+        "name": "(2012 XG)",
         "hazardous": false,
-        "diameter_m": 472,
-        "close_approach_date": "2026-11-30",
-        "miss_distance_km": 37121354,
-        "velocity_kmh": 18443
+        "diameter_m": 99,
+        "close_approach_date": "2026-12-01",
+        "miss_distance_km": 33068927,
+        "velocity_kmh": 60581
       },
       {
-        "name": "(2018 WA)",
+        "name": "(2002 JQ9)",
+        "hazardous": true,
+        "diameter_m": 843,
+        "close_approach_date": "2026-12-01",
+        "miss_distance_km": 41304041,
+        "velocity_kmh": 51581
+      },
+      {
+        "name": "499582 (2010 TH19)",
+        "hazardous": true,
+        "diameter_m": 466,
+        "close_approach_date": "2026-12-02",
+        "miss_distance_km": 13004034,
+        "velocity_kmh": 25338
+      },
+      {
+        "name": "(2010 WU8)",
         "hazardous": false,
-        "diameter_m": 25,
-        "close_approach_date": "2026-11-30",
-        "miss_distance_km": 46089322,
-        "velocity_kmh": 57538
+        "diameter_m": 86,
+        "close_approach_date": "2026-12-02",
+        "miss_distance_km": 22730963,
+        "velocity_kmh": 18576
       },
       {
-        "name": "(2017 CX1)",
+        "name": "(2012 XM145)",
         "hazardous": false,
-        "diameter_m": 14,
-        "close_approach_date": "2026-11-30",
-        "miss_distance_km": 47606723,
-        "velocity_kmh": 6395
+        "diameter_m": 494,
+        "close_approach_date": "2026-12-03",
+        "miss_distance_km": 9633247,
+        "velocity_kmh": 49016
       },
       {
-        "name": "(2012 WS3)",
+        "name": "(2013 XB10)",
+        "hazardous": false,
+        "diameter_m": 634,
+        "close_approach_date": "2026-12-03",
+        "miss_distance_km": 22316219,
+        "velocity_kmh": 40944
+      },
+      {
+        "name": "(2018 JO1)",
+        "hazardous": false,
+        "diameter_m": 59,
+        "close_approach_date": "2026-12-03",
+        "miss_distance_km": 30949553,
+        "velocity_kmh": 22472
+      },
+      {
+        "name": "(2013 EM89)",
         "hazardous": false,
         "diameter_m": 38,
-        "close_approach_date": "2026-11-30",
-        "miss_distance_km": 52481021,
-        "velocity_kmh": 69373
-      },
-      {
-        "name": "(2020 AG1)",
-        "hazardous": false,
-        "diameter_m": 119,
-        "close_approach_date": "2026-11-30",
-        "miss_distance_km": 63267773,
-        "velocity_kmh": 28251
-      },
-      {
-        "name": "(2018 VW6)",
-        "hazardous": false,
-        "diameter_m": 230,
-        "close_approach_date": "2026-11-30",
-        "miss_distance_km": 72926847,
-        "velocity_kmh": 76226
+        "close_approach_date": "2026-12-03",
+        "miss_distance_km": 37943090,
+        "velocity_kmh": 14872
       }
     ]
   },
   "weather": {
-    "city": "City of Zagreb",
-    "temp_c": -0.2,
-    "feels_c": -3.3,
-    "humidity": 65,
+    "city": "Zagreb",
+    "temp_c": 0.4,
+    "feels_c": -2.6,
+    "humidity": 64,
     "condition": "Clouds",
-    "description": "overcast clouds",
-    "icon": "04n",
+    "description": "few clouds",
+    "icon": "02n",
     "wind_kmh": 9.3
   },
   "forecast_today": {
     "date": "2026-12-01",
     "city": "Zagreb",
-    "temp_min_c": -2.6,
-    "temp_max_c": 0.7,
-    "humidity": 82,
+    "temp_min_c": -0.5,
+    "temp_max_c": 0.4,
+    "humidity": 74,
     "condition": "Clouds",
     "description": "clouds",
-    "icon": "04n",
+    "icon": "02n",
     "wind_kmh": 5.0,
-    "samples": 9
+    "samples": 3
   },
   "forecast": {
     "date": "2026-12-02",
     "city": "Zagreb",
-    "temp_min_c": -3.5,
-    "temp_max_c": 2.2,
-    "humidity": 89,
+    "temp_min_c": -3.2,
+    "temp_max_c": 1.4,
+    "humidity": 91,
     "condition": "Clear",
     "description": "clear sky",
     "icon": "01d",
-    "wind_kmh": 1.8
+    "wind_kmh": 1.9
   },
   "forecast_day_after": {
     "date": "2026-12-03",
     "city": "Zagreb",
-    "temp_min_c": -6.1,
+    "temp_min_c": -3.0,
     "temp_max_c": 2.3,
-    "humidity": 85,
-    "condition": "Clear",
-    "description": "clear sky",
-    "icon": "01d",
-    "wind_kmh": 1.5
+    "humidity": 86,
+    "condition": "Clouds",
+    "description": "few clouds",
+    "icon": "02d",
+    "wind_kmh": 1.6
   },
   "uv": {
     "uv": 0.0,
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-01T00:59:57+01:00"
+    "fetched_at": "2026-12-01T16:49:04+01:00"
   }
 }
