@@ -6,13 +6,23 @@
   "events": {
     "events": [
       {
+        "id": "us6000ufvn",
+        "title": "M6.1 Earthquake - southern East Pacific Rise",
+        "category": "Earthquake",
+        "date": "2026-12-05T05:49:35.412000Z",
+        "coordinates": [
+          -124.3657,
+          -56.0877
+        ]
+      },
+      {
         "id": "us6000ufsm",
         "title": "M6.4 Earthquake - Fiji region",
         "category": "Earthquake",
-        "date": "2026-12-04T22:15:57.478000Z",
+        "date": "2026-12-04T22:15:57.515000Z",
         "coordinates": [
-          -179.5892,
-          -21.9251
+          -179.6413,
+          -21.8333
         ]
       },
       {
@@ -144,16 +154,6 @@
           -77.7057,
           8.6766
         ]
-      },
-      {
-        "id": "us6000uf4e",
-        "title": "M5.1 Earthquake - West Chile Rise",
-        "category": "Earthquake",
-        "date": "2026-12-02T16:51:04.571000Z",
-        "coordinates": [
-          -97.5884,
-          -36.3028
-        ]
       }
     ]
   },
@@ -243,54 +243,54 @@
   },
   "weather": {
     "city": "Zagreb",
-    "temp_c": -1.3,
-    "feels_c": -1.3,
-    "humidity": 91,
+    "temp_c": -0.2,
+    "feels_c": -0.2,
+    "humidity": 90,
     "condition": "Mist",
     "description": "mist",
-    "icon": "50n",
-    "wind_kmh": 3.7
+    "icon": "50d",
+    "wind_kmh": 1.8
   },
   "forecast_today": {
     "date": "2026-12-05",
-    "city": "Zagreb",
-    "temp_min_c": -5.1,
-    "temp_max_c": 2.0,
+    "city": "Donji grad",
+    "temp_min_c": -2.3,
+    "temp_max_c": -0.2,
     "humidity": 93,
     "condition": "Clouds",
     "description": "clouds",
-    "icon": "50n",
-    "wind_kmh": 3.4,
-    "samples": 8
+    "icon": "50d",
+    "wind_kmh": 4.4,
+    "samples": 5
   },
   "forecast": {
     "date": "2026-12-06",
-    "city": "Zagreb",
-    "temp_min_c": -5.2,
-    "temp_max_c": 2.9,
+    "city": "Donji grad",
+    "temp_min_c": -4.4,
+    "temp_max_c": 0.0,
     "humidity": 94,
     "condition": "Clouds",
     "description": "broken clouds",
     "icon": "04d",
-    "wind_kmh": 2.9
+    "wind_kmh": 2.8
   },
   "forecast_day_after": {
     "date": "2026-12-07",
-    "city": "Zagreb",
-    "temp_min_c": -2.5,
-    "temp_max_c": 1.9,
+    "city": "Donji grad",
+    "temp_min_c": -3.7,
+    "temp_max_c": 1.5,
     "humidity": 93,
     "condition": "Clouds",
-    "description": "scattered clouds",
-    "icon": "03d",
-    "wind_kmh": 1.7
+    "description": "few clouds",
+    "icon": "02d",
+    "wind_kmh": 1.6
   },
   "uv": {
-    "uv": 0.0,
+    "uv": 1.6,
     "band": "low",
     "daily_max": 1.8,
     "peak_time": "2026-12-05T12:00",
-    "safe_minutes": null,
+    "safe_minutes": 101,
     "skin_type": 2,
     "hourly": [
       {
@@ -331,15 +331,15 @@
       },
       {
         "time": "2026-12-05T09:00",
-        "uv": 0.5
+        "uv": 0.4
       },
       {
         "time": "2026-12-05T10:00",
-        "uv": 1.0
+        "uv": 0.9
       },
       {
         "time": "2026-12-05T11:00",
-        "uv": 1.6
+        "uv": 1.5
       },
       {
         "time": "2026-12-05T12:00",
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-05T02:31:18+01:00"
+    "fetched_at": "2026-12-05T11:09:04+01:00"
   }
 }
