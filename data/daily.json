@@ -6,6 +6,36 @@
   "events": {
     "events": [
       {
+        "id": "us6000ug4r",
+        "title": "M5.3 Earthquake - 71 km NW of Baa, Indonesia",
+        "category": "Earthquake",
+        "date": "2026-12-06T17:33:52.141000Z",
+        "coordinates": [
+          122.6067,
+          -10.248
+        ]
+      },
+      {
+        "id": "us6000ug3n",
+        "title": "M5.2 Earthquake - 249 km ESE of Tadine, New Caledonia",
+        "category": "Earthquake",
+        "date": "2026-12-06T12:47:38.883000Z",
+        "coordinates": [
+          170.2432,
+          -22.0207
+        ]
+      },
+      {
+        "id": "us6000ug3j",
+        "title": "M5.6 Earthquake - D'Entrecasteaux Islands region",
+        "category": "Earthquake",
+        "date": "2026-12-06T12:21:33.670000Z",
+        "coordinates": [
+          154.1799,
+          -9.8918
+        ]
+      },
+      {
         "id": "us6000ug1q",
         "title": "M5.6 Earthquake - 108 km NNE of Bangkalan, Indonesia",
         "category": "Earthquake",
@@ -124,36 +154,6 @@
           -102.7044,
           -35.7254
         ]
-      },
-      {
-        "id": "us6000uf62",
-        "title": "M5.4 Earthquake - 192 km NW of Tobelo, Indonesia",
-        "category": "Earthquake",
-        "date": "2026-12-02T20:07:10.219000Z",
-        "coordinates": [
-          126.8108,
-          2.9808
-        ]
-      },
-      {
-        "id": "us6000uf5f",
-        "title": "M5.1 Earthquake - 166 km SSW of \u2018Ohonua, Tonga",
-        "category": "Earthquake",
-        "date": "2026-12-02T19:05:44.330000Z",
-        "coordinates": [
-          -175.6087,
-          -22.7181
-        ]
-      },
-      {
-        "id": "us6000uf4y",
-        "title": "M5.1 Earthquake - southern Mid-Atlantic Ridge",
-        "category": "Earthquake",
-        "date": "2026-12-02T18:20:21.809000Z",
-        "coordinates": [
-          -13.9397,
-          -32.2998
-        ]
       }
     ]
   },
@@ -243,54 +243,54 @@
   },
   "weather": {
     "city": "Zagreb",
-    "temp_c": -1.3,
-    "feels_c": -4.6,
-    "humidity": 85,
+    "temp_c": -1.2,
+    "feels_c": -1.2,
+    "humidity": 83,
     "condition": "Clouds",
-    "description": "overcast clouds",
-    "icon": "04d",
-    "wind_kmh": 9.3
+    "description": "broken clouds",
+    "icon": "04n",
+    "wind_kmh": 1.8
   },
   "forecast_today": {
     "date": "2026-12-06",
     "city": "Zagreb",
     "temp_min_c": -1.3,
-    "temp_max_c": 0.7,
-    "humidity": 91,
+    "temp_max_c": -1.2,
+    "humidity": 85,
     "condition": "Clouds",
     "description": "clouds",
-    "icon": "04d",
-    "wind_kmh": 4.3,
-    "samples": 5
+    "icon": "04n",
+    "wind_kmh": 1.8,
+    "samples": 2
   },
   "forecast": {
     "date": "2026-12-07",
     "city": "Zagreb",
-    "temp_min_c": -2.3,
-    "temp_max_c": 2.5,
-    "humidity": 93,
+    "temp_min_c": -3.0,
+    "temp_max_c": 2.4,
+    "humidity": 92,
     "condition": "Clouds",
-    "description": "clear sky",
-    "icon": "01d",
+    "description": "few clouds",
+    "icon": "02d",
     "wind_kmh": 1.8
   },
   "forecast_day_after": {
     "date": "2026-12-08",
     "city": "Zagreb",
-    "temp_min_c": -4.7,
-    "temp_max_c": 2.7,
-    "humidity": 88,
+    "temp_min_c": -3.8,
+    "temp_max_c": 2.9,
+    "humidity": 86,
     "condition": "Clouds",
     "description": "broken clouds",
     "icon": "04d",
-    "wind_kmh": 1.4
+    "wind_kmh": 1.6
   },
   "uv": {
-    "uv": 0.9,
+    "uv": 0.0,
     "band": "low",
-    "daily_max": 1.4,
+    "daily_max": 1.3,
     "peak_time": "2026-12-06T13:00",
-    "safe_minutes": 175,
+    "safe_minutes": null,
     "skin_type": 2,
     "hourly": [
       {
@@ -347,19 +347,19 @@
       },
       {
         "time": "2026-12-06T13:00",
-        "uv": 1.4
+        "uv": 1.3
       },
       {
         "time": "2026-12-06T14:00",
-        "uv": 1.2
+        "uv": 0.8
       },
       {
         "time": "2026-12-06T15:00",
-        "uv": 0.7
+        "uv": 0.5
       },
       {
         "time": "2026-12-06T16:00",
-        "uv": 0.2
+        "uv": 0.1
       },
       {
         "time": "2026-12-06T17:00",
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-06T10:51:45+01:00"
+    "fetched_at": "2026-12-06T19:30:24+01:00"
   }
 }
