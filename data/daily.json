@@ -1,18 +1,28 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "apod": {
     "error": "503 Server Error: Service Unavailable for url: https://api.nasa.gov/planetary/apod?api_key=yfd7roIVefAGFw0bhPilw6Wnby8oweeCEga8asPl"
   },
   "events": {
     "events": [
       {
-        "id": "us6000ug4r",
-        "title": "M5.3 Earthquake - 71 km NW of Baa, Indonesia",
+        "id": "us6000ug4w",
+        "title": "M5.0 Earthquake - west of the Galapagos Islands",
         "category": "Earthquake",
-        "date": "2026-12-06T17:33:52.141000Z",
+        "date": "2026-12-06T18:31:24.661000Z",
         "coordinates": [
-          122.6067,
-          -10.248
+          -99.14,
+          2.1259
+        ]
+      },
+      {
+        "id": "us6000ug4r",
+        "title": "M5.2 Earthquake - 57 km NW of Baa, Indonesia",
+        "category": "Earthquake",
+        "date": "2026-12-06T17:33:57.347000Z",
+        "coordinates": [
+          122.7149,
+          -10.3308
         ]
       },
       {
@@ -144,53 +154,11 @@
           179.7645,
           51.1625
         ]
-      },
-      {
-        "id": "us6000uf91",
-        "title": "M5.6 Earthquake - southeast of Easter Island",
-        "category": "Earthquake",
-        "date": "2026-12-03T02:57:05.510000Z",
-        "coordinates": [
-          -102.7044,
-          -35.7254
-        ]
       }
     ]
   },
   "asteroids": {
     "asteroids": [
-      {
-        "name": "(2017 VZ13)",
-        "hazardous": false,
-        "diameter_m": 16,
-        "close_approach_date": "2026-12-06",
-        "miss_distance_km": 40223012,
-        "velocity_kmh": 43076
-      },
-      {
-        "name": "(2011 QE38)",
-        "hazardous": false,
-        "diameter_m": 216,
-        "close_approach_date": "2026-12-06",
-        "miss_distance_km": 40363524,
-        "velocity_kmh": 55299
-      },
-      {
-        "name": "(2014 WZ200)",
-        "hazardous": false,
-        "diameter_m": 115,
-        "close_approach_date": "2026-12-06",
-        "miss_distance_km": 41275492,
-        "velocity_kmh": 32839
-      },
-      {
-        "name": "(2013 XF4)",
-        "hazardous": false,
-        "diameter_m": 38,
-        "close_approach_date": "2026-12-06",
-        "miss_distance_km": 47603090,
-        "velocity_kmh": 84214
-      },
       {
         "name": "(2019 VS5)",
         "hazardous": false,
@@ -238,158 +206,190 @@
         "close_approach_date": "2026-12-08",
         "miss_distance_km": 5478003,
         "velocity_kmh": 37498
+      },
+      {
+        "name": "(2018 XU3)",
+        "hazardous": false,
+        "diameter_m": 48,
+        "close_approach_date": "2026-12-08",
+        "miss_distance_km": 10408809,
+        "velocity_kmh": 41789
+      },
+      {
+        "name": "(2019 WQ4)",
+        "hazardous": false,
+        "diameter_m": 147,
+        "close_approach_date": "2026-12-08",
+        "miss_distance_km": 43999378,
+        "velocity_kmh": 57823
+      },
+      {
+        "name": "(2016 DB)",
+        "hazardous": false,
+        "diameter_m": 12,
+        "close_approach_date": "2026-12-08",
+        "miss_distance_km": 47170305,
+        "velocity_kmh": 33224
+      },
+      {
+        "name": "(2015 NZ22)",
+        "hazardous": false,
+        "diameter_m": 184,
+        "close_approach_date": "2026-12-08",
+        "miss_distance_km": 54473894,
+        "velocity_kmh": 60037
       }
     ]
   },
   "weather": {
-    "city": "Zagreb",
-    "temp_c": -1.2,
-    "feels_c": -1.2,
-    "humidity": 83,
-    "condition": "Clouds",
-    "description": "broken clouds",
-    "icon": "04n",
-    "wind_kmh": 1.8
-  },
-  "forecast_today": {
-    "date": "2026-12-06",
-    "city": "Zagreb",
-    "temp_min_c": -1.3,
-    "temp_max_c": -1.2,
-    "humidity": 85,
-    "condition": "Clouds",
-    "description": "clouds",
-    "icon": "04n",
-    "wind_kmh": 1.8,
-    "samples": 2
-  },
-  "forecast": {
-    "date": "2026-12-07",
-    "city": "Zagreb",
-    "temp_min_c": -3.0,
-    "temp_max_c": 2.4,
-    "humidity": 92,
+    "city": "Donji grad",
+    "temp_c": -2.4,
+    "feels_c": -4.6,
+    "humidity": 84,
     "condition": "Clouds",
     "description": "few clouds",
-    "icon": "02d",
-    "wind_kmh": 1.8
+    "icon": "02n",
+    "wind_kmh": 5.5
   },
-  "forecast_day_after": {
+  "forecast_today": {
+    "date": "2026-12-07",
+    "city": "Zagreb",
+    "temp_min_c": -3.2,
+    "temp_max_c": 2.3,
+    "humidity": 89,
+    "condition": "Clear",
+    "description": "clear",
+    "icon": "02n",
+    "wind_kmh": 2.4,
+    "samples": 8
+  },
+  "forecast": {
     "date": "2026-12-08",
     "city": "Zagreb",
-    "temp_min_c": -3.8,
-    "temp_max_c": 2.9,
-    "humidity": 86,
+    "temp_min_c": -4.2,
+    "temp_max_c": 5.2,
+    "humidity": 84,
     "condition": "Clouds",
     "description": "broken clouds",
     "icon": "04d",
-    "wind_kmh": 1.6
+    "wind_kmh": 1.5
+  },
+  "forecast_day_after": {
+    "date": "2026-12-09",
+    "city": "Zagreb",
+    "temp_min_c": -0.7,
+    "temp_max_c": 2.8,
+    "humidity": 83,
+    "condition": "Clouds",
+    "description": "overcast clouds",
+    "icon": "04d",
+    "wind_kmh": 2.8
   },
   "uv": {
     "uv": 0.0,
     "band": "low",
-    "daily_max": 1.3,
-    "peak_time": "2026-12-06T13:00",
+    "daily_max": 1.7,
+    "peak_time": "2026-12-07T12:00",
     "safe_minutes": null,
     "skin_type": 2,
     "hourly": [
       {
-        "time": "2026-12-06T00:00",
+        "time": "2026-12-07T00:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-06T01:00",
+        "time": "2026-12-07T01:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-06T02:00",
+        "time": "2026-12-07T02:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-06T03:00",
+        "time": "2026-12-07T03:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-06T04:00",
+        "time": "2026-12-07T04:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-06T05:00",
+        "time": "2026-12-07T05:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-06T06:00",
+        "time": "2026-12-07T06:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-06T07:00",
+        "time": "2026-12-07T07:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-06T08:00",
-        "uv": 0.0
-      },
-      {
-        "time": "2026-12-06T09:00",
-        "uv": 0.2
-      },
-      {
-        "time": "2026-12-06T10:00",
-        "uv": 0.6
-      },
-      {
-        "time": "2026-12-06T11:00",
-        "uv": 0.9
-      },
-      {
-        "time": "2026-12-06T12:00",
-        "uv": 1.2
-      },
-      {
-        "time": "2026-12-06T13:00",
-        "uv": 1.3
-      },
-      {
-        "time": "2026-12-06T14:00",
-        "uv": 0.8
-      },
-      {
-        "time": "2026-12-06T15:00",
-        "uv": 0.5
-      },
-      {
-        "time": "2026-12-06T16:00",
+        "time": "2026-12-07T08:00",
         "uv": 0.1
       },
       {
-        "time": "2026-12-06T17:00",
+        "time": "2026-12-07T09:00",
+        "uv": 0.4
+      },
+      {
+        "time": "2026-12-07T10:00",
+        "uv": 0.8
+      },
+      {
+        "time": "2026-12-07T11:00",
+        "uv": 1.4
+      },
+      {
+        "time": "2026-12-07T12:00",
+        "uv": 1.7
+      },
+      {
+        "time": "2026-12-07T13:00",
+        "uv": 1.6
+      },
+      {
+        "time": "2026-12-07T14:00",
+        "uv": 1.2
+      },
+      {
+        "time": "2026-12-07T15:00",
+        "uv": 0.8
+      },
+      {
+        "time": "2026-12-07T16:00",
+        "uv": 0.2
+      },
+      {
+        "time": "2026-12-07T17:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-06T18:00",
+        "time": "2026-12-07T18:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-06T19:00",
+        "time": "2026-12-07T19:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-06T20:00",
+        "time": "2026-12-07T20:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-06T21:00",
+        "time": "2026-12-07T21:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-06T22:00",
+        "time": "2026-12-07T22:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-06T23:00",
+        "time": "2026-12-07T23:00",
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-06T19:30:24+01:00"
+    "fetched_at": "2026-12-07T01:55:44+01:00"
   }
 }
