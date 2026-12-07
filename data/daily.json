@@ -1,10 +1,20 @@
 {
   "generated": "2026-12-07",
   "apod": {
-    "error": "503 Server Error: Service Unavailable for url: https://api.nasa.gov/planetary/apod?api_key=yfd7roIVefAGFw0bhPilw6Wnby8oweeCEga8asPl"
+    "error": "HTTPSConnectionPool(host='api.nasa.gov', port=443): Read timed out. (read timeout=10)"
   },
   "events": {
     "events": [
+      {
+        "id": "us6000ug75",
+        "title": "M5.0 Earthquake - 6 km WNW of Santa Ana Huista, Guatemala",
+        "category": "Earthquake",
+        "date": "2026-12-07T01:08:45.021000Z",
+        "coordinates": [
+          -91.8821,
+          15.697
+        ]
+      },
       {
         "id": "us6000ug4w",
         "title": "M5.0 Earthquake - west of the Galapagos Islands",
@@ -144,16 +154,6 @@
           121.4202,
           -8.3127
         ]
-      },
-      {
-        "id": "us6000ufaf",
-        "title": "M5.7 Earthquake - 262 km WSW of Adak, Alaska",
-        "category": "Earthquake",
-        "date": "2026-12-03T10:59:48.966000Z",
-        "coordinates": [
-          179.7645,
-          51.1625
-        ]
       }
     ]
   },
@@ -242,55 +242,55 @@
     ]
   },
   "weather": {
-    "city": "Donji grad",
-    "temp_c": -2.4,
-    "feels_c": -4.6,
-    "humidity": 84,
-    "condition": "Clouds",
-    "description": "few clouds",
-    "icon": "02n",
-    "wind_kmh": 5.5
+    "city": "Zagreb",
+    "temp_c": -0.2,
+    "feels_c": -3.3,
+    "humidity": 80,
+    "condition": "Clear",
+    "description": "clear sky",
+    "icon": "01d",
+    "wind_kmh": 9.3
   },
   "forecast_today": {
     "date": "2026-12-07",
     "city": "Zagreb",
-    "temp_min_c": -3.2,
-    "temp_max_c": 2.3,
-    "humidity": 89,
+    "temp_min_c": -3.4,
+    "temp_max_c": -0.1,
+    "humidity": 87,
     "condition": "Clear",
     "description": "clear",
-    "icon": "02n",
-    "wind_kmh": 2.4,
-    "samples": 8
+    "icon": "01d",
+    "wind_kmh": 3.8,
+    "samples": 5
   },
   "forecast": {
     "date": "2026-12-08",
     "city": "Zagreb",
-    "temp_min_c": -4.2,
-    "temp_max_c": 5.2,
+    "temp_min_c": -4.3,
+    "temp_max_c": 4.4,
     "humidity": 84,
     "condition": "Clouds",
-    "description": "broken clouds",
-    "icon": "04d",
-    "wind_kmh": 1.5
+    "description": "scattered clouds",
+    "icon": "03d",
+    "wind_kmh": 1.6
   },
   "forecast_day_after": {
     "date": "2026-12-09",
     "city": "Zagreb",
-    "temp_min_c": -0.7,
-    "temp_max_c": 2.8,
-    "humidity": 83,
+    "temp_min_c": -0.4,
+    "temp_max_c": 3.5,
+    "humidity": 80,
     "condition": "Clouds",
     "description": "overcast clouds",
     "icon": "04d",
-    "wind_kmh": 2.8
+    "wind_kmh": 2.0
   },
   "uv": {
-    "uv": 0.0,
+    "uv": 1.1,
     "band": "low",
-    "daily_max": 1.7,
+    "daily_max": 1.6,
     "peak_time": "2026-12-07T12:00",
-    "safe_minutes": null,
+    "safe_minutes": 145,
     "skin_type": 2,
     "hourly": [
       {
@@ -331,7 +331,7 @@
       },
       {
         "time": "2026-12-07T09:00",
-        "uv": 0.4
+        "uv": 0.3
       },
       {
         "time": "2026-12-07T10:00",
@@ -343,7 +343,7 @@
       },
       {
         "time": "2026-12-07T12:00",
-        "uv": 1.7
+        "uv": 1.6
       },
       {
         "time": "2026-12-07T13:00",
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-07T01:55:44+01:00"
+    "fetched_at": "2026-12-07T10:26:08+01:00"
   }
 }
