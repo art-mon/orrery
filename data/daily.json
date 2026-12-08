@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-08",
   "apod": {
-    "error": "503 Server Error: Service Unavailable for url: https://api.nasa.gov/planetary/apod?api_key=yfd7roIVefAGFw0bhPilw6Wnby8oweeCEga8asPl"
+    "error": "HTTPSConnectionPool(host='api.nasa.gov', port=443): Read timed out. (read timeout=10)"
   },
   "events": {
     "events": [
@@ -242,33 +242,33 @@
     ]
   },
   "weather": {
-    "city": "Donji grad",
-    "temp_c": -3.3,
-    "feels_c": -6.4,
-    "humidity": 93,
-    "condition": "Clear",
-    "description": "clear sky",
-    "icon": "01d",
-    "wind_kmh": 7.4
+    "city": "Zagreb",
+    "temp_c": 2.0,
+    "feels_c": -1.1,
+    "humidity": 81,
+    "condition": "Clouds",
+    "description": "few clouds",
+    "icon": "02n",
+    "wind_kmh": 11.1
   },
   "forecast_today": {
     "date": "2026-12-08",
-    "city": "Donji grad",
-    "temp_min_c": -3.3,
-    "temp_max_c": 4.9,
-    "humidity": 85,
+    "city": "Zagreb",
+    "temp_min_c": 2.0,
+    "temp_max_c": 2.0,
+    "humidity": 81,
     "condition": "Clouds",
     "description": "clouds",
-    "icon": "01d",
-    "wind_kmh": 3.4,
-    "samples": 5
+    "icon": "02n",
+    "wind_kmh": 11.1,
+    "samples": 1
   },
   "forecast": {
     "date": "2026-12-09",
-    "city": "Donji grad",
-    "temp_min_c": -0.4,
-    "temp_max_c": 5,
-    "humidity": 83,
+    "city": "Zagreb",
+    "temp_min_c": -2.5,
+    "temp_max_c": 3.8,
+    "humidity": 82,
     "condition": "Clouds",
     "description": "overcast clouds",
     "icon": "04d",
@@ -276,21 +276,21 @@
   },
   "forecast_day_after": {
     "date": "2026-12-10",
-    "city": "Donji grad",
-    "temp_min_c": 0.0,
-    "temp_max_c": 6.0,
-    "humidity": 89,
+    "city": "Zagreb",
+    "temp_min_c": 0.2,
+    "temp_max_c": 6.3,
+    "humidity": 88,
     "condition": "Clouds",
     "description": "few clouds",
     "icon": "02d",
-    "wind_kmh": 4.6
+    "wind_kmh": 4.2
   },
   "uv": {
-    "uv": 1.5,
+    "uv": 0.0,
     "band": "low",
     "daily_max": 1.8,
     "peak_time": "2026-12-08T12:00",
-    "safe_minutes": 111,
+    "safe_minutes": null,
     "skin_type": 2,
     "hourly": [
       {
@@ -339,7 +339,7 @@
       },
       {
         "time": "2026-12-08T11:00",
-        "uv": 1.4
+        "uv": 1.5
       },
       {
         "time": "2026-12-08T12:00",
@@ -347,15 +347,15 @@
       },
       {
         "time": "2026-12-08T13:00",
-        "uv": 1.4
+        "uv": 1.6
       },
       {
         "time": "2026-12-08T14:00",
-        "uv": 1.1
+        "uv": 1.0
       },
       {
         "time": "2026-12-08T15:00",
-        "uv": 0.7
+        "uv": 0.6
       },
       {
         "time": "2026-12-08T16:00",
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-08T10:45:22+01:00"
+    "fetched_at": "2026-12-08T22:43:43+01:00"
   }
 }
