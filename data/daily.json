@@ -1,10 +1,40 @@
 {
   "generated": "2026-12-08",
   "apod": {
-    "error": "HTTPSConnectionPool(host='api.nasa.gov', port=443): Read timed out. (read timeout=10)"
+    "error": "503 Server Error: Service Unavailable for url: https://api.nasa.gov/planetary/apod?api_key=yfd7roIVefAGFw0bhPilw6Wnby8oweeCEga8asPl"
   },
   "events": {
     "events": [
+      {
+        "id": "us6000ugxt",
+        "title": "M5.0 Earthquake - 120 km SSW of Kokopo, Papua New Guinea",
+        "category": "Earthquake",
+        "date": "2026-12-08T05:12:04.543000Z",
+        "coordinates": [
+          151.7435,
+          -5.2975
+        ]
+      },
+      {
+        "id": "us6000ugx6",
+        "title": "M5.0 Earthquake - 180 km SE of Hihifo, Tonga",
+        "category": "Earthquake",
+        "date": "2026-12-08T01:28:51.251000Z",
+        "coordinates": [
+          -172.6446,
+          -17.1496
+        ]
+      },
+      {
+        "id": "us6000ugww",
+        "title": "M5.0 Earthquake - 18 km NNE of Labuan Lombok, Indonesia",
+        "category": "Earthquake",
+        "date": "2026-12-08T01:03:45.602000Z",
+        "coordinates": [
+          116.7154,
+          -8.3377
+        ]
+      },
       {
         "id": "us6000ug9m",
         "title": "M5.0 Earthquake - 133 km ENE of Diego de Almagro, Chile",
@@ -124,81 +154,11 @@
           144.0112,
           -54.2123
         ]
-      },
-      {
-        "id": "us6000ufjc",
-        "title": "M5.4 Earthquake - 121 km S of Unalaska, Alaska",
-        "category": "Earthquake",
-        "date": "2026-12-04T03:23:21.690000Z",
-        "coordinates": [
-          -166.6302,
-          52.7821
-        ]
-      },
-      {
-        "id": "us6000ufdw",
-        "title": "M5.0 Earthquake - 7 km WNW of Tonos\u00ed, Panama",
-        "category": "Earthquake",
-        "date": "2026-12-03T17:42:52.208000Z",
-        "coordinates": [
-          -80.5021,
-          7.4212
-        ]
-      },
-      {
-        "id": "us6000ufap",
-        "title": "M5.4 Earthquake - 21 km ESE of Tosya, Turkey",
-        "category": "Earthquake",
-        "date": "2026-12-03T12:01:41.826000Z",
-        "coordinates": [
-          34.2592,
-          40.9149
-        ]
       }
     ]
   },
   "asteroids": {
     "asteroids": [
-      {
-        "name": "(2019 VS5)",
-        "hazardous": false,
-        "diameter_m": 136,
-        "close_approach_date": "2026-12-07",
-        "miss_distance_km": 10320978,
-        "velocity_kmh": 53993
-      },
-      {
-        "name": "(2008 JY30)",
-        "hazardous": false,
-        "diameter_m": 995,
-        "close_approach_date": "2026-12-07",
-        "miss_distance_km": 26504644,
-        "velocity_kmh": 83744
-      },
-      {
-        "name": "(2020 KW7)",
-        "hazardous": false,
-        "diameter_m": 597,
-        "close_approach_date": "2026-12-07",
-        "miss_distance_km": 29285680,
-        "velocity_kmh": 45400
-      },
-      {
-        "name": "679757 (2020 KW7)",
-        "hazardous": false,
-        "diameter_m": 597,
-        "close_approach_date": "2026-12-07",
-        "miss_distance_km": 29285698,
-        "velocity_kmh": 45400
-      },
-      {
-        "name": "(2005 WS3)",
-        "hazardous": false,
-        "diameter_m": 337,
-        "close_approach_date": "2026-12-07",
-        "miss_distance_km": 60568231,
-        "velocity_kmh": 98755
-      },
       {
         "name": "(2016 NV)",
         "hazardous": true,
@@ -238,59 +198,99 @@
         "close_approach_date": "2026-12-08",
         "miss_distance_km": 54473894,
         "velocity_kmh": 60037
+      },
+      {
+        "name": "(2015 VC105)",
+        "hazardous": false,
+        "diameter_m": 54,
+        "close_approach_date": "2026-12-08",
+        "miss_distance_km": 65442715,
+        "velocity_kmh": 62297
+      },
+      {
+        "name": "494690 (2004 JQ1)",
+        "hazardous": true,
+        "diameter_m": 568,
+        "close_approach_date": "2026-12-09",
+        "miss_distance_km": 9040540,
+        "velocity_kmh": 76555
+      },
+      {
+        "name": "(2008 YN2)",
+        "hazardous": false,
+        "diameter_m": 33,
+        "close_approach_date": "2026-12-09",
+        "miss_distance_km": 16765576,
+        "velocity_kmh": 13905
+      },
+      {
+        "name": "(2019 XQ1)",
+        "hazardous": false,
+        "diameter_m": 51,
+        "close_approach_date": "2026-12-09",
+        "miss_distance_km": 24368708,
+        "velocity_kmh": 50123
+      },
+      {
+        "name": "528807 (2009 BL71)",
+        "hazardous": false,
+        "diameter_m": 229,
+        "close_approach_date": "2026-12-09",
+        "miss_distance_km": 56124961,
+        "velocity_kmh": 71488
       }
     ]
   },
   "weather": {
-    "city": "Zagreb",
-    "temp_c": -2.4,
-    "feels_c": -2.4,
-    "humidity": 87,
-    "condition": "Mist",
-    "description": "mist",
-    "icon": "50n",
-    "wind_kmh": 3.7
+    "city": "Donji grad",
+    "temp_c": -3.3,
+    "feels_c": -6.4,
+    "humidity": 93,
+    "condition": "Clear",
+    "description": "clear sky",
+    "icon": "01d",
+    "wind_kmh": 7.4
   },
   "forecast_today": {
     "date": "2026-12-08",
-    "city": "Zagreb",
-    "temp_min_c": -2.7,
-    "temp_max_c": 4.4,
-    "humidity": 84,
+    "city": "Donji grad",
+    "temp_min_c": -3.3,
+    "temp_max_c": 4.9,
+    "humidity": 85,
     "condition": "Clouds",
     "description": "clouds",
-    "icon": "50n",
-    "wind_kmh": 1.8,
-    "samples": 9
+    "icon": "01d",
+    "wind_kmh": 3.4,
+    "samples": 5
   },
   "forecast": {
     "date": "2026-12-09",
-    "city": "Zagreb",
-    "temp_min_c": -0.6,
-    "temp_max_c": 3.5,
-    "humidity": 86,
+    "city": "Donji grad",
+    "temp_min_c": -0.4,
+    "temp_max_c": 5,
+    "humidity": 83,
     "condition": "Clouds",
     "description": "overcast clouds",
     "icon": "04d",
-    "wind_kmh": 1.9
+    "wind_kmh": 2.0
   },
   "forecast_day_after": {
     "date": "2026-12-10",
-    "city": "Zagreb",
-    "temp_min_c": 0.2,
-    "temp_max_c": 6.2,
-    "humidity": 90,
+    "city": "Donji grad",
+    "temp_min_c": 0.0,
+    "temp_max_c": 6.0,
+    "humidity": 89,
     "condition": "Clouds",
-    "description": "scattered clouds",
-    "icon": "03d",
-    "wind_kmh": 4.5
+    "description": "few clouds",
+    "icon": "02d",
+    "wind_kmh": 4.6
   },
   "uv": {
-    "uv": 0.0,
+    "uv": 1.5,
     "band": "low",
-    "daily_max": 1.7,
+    "daily_max": 1.8,
     "peak_time": "2026-12-08T12:00",
-    "safe_minutes": null,
+    "safe_minutes": 111,
     "skin_type": 2,
     "hourly": [
       {
@@ -335,7 +335,7 @@
       },
       {
         "time": "2026-12-08T10:00",
-        "uv": 0.9
+        "uv": 1.0
       },
       {
         "time": "2026-12-08T11:00",
@@ -343,11 +343,11 @@
       },
       {
         "time": "2026-12-08T12:00",
-        "uv": 1.7
+        "uv": 1.8
       },
       {
         "time": "2026-12-08T13:00",
-        "uv": 1.6
+        "uv": 1.4
       },
       {
         "time": "2026-12-08T14:00",
@@ -355,7 +355,7 @@
       },
       {
         "time": "2026-12-08T15:00",
-        "uv": 0.6
+        "uv": 0.7
       },
       {
         "time": "2026-12-08T16:00",
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-08T00:33:28+01:00"
+    "fetched_at": "2026-12-08T10:45:22+01:00"
   }
 }
