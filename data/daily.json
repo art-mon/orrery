@@ -6,6 +6,56 @@
   "events": {
     "events": [
       {
+        "id": "us6000uhct",
+        "title": "M5.1 Earthquake - 37 km S of Kimbe, Papua New Guinea",
+        "category": "Earthquake",
+        "date": "2026-12-09T21:41:45.367000Z",
+        "coordinates": [
+          150.0753,
+          -5.8802
+        ]
+      },
+      {
+        "id": "us6000uhb3",
+        "title": "M5.0 Earthquake - 61 km SSW of Trenggalek, Indonesia",
+        "category": "Earthquake",
+        "date": "2026-12-09T18:01:23.179000Z",
+        "coordinates": [
+          111.4983,
+          -8.5909
+        ]
+      },
+      {
+        "id": "us6000uh7x",
+        "title": "M5.9 Earthquake - western Indian-Antarctic Ridge",
+        "category": "Earthquake",
+        "date": "2026-12-09T14:49:05.132000Z",
+        "coordinates": [
+          123.7123,
+          -48.8764
+        ]
+      },
+      {
+        "id": "us6000uh77",
+        "title": "M5.3 Earthquake - 268 km SSE of Tabiauan, Philippines",
+        "category": "Earthquake",
+        "date": "2026-12-09T11:07:18.213000Z",
+        "coordinates": [
+          122.9091,
+          3.8238
+        ]
+      },
+      {
+        "id": "us6000uh6v",
+        "title": "M5.1 Earthquake - 25 km SSW of Lae, Papua New Guinea",
+        "category": "Earthquake",
+        "date": "2026-12-09T09:08:54.566000Z",
+        "coordinates": [
+          146.9016,
+          -6.9292
+        ]
+      },
+      {
         "id": "us6000uh2w",
         "title": "M5.4 Earthquake - 270 km SE of Attu Station, Alaska",
         "category": "Earthquake",
@@ -104,56 +154,6 @@
           154.1799,
           -9.8918
         ]
-      },
-      {
-        "id": "us6000ug1q",
-        "title": "M5.6 Earthquake - 108 km NNE of Bangkalan, Indonesia",
-        "category": "Earthquake",
-        "date": "2026-12-06T06:03:19.431000Z",
-        "coordinates": [
-          113.084,
-          -6.1264
-        ]
-      },
-      {
-        "id": "us6000ufvn",
-        "title": "M6.1 Earthquake - southern East Pacific Rise",
-        "category": "Earthquake",
-        "date": "2026-12-05T05:49:35.412000Z",
-        "coordinates": [
-          -124.3657,
-          -56.0877
-        ]
-      },
-      {
-        "id": "us6000ufsm",
-        "title": "M6.4 Earthquake - Fiji region",
-        "category": "Earthquake",
-        "date": "2026-12-04T22:15:57.515000Z",
-        "coordinates": [
-          -179.6413,
-          -21.8333
-        ]
-      },
-      {
-        "id": "us6000ufpy",
-        "title": "M5.0 Earthquake - Prince Edward Islands region",
-        "category": "Earthquake",
-        "date": "2026-12-04T18:30:30.971000Z",
-        "coordinates": [
-          41.571,
-          -43.8307
-        ]
-      },
-      {
-        "id": "us6000uflx",
-        "title": "M5.3 Earthquake - 113 km WNW of Lata, Solomon Islands",
-        "category": "Earthquake",
-        "date": "2026-12-04T12:47:24.141000Z",
-        "coordinates": [
-          164.7775,
-          -10.5212
-        ]
       }
     ]
   },
@@ -196,7 +196,7 @@
         "hazardous": false,
         "diameter_m": 711,
         "close_approach_date": "2026-12-10",
-        "miss_distance_km": 21652180,
+        "miss_distance_km": 21652179,
         "velocity_kmh": 32221
       },
       {
@@ -243,9 +243,9 @@
   },
   "weather": {
     "city": "Zagreb",
-    "temp_c": 0.9,
-    "feels_c": 0.9,
-    "humidity": 84,
+    "temp_c": 2.6,
+    "feels_c": 2.6,
+    "humidity": 83,
     "condition": "Clear",
     "description": "clear sky",
     "icon": "01n",
@@ -254,41 +254,41 @@
   "forecast_today": {
     "date": "2026-12-09",
     "city": "Zagreb",
-    "temp_min_c": -1.8,
-    "temp_max_c": 4.0,
-    "humidity": 82,
-    "condition": "Clouds",
-    "description": "clouds",
+    "temp_min_c": 2.6,
+    "temp_max_c": 2.6,
+    "humidity": 83,
+    "condition": "Clear",
+    "description": "clear",
     "icon": "01n",
-    "wind_kmh": 2.4,
-    "samples": 6
+    "wind_kmh": 3.7,
+    "samples": 1
   },
   "forecast": {
     "date": "2026-12-10",
     "city": "Zagreb",
     "temp_min_c": -1.4,
-    "temp_max_c": 6.0,
-    "humidity": 88,
+    "temp_max_c": 5.0,
+    "humidity": 90,
     "condition": "Clouds",
-    "description": "few clouds",
-    "icon": "02d",
-    "wind_kmh": 4.2
+    "description": "scattered clouds",
+    "icon": "03d",
+    "wind_kmh": 4.5
   },
   "forecast_day_after": {
     "date": "2026-12-11",
     "city": "Zagreb",
-    "temp_min_c": -0.3,
-    "temp_max_c": 6.8,
-    "humidity": 90,
+    "temp_min_c": 0.6,
+    "temp_max_c": 7.5,
+    "humidity": 89,
     "condition": "Rain",
-    "description": "overcast clouds",
+    "description": "broken clouds",
     "icon": "04d",
-    "wind_kmh": 3.7
+    "wind_kmh": 4.9
   },
   "uv": {
     "uv": 0.0,
     "band": "low",
-    "daily_max": 1.4,
+    "daily_max": 1.6,
     "peak_time": "2026-12-09T12:00",
     "safe_minutes": null,
     "skin_type": 2,
@@ -335,23 +335,23 @@
       },
       {
         "time": "2026-12-09T10:00",
-        "uv": 0.8
+        "uv": 0.9
       },
       {
         "time": "2026-12-09T11:00",
-        "uv": 1.2
-      },
-      {
-        "time": "2026-12-09T12:00",
-        "uv": 1.4
-      },
-      {
-        "time": "2026-12-09T13:00",
         "uv": 1.3
       },
       {
+        "time": "2026-12-09T12:00",
+        "uv": 1.6
+      },
+      {
+        "time": "2026-12-09T13:00",
+        "uv": 1.4
+      },
+      {
         "time": "2026-12-09T14:00",
-        "uv": 1.0
+        "uv": 1.1
       },
       {
         "time": "2026-12-09T15:00",
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-09T07:23:30+01:00"
+    "fetched_at": "2026-12-09T23:00:32+01:00"
   }
 }
