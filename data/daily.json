@@ -1,10 +1,50 @@
 {
   "generated": "2026-12-11",
   "apod": {
-    "error": "HTTPSConnectionPool(host='api.nasa.gov', port=443): Read timed out. (read timeout=10)"
+    "error": "503 Server Error: Service Unavailable for url: https://api.nasa.gov/planetary/apod?api_key=yfd7roIVefAGFw0bhPilw6Wnby8oweeCEga8asPl"
   },
   "events": {
     "events": [
+      {
+        "id": "us7000u5ly",
+        "title": "M5.0 Earthquake - 104 km E of Tomioka, Japan",
+        "category": "Earthquake",
+        "date": "2026-12-11T15:53:29.259000Z",
+        "coordinates": [
+          142.1856,
+          37.2411
+        ]
+      },
+      {
+        "id": "us7000u5lg",
+        "title": "M5.1 Earthquake - 238 km W of Adak, Alaska",
+        "category": "Earthquake",
+        "date": "2026-12-11T13:20:00.264000Z",
+        "coordinates": [
+          179.9356,
+          51.6345
+        ]
+      },
+      {
+        "id": "us7000u5ld",
+        "title": "M5.0 Earthquake - 77 km ENE of Mutsu, Japan",
+        "category": "Earthquake",
+        "date": "2026-12-11T12:58:22.665000Z",
+        "coordinates": [
+          141.998,
+          41.6642
+        ]
+      },
+      {
+        "id": "aka2026yltogv",
+        "title": "M5.2 Earthquake - 8 km NNW of Minto, Alaska",
+        "category": "Earthquake",
+        "date": "2026-12-11T05:00:44.616000Z",
+        "coordinates": [
+          -149.4,
+          65.228
+        ]
+      },
       {
         "id": "us7000u5ic",
         "title": "M5.0 Earthquake - 81 km S of Panguna, Papua New Guinea",
@@ -114,46 +154,6 @@
           151.7435,
           -5.2975
         ]
-      },
-      {
-        "id": "us6000ugx6",
-        "title": "M5.0 Earthquake - 180 km SE of Hihifo, Tonga",
-        "category": "Earthquake",
-        "date": "2026-12-08T01:28:51.251000Z",
-        "coordinates": [
-          -172.6446,
-          -17.1496
-        ]
-      },
-      {
-        "id": "us6000ugww",
-        "title": "M5.0 Earthquake - 18 km NNE of Labuan Lombok, Indonesia",
-        "category": "Earthquake",
-        "date": "2026-12-08T01:03:45.602000Z",
-        "coordinates": [
-          116.7154,
-          -8.3377
-        ]
-      },
-      {
-        "id": "us6000ug9m",
-        "title": "M5.0 Earthquake - 133 km ENE of Diego de Almagro, Chile",
-        "category": "Earthquake",
-        "date": "2026-12-07T13:12:14.683000Z",
-        "coordinates": [
-          -68.8516,
-          -25.8565
-        ]
-      },
-      {
-        "id": "us6000ug75",
-        "title": "M5.0 Earthquake - 6 km WNW of Santa Ana Huista, Guatemala",
-        "category": "Earthquake",
-        "date": "2026-12-07T01:08:45.021000Z",
-        "coordinates": [
-          -91.8821,
-          15.697
-        ]
       }
     ]
   },
@@ -243,33 +243,33 @@
   },
   "weather": {
     "city": "Zagreb",
-    "temp_c": 7.0,
-    "feels_c": 7.0,
-    "humidity": 78,
+    "temp_c": 4.8,
+    "feels_c": 3.7,
+    "humidity": 74,
     "condition": "Clear",
     "description": "clear sky",
     "icon": "01n",
-    "wind_kmh": 3.7
+    "wind_kmh": 5.5
   },
   "forecast_today": {
     "date": "2026-12-11",
     "city": "Zagreb",
-    "temp_min_c": 3.2,
-    "temp_max_c": 14.4,
-    "humidity": 87,
-    "condition": "Clouds",
-    "description": "clouds",
+    "temp_min_c": 4.8,
+    "temp_max_c": 4.8,
+    "humidity": 74,
+    "condition": "Clear",
+    "description": "clear",
     "icon": "01n",
-    "wind_kmh": 5.0,
-    "samples": 7
+    "wind_kmh": 5.5,
+    "samples": 1
   },
   "forecast": {
     "date": "2026-12-12",
     "city": "Zagreb",
-    "temp_min_c": 0.0,
-    "temp_max_c": 12.2,
-    "humidity": 88,
-    "condition": "Clear",
+    "temp_min_c": -1.2,
+    "temp_max_c": 10.6,
+    "humidity": 87,
+    "condition": "Clouds",
     "description": "few clouds",
     "icon": "02d",
     "wind_kmh": 3.5
@@ -277,18 +277,18 @@
   "forecast_day_after": {
     "date": "2026-12-13",
     "city": "Zagreb",
-    "temp_min_c": -1.2,
-    "temp_max_c": 5.3,
-    "humidity": 80,
+    "temp_min_c": 2.0,
+    "temp_max_c": 11.7,
+    "humidity": 82,
     "condition": "Clouds",
-    "description": "scattered clouds",
-    "icon": "03d",
+    "description": "overcast clouds",
+    "icon": "04d",
     "wind_kmh": 4.2
   },
   "uv": {
     "uv": 0.0,
     "band": "low",
-    "daily_max": 1.5,
+    "daily_max": 1.6,
     "peak_time": "2026-12-11T12:00",
     "safe_minutes": null,
     "skin_type": 2,
@@ -335,27 +335,27 @@
       },
       {
         "time": "2026-12-11T10:00",
-        "uv": 0.6
+        "uv": 0.7
       },
       {
         "time": "2026-12-11T11:00",
-        "uv": 1.1
+        "uv": 0.9
       },
       {
         "time": "2026-12-11T12:00",
-        "uv": 1.5
+        "uv": 1.6
       },
       {
         "time": "2026-12-11T13:00",
-        "uv": 1.3
+        "uv": 1.6
       },
       {
         "time": "2026-12-11T14:00",
-        "uv": 0.6
+        "uv": 0.7
       },
       {
         "time": "2026-12-11T15:00",
-        "uv": 0.1
+        "uv": 0.2
       },
       {
         "time": "2026-12-11T16:00",
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-11T05:07:20+01:00"
+    "fetched_at": "2026-12-11T22:41:41+01:00"
   }
 }
