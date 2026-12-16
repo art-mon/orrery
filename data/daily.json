@@ -6,6 +6,16 @@
   "events": {
     "events": [
       {
+        "id": "us7000u6me",
+        "title": "M5.7 Earthquake - Rat Islands, Aleutian Islands, Alaska",
+        "category": "Earthquake",
+        "date": "2026-12-16T21:13:03.171000Z",
+        "coordinates": [
+          178.1755,
+          52.3021
+        ]
+      },
+      {
         "id": "us7000u6ik",
         "title": "M5.2 Earthquake - southeast of Easter Island",
         "category": "Earthquake",
@@ -144,16 +154,6 @@
           105.3684,
           35.8443
         ]
-      },
-      {
-        "id": "us7000u61d",
-        "title": "M5.4 Earthquake - 266 km ESE of Attu Station, Alaska",
-        "category": "Earthquake",
-        "date": "2026-12-13T19:45:44.514000Z",
-        "coordinates": [
-          176.6626,
-          51.7446
-        ]
       }
     ]
   },
@@ -242,55 +242,55 @@
     ]
   },
   "weather": {
-    "city": "Donji grad",
-    "temp_c": 9.2,
-    "feels_c": 9.2,
-    "humidity": 67,
-    "condition": "Clouds",
-    "description": "few clouds",
-    "icon": "02d",
-    "wind_kmh": 3.7
+    "city": "Zagreb",
+    "temp_c": 4.8,
+    "feels_c": 3.7,
+    "humidity": 83,
+    "condition": "Mist",
+    "description": "mist",
+    "icon": "50n",
+    "wind_kmh": 5.5
   },
   "forecast_today": {
     "date": "2026-12-16",
-    "city": "Zagreb",
+    "city": "Donji grad",
     "temp_min_c": 4.8,
-    "temp_max_c": 9.2,
-    "humidity": 71,
-    "condition": "Clouds",
-    "description": "clouds",
-    "icon": "02d",
-    "wind_kmh": 3.4,
-    "samples": 4
+    "temp_max_c": 4.8,
+    "humidity": 83,
+    "condition": "Mist",
+    "description": "mist",
+    "icon": "50n",
+    "wind_kmh": 5.5,
+    "samples": 1
   },
   "forecast": {
     "date": "2026-12-17",
-    "city": "Zagreb",
-    "temp_min_c": 2.1,
-    "temp_max_c": 15.5,
-    "humidity": 91,
+    "city": "Donji grad",
+    "temp_min_c": 2.4,
+    "temp_max_c": 14.9,
+    "humidity": 90,
     "condition": "Clouds",
     "description": "broken clouds",
     "icon": "04d",
-    "wind_kmh": 6.4
+    "wind_kmh": 6.3
   },
   "forecast_day_after": {
     "date": "2026-12-18",
-    "city": "Zagreb",
-    "temp_min_c": 3.4,
-    "temp_max_c": 10.8,
-    "humidity": 88,
+    "city": "Donji grad",
+    "temp_min_c": 2.6,
+    "temp_max_c": 16.2,
+    "humidity": 90,
     "condition": "Clouds",
     "description": "overcast clouds",
     "icon": "04d",
-    "wind_kmh": 10.0
+    "wind_kmh": 8.8
   },
   "uv": {
-    "uv": 0.7,
+    "uv": 0.0,
     "band": "low",
     "daily_max": 1.7,
     "peak_time": "2026-12-16T12:00",
-    "safe_minutes": 238,
+    "safe_minutes": null,
     "skin_type": 2,
     "hourly": [
       {
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-16T14:57:04+01:00"
+    "fetched_at": "2026-12-16T23:04:49+01:00"
   }
 }
