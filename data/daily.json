@@ -1,10 +1,50 @@
 {
   "generated": "2026-12-16",
   "apod": {
-    "error": "503 Server Error: Service Unavailable for url: https://api.nasa.gov/planetary/apod?api_key=yfd7roIVefAGFw0bhPilw6Wnby8oweeCEga8asPl"
+    "error": "HTTPSConnectionPool(host='api.nasa.gov', port=443): Read timed out. (read timeout=10)"
   },
   "events": {
     "events": [
+      {
+        "id": "us7000u6ik",
+        "title": "M5.2 Earthquake - southeast of Easter Island",
+        "category": "Earthquake",
+        "date": "2026-12-16T10:53:59.428000Z",
+        "coordinates": [
+          -100.7414,
+          -35.9789
+        ]
+      },
+      {
+        "id": "us7000u6ia",
+        "title": "M5.0 Earthquake - 277 km SSW of Severo-Kuril\u2019sk, Russia",
+        "category": "Earthquake",
+        "date": "2026-12-16T09:47:06.959000Z",
+        "coordinates": [
+          154.3261,
+          48.4697
+        ]
+      },
+      {
+        "id": "us7000u6hb",
+        "title": "M5.4 Earthquake - 91 km SW of El Palmarcito, Mexico",
+        "category": "Earthquake",
+        "date": "2026-12-16T05:59:49.675000Z",
+        "coordinates": [
+          -93.887,
+          14.994
+        ]
+      },
+      {
+        "id": "us7000u6h6",
+        "title": "M5.0 Earthquake - 150 km ENE of Santa Cruz das Flores, Portugal",
+        "category": "Earthquake",
+        "date": "2026-12-16T04:53:17.389000Z",
+        "coordinates": [
+          -29.559,
+          40.0722
+        ]
+      },
       {
         "id": "us7000u6fx",
         "title": "M5.7 Earthquake - Bonin Islands, Japan region",
@@ -114,46 +154,6 @@
           176.6626,
           51.7446
         ]
-      },
-      {
-        "id": "us7000u616",
-        "title": "M5.1 Earthquake - 144 km ESE of Kimbe, Papua New Guinea",
-        "category": "Earthquake",
-        "date": "2026-12-13T18:15:12.991000Z",
-        "coordinates": [
-          151.2795,
-          -6.1878
-        ]
-      },
-      {
-        "id": "us7000u5zg",
-        "title": "M5.0 Earthquake - 212 km ESE of Yigo Village, Guam",
-        "category": "Earthquake",
-        "date": "2026-12-13T08:55:31.659000Z",
-        "coordinates": [
-          146.7936,
-          13.0897
-        ]
-      },
-      {
-        "id": "us7000u5za",
-        "title": "M5.1 Earthquake - 15 km SW of Lata, Solomon Islands",
-        "category": "Earthquake",
-        "date": "2026-12-13T08:39:06.191000Z",
-        "coordinates": [
-          165.6932,
-          -10.8235
-        ]
-      },
-      {
-        "id": "us7000u5xh",
-        "title": "M5.0 Earthquake - Mariana Islands region",
-        "category": "Earthquake",
-        "date": "2026-12-13T01:15:54.844000Z",
-        "coordinates": [
-          143.9904,
-          21.783
-        ]
       }
     ]
   },
@@ -243,54 +243,54 @@
   },
   "weather": {
     "city": "Donji grad",
-    "temp_c": 2.2,
-    "feels_c": 0.7,
-    "humidity": 87,
-    "condition": "Fog",
-    "description": "fog",
-    "icon": "50n",
-    "wind_kmh": 5.5
+    "temp_c": 9.2,
+    "feels_c": 9.2,
+    "humidity": 67,
+    "condition": "Clouds",
+    "description": "few clouds",
+    "icon": "02d",
+    "wind_kmh": 3.7
   },
   "forecast_today": {
     "date": "2026-12-16",
-    "city": "City of Zagreb",
-    "temp_min_c": 1.3,
-    "temp_max_c": 12.4,
-    "humidity": 86,
+    "city": "Zagreb",
+    "temp_min_c": 4.8,
+    "temp_max_c": 9.2,
+    "humidity": 71,
     "condition": "Clouds",
     "description": "clouds",
-    "icon": "50n",
-    "wind_kmh": 2.6,
-    "samples": 8
+    "icon": "02d",
+    "wind_kmh": 3.4,
+    "samples": 4
   },
   "forecast": {
     "date": "2026-12-17",
-    "city": "City of Zagreb",
-    "temp_min_c": 2.7,
-    "temp_max_c": 16,
-    "humidity": 88,
+    "city": "Zagreb",
+    "temp_min_c": 2.1,
+    "temp_max_c": 15.5,
+    "humidity": 91,
     "condition": "Clouds",
-    "description": "overcast clouds",
+    "description": "broken clouds",
     "icon": "04d",
-    "wind_kmh": 7.2
+    "wind_kmh": 6.4
   },
   "forecast_day_after": {
     "date": "2026-12-18",
-    "city": "City of Zagreb",
-    "temp_min_c": 3.3,
+    "city": "Zagreb",
+    "temp_min_c": 3.4,
     "temp_max_c": 10.8,
     "humidity": 88,
     "condition": "Clouds",
     "description": "overcast clouds",
     "icon": "04d",
-    "wind_kmh": 8.9
+    "wind_kmh": 10.0
   },
   "uv": {
-    "uv": 0.0,
+    "uv": 0.7,
     "band": "low",
     "daily_max": 1.7,
     "peak_time": "2026-12-16T12:00",
-    "safe_minutes": null,
+    "safe_minutes": 238,
     "skin_type": 2,
     "hourly": [
       {
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-16T03:47:25+01:00"
+    "fetched_at": "2026-12-16T14:57:04+01:00"
   }
 }
