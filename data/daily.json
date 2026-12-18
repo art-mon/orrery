@@ -7,7 +7,7 @@
     "events": [
       {
         "id": "us7000u727",
-        "title": "M7.1 Earthquake - 75 km ENE of Shikotan, Russia",
+        "title": "M7.1 Earthquake - East of Hokkaido, Japan",
         "category": "Earthquake",
         "date": "2026-12-18T12:54:45.853000Z",
         "coordinates": [
@@ -243,54 +243,54 @@
   },
   "weather": {
     "city": "Donji grad",
-    "temp_c": 15.7,
-    "feels_c": 14.7,
-    "humidity": 51,
-    "condition": "Clouds",
-    "description": "few clouds",
-    "icon": "02d",
-    "wind_kmh": 29.6
+    "temp_c": 14.2,
+    "feels_c": 13.5,
+    "humidity": 68,
+    "condition": "Clear",
+    "description": "clear sky",
+    "icon": "01n",
+    "wind_kmh": 18.5
   },
   "forecast_today": {
     "date": "2026-12-18",
     "city": "Donji grad",
-    "temp_min_c": 14.3,
-    "temp_max_c": 15.8,
-    "humidity": 58,
+    "temp_min_c": 13.9,
+    "temp_max_c": 14.2,
+    "humidity": 70,
     "condition": "Clouds",
     "description": "clouds",
-    "icon": "02d",
-    "wind_kmh": 18.7,
-    "samples": 4
+    "icon": "01n",
+    "wind_kmh": 15.2,
+    "samples": 2
   },
   "forecast": {
     "date": "2026-12-19",
     "city": "Donji grad",
-    "temp_min_c": 8.6,
-    "temp_max_c": 18.2,
-    "humidity": 87,
+    "temp_min_c": 7.5,
+    "temp_max_c": 19.4,
+    "humidity": 85,
     "condition": "Clouds",
-    "description": "light rain",
-    "icon": "10d",
-    "wind_kmh": 10.1
+    "description": "scattered clouds",
+    "icon": "03d",
+    "wind_kmh": 10.7
   },
   "forecast_day_after": {
     "date": "2026-12-20",
     "city": "Donji grad",
-    "temp_min_c": 6.8,
+    "temp_min_c": 7.5,
     "temp_max_c": 15.2,
-    "humidity": 88,
+    "humidity": 86,
     "condition": "Rain",
     "description": "broken clouds",
     "icon": "04d",
-    "wind_kmh": 11.0
+    "wind_kmh": 12.0
   },
   "uv": {
-    "uv": 0.8,
+    "uv": 0.0,
     "band": "low",
     "daily_max": 1.5,
     "peak_time": "2026-12-18T13:00",
-    "safe_minutes": 208,
+    "safe_minutes": null,
     "skin_type": 2,
     "hourly": [
       {
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-18T14:37:50+01:00"
+    "fetched_at": "2026-12-18T19:38:09+01:00"
   }
 }
