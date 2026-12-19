@@ -6,6 +6,36 @@
   "events": {
     "events": [
       {
+        "id": "us7000u78j",
+        "title": "M5.7 Earthquake - 252 km SE of Masohi, Indonesia",
+        "category": "Earthquake",
+        "date": "2026-12-19T06:03:01.622000Z",
+        "coordinates": [
+          130.4188,
+          -5.059
+        ]
+      },
+      {
+        "id": "us7000u78e",
+        "title": "M5.5 Earthquake - 56 km S of Champerico, Guatemala",
+        "category": "Earthquake",
+        "date": "2026-12-19T04:56:46.701000Z",
+        "coordinates": [
+          -91.9133,
+          13.7809
+        ]
+      },
+      {
+        "id": "us7000u78b",
+        "title": "M5.3 Earthquake - 45 km SSE of Champerico, Guatemala",
+        "category": "Earthquake",
+        "date": "2026-12-19T04:12:31.922000Z",
+        "coordinates": [
+          -91.8242,
+          13.8943
+        ]
+      },
+      {
         "id": "us7000u775",
         "title": "M5.0 Earthquake - central Mid-Atlantic Ridge",
         "category": "Earthquake",
@@ -124,36 +154,6 @@
           178.2,
           52.3539
         ]
-      },
-      {
-        "id": "us7000u6ik",
-        "title": "M5.2 Earthquake - southeast of Easter Island",
-        "category": "Earthquake",
-        "date": "2026-12-16T10:53:59.428000Z",
-        "coordinates": [
-          -100.7414,
-          -35.9789
-        ]
-      },
-      {
-        "id": "us7000u6ia",
-        "title": "M5.0 Earthquake - 277 km SSW of Severo-Kuril\u2019sk, Russia",
-        "category": "Earthquake",
-        "date": "2026-12-16T09:47:06.959000Z",
-        "coordinates": [
-          154.3261,
-          48.4697
-        ]
-      },
-      {
-        "id": "us7000u6hb",
-        "title": "M5.4 Earthquake - 91 km SW of El Palmarcito, Mexico",
-        "category": "Earthquake",
-        "date": "2026-12-16T05:59:49.675000Z",
-        "coordinates": [
-          -93.887,
-          14.994
-        ]
       }
     ]
   },
@@ -242,53 +242,53 @@
     ]
   },
   "weather": {
-    "city": "City of Zagreb",
-    "temp_c": 12.0,
-    "feels_c": 11.4,
-    "humidity": 80,
-    "condition": "Clear",
-    "description": "clear sky",
-    "icon": "01n",
-    "wind_kmh": 13.0
+    "city": "Zagreb",
+    "temp_c": 9.8,
+    "feels_c": 8.9,
+    "humidity": 86,
+    "condition": "Clouds",
+    "description": "scattered clouds",
+    "icon": "03d",
+    "wind_kmh": 7.4
   },
   "forecast_today": {
     "date": "2026-12-19",
-    "city": "Donji grad",
-    "temp_min_c": 11.4,
-    "temp_max_c": 19.4,
+    "city": "Zagreb",
+    "temp_min_c": 9.8,
+    "temp_max_c": 14.9,
     "humidity": 83,
     "condition": "Clouds",
     "description": "clouds",
-    "icon": "01n",
-    "wind_kmh": 11.0,
-    "samples": 8
+    "icon": "03d",
+    "wind_kmh": 12.5,
+    "samples": 6
   },
   "forecast": {
     "date": "2026-12-20",
-    "city": "Donji grad",
-    "temp_min_c": 9.0,
-    "temp_max_c": 21.8,
-    "humidity": 88,
+    "city": "Zagreb",
+    "temp_min_c": 9.2,
+    "temp_max_c": 18.7,
+    "humidity": 86,
     "condition": "Clouds",
     "description": "overcast clouds",
     "icon": "04d",
-    "wind_kmh": 11.2
+    "wind_kmh": 12.0
   },
   "forecast_day_after": {
     "date": "2026-12-21",
-    "city": "Donji grad",
-    "temp_min_c": 7.0,
-    "temp_max_c": 8.8,
-    "humidity": 96,
+    "city": "Zagreb",
+    "temp_min_c": 6.7,
+    "temp_max_c": 8.9,
+    "humidity": 95,
     "condition": "Rain",
     "description": "light rain",
     "icon": "10d",
-    "wind_kmh": 4.4
+    "wind_kmh": 4.0
   },
   "uv": {
-    "uv": 0.0,
+    "uv": 0.1,
     "band": "low",
-    "daily_max": 1.1,
+    "daily_max": 0.9,
     "peak_time": "2026-12-19T12:00",
     "safe_minutes": null,
     "skin_type": 2,
@@ -331,7 +331,7 @@
       },
       {
         "time": "2026-12-19T09:00",
-        "uv": 0.1
+        "uv": 0.3
       },
       {
         "time": "2026-12-19T10:00",
@@ -339,23 +339,23 @@
       },
       {
         "time": "2026-12-19T11:00",
-        "uv": 0.9
+        "uv": 0.6
       },
       {
         "time": "2026-12-19T12:00",
-        "uv": 1.1
+        "uv": 0.9
       },
       {
         "time": "2026-12-19T13:00",
-        "uv": 1.1
+        "uv": 0.6
       },
       {
         "time": "2026-12-19T14:00",
-        "uv": 1.1
+        "uv": 0.2
       },
       {
         "time": "2026-12-19T15:00",
-        "uv": 0.7
+        "uv": 0.8
       },
       {
         "time": "2026-12-19T16:00",
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-19T02:53:32+01:00"
+    "fetched_at": "2026-12-19T08:26:22+01:00"
   }
 }
