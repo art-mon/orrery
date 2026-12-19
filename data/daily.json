@@ -243,54 +243,54 @@
   },
   "weather": {
     "city": "Zagreb",
-    "temp_c": 9.8,
-    "feels_c": 8.9,
-    "humidity": 86,
-    "condition": "Clouds",
-    "description": "scattered clouds",
-    "icon": "03d",
-    "wind_kmh": 7.4
+    "temp_c": 13.7,
+    "feels_c": 13.2,
+    "humidity": 79,
+    "condition": "Clear",
+    "description": "clear sky",
+    "icon": "01d",
+    "wind_kmh": 11.1
   },
   "forecast_today": {
     "date": "2026-12-19",
     "city": "Zagreb",
-    "temp_min_c": 9.8,
-    "temp_max_c": 14.9,
-    "humidity": 83,
-    "condition": "Clouds",
-    "description": "clouds",
-    "icon": "03d",
-    "wind_kmh": 12.5,
-    "samples": 6
+    "temp_min_c": 12.0,
+    "temp_max_c": 13.7,
+    "humidity": 81,
+    "condition": "Clear",
+    "description": "clear",
+    "icon": "01d",
+    "wind_kmh": 12.2,
+    "samples": 4
   },
   "forecast": {
     "date": "2026-12-20",
     "city": "Zagreb",
-    "temp_min_c": 9.2,
-    "temp_max_c": 18.7,
-    "humidity": 86,
+    "temp_min_c": 9.5,
+    "temp_max_c": 18.9,
+    "humidity": 80,
     "condition": "Clouds",
     "description": "overcast clouds",
     "icon": "04d",
-    "wind_kmh": 12.0
+    "wind_kmh": 12.4
   },
   "forecast_day_after": {
     "date": "2026-12-21",
     "city": "Zagreb",
-    "temp_min_c": 6.7,
-    "temp_max_c": 8.9,
+    "temp_min_c": 6.4,
+    "temp_max_c": 14.9,
     "humidity": 95,
     "condition": "Rain",
     "description": "light rain",
     "icon": "10d",
-    "wind_kmh": 4.0
+    "wind_kmh": 4.2
   },
   "uv": {
-    "uv": 0.1,
+    "uv": 0.6,
     "band": "low",
-    "daily_max": 0.9,
-    "peak_time": "2026-12-19T12:00",
-    "safe_minutes": null,
+    "daily_max": 1.2,
+    "peak_time": "2026-12-19T14:00",
+    "safe_minutes": 303,
     "skin_type": 2,
     "hourly": [
       {
@@ -339,23 +339,23 @@
       },
       {
         "time": "2026-12-19T11:00",
-        "uv": 0.6
+        "uv": 0.5
       },
       {
         "time": "2026-12-19T12:00",
-        "uv": 0.9
+        "uv": 1.0
       },
       {
         "time": "2026-12-19T13:00",
-        "uv": 0.6
-      },
-      {
-        "time": "2026-12-19T14:00",
         "uv": 0.2
       },
       {
+        "time": "2026-12-19T14:00",
+        "uv": 1.2
+      },
+      {
         "time": "2026-12-19T15:00",
-        "uv": 0.8
+        "uv": 0.6
       },
       {
         "time": "2026-12-19T16:00",
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-19T08:26:22+01:00"
+    "fetched_at": "2026-12-19T14:50:07+01:00"
   }
 }
