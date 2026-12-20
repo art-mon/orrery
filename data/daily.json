@@ -242,33 +242,33 @@
     ]
   },
   "weather": {
-    "city": "Zagreb",
-    "temp_c": 17.0,
-    "feels_c": 16.3,
-    "humidity": 57,
-    "condition": "Clear",
-    "description": "clear sky",
-    "icon": "01n",
-    "wind_kmh": 22.2
+    "city": "Donji grad",
+    "temp_c": 15.9,
+    "feels_c": 15.3,
+    "humidity": 66,
+    "condition": "Rain",
+    "description": "light rain",
+    "icon": "10n",
+    "wind_kmh": 11.1
   },
   "forecast_today": {
     "date": "2026-12-20",
-    "city": "Zagreb",
-    "temp_min_c": 16.2,
-    "temp_max_c": 17.0,
-    "humidity": 61,
-    "condition": "Clear",
-    "description": "clear",
-    "icon": "01n",
-    "wind_kmh": 13.6,
-    "samples": 3
+    "city": "Donji grad",
+    "temp_min_c": 15.9,
+    "temp_max_c": 15.9,
+    "humidity": 66,
+    "condition": "Rain",
+    "description": "rain",
+    "icon": "10n",
+    "wind_kmh": 11.1,
+    "samples": 2
   },
   "forecast": {
     "date": "2026-12-21",
-    "city": "Zagreb",
+    "city": "Donji grad",
     "temp_min_c": 9.4,
-    "temp_max_c": 14.0,
-    "humidity": 93,
+    "temp_max_c": 14.9,
+    "humidity": 91,
     "condition": "Rain",
     "description": "light rain",
     "icon": "10d",
@@ -276,7 +276,7 @@
   },
   "forecast_day_after": {
     "date": "2026-12-22",
-    "city": "Zagreb",
+    "city": "Donji grad",
     "temp_min_c": 4.9,
     "temp_max_c": 10.1,
     "humidity": 94,
@@ -351,7 +351,7 @@
       },
       {
         "time": "2026-12-20T14:00",
-        "uv": 0.3
+        "uv": 0.6
       },
       {
         "time": "2026-12-20T15:00",
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-20T17:47:56+01:00"
+    "fetched_at": "2026-12-20T21:26:25+01:00"
   }
 }
