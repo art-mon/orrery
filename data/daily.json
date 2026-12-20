@@ -1,10 +1,20 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "apod": {
     "error": "503 Server Error: Service Unavailable for url: https://api.nasa.gov/planetary/apod?api_key=yfd7roIVefAGFw0bhPilw6Wnby8oweeCEga8asPl"
   },
   "events": {
     "events": [
+      {
+        "id": "us7000u7bn",
+        "title": "M5.8 Earthquake - 34 km ESE of Erci\u015f, Turkey",
+        "category": "Earthquake",
+        "date": "2026-12-19T21:36:22.332000Z",
+        "coordinates": [
+          43.7259,
+          38.91
+        ]
+      },
       {
         "id": "us7000u78j",
         "title": "M5.7 Earthquake - 252 km SE of Masohi, Indonesia",
@@ -144,77 +154,11 @@
           25.7779,
           -52.726
         ]
-      },
-      {
-        "id": "us7000u6me",
-        "title": "M5.7 Earthquake - Rat Islands, Aleutian Islands, Alaska",
-        "category": "Earthquake",
-        "date": "2026-12-16T21:13:02.197000Z",
-        "coordinates": [
-          178.2,
-          52.3539
-        ]
       }
     ]
   },
   "asteroids": {
     "asteroids": [
-      {
-        "name": "(2018 FQ4)",
-        "hazardous": false,
-        "diameter_m": 23,
-        "close_approach_date": "2026-12-19",
-        "miss_distance_km": 6411951,
-        "velocity_kmh": 37490
-      },
-      {
-        "name": "(2016 XR1)",
-        "hazardous": false,
-        "diameter_m": 85,
-        "close_approach_date": "2026-12-19",
-        "miss_distance_km": 34002035,
-        "velocity_kmh": 22328
-      },
-      {
-        "name": "(2015 MN116)",
-        "hazardous": false,
-        "diameter_m": 667,
-        "close_approach_date": "2026-12-19",
-        "miss_distance_km": 36839185,
-        "velocity_kmh": 110034
-      },
-      {
-        "name": "(2014 XU6)",
-        "hazardous": false,
-        "diameter_m": 94,
-        "close_approach_date": "2026-12-19",
-        "miss_distance_km": 40176904,
-        "velocity_kmh": 74584
-      },
-      {
-        "name": "(2019 YB4)",
-        "hazardous": false,
-        "diameter_m": 26,
-        "close_approach_date": "2026-12-19",
-        "miss_distance_km": 57332699,
-        "velocity_kmh": 63250
-      },
-      {
-        "name": "(2019 EO)",
-        "hazardous": false,
-        "diameter_m": 137,
-        "close_approach_date": "2026-12-19",
-        "miss_distance_km": 63237854,
-        "velocity_kmh": 50880
-      },
-      {
-        "name": "(2019 XH2)",
-        "hazardous": false,
-        "diameter_m": 10,
-        "close_approach_date": "2026-12-19",
-        "miss_distance_km": 66527175,
-        "velocity_kmh": 66617
-      },
       {
         "name": "(2017 BW)",
         "hazardous": false,
@@ -238,158 +182,214 @@
         "close_approach_date": "2026-12-20",
         "miss_distance_km": 32187785,
         "velocity_kmh": 17833
+      },
+      {
+        "name": "(2014 GS1)",
+        "hazardous": false,
+        "diameter_m": 27,
+        "close_approach_date": "2026-12-20",
+        "miss_distance_km": 64173647,
+        "velocity_kmh": 54890
+      },
+      {
+        "name": "(2013 UX2)",
+        "hazardous": false,
+        "diameter_m": 9,
+        "close_approach_date": "2026-12-21",
+        "miss_distance_km": 10054978,
+        "velocity_kmh": 10765
+      },
+      {
+        "name": "(2018 RO5)",
+        "hazardous": false,
+        "diameter_m": 45,
+        "close_approach_date": "2026-12-21",
+        "miss_distance_km": 32062667,
+        "velocity_kmh": 21707
+      },
+      {
+        "name": "(2009 WQ6)",
+        "hazardous": false,
+        "diameter_m": 9,
+        "close_approach_date": "2026-12-21",
+        "miss_distance_km": 35477010,
+        "velocity_kmh": 34539
+      },
+      {
+        "name": "(2006 TL)",
+        "hazardous": false,
+        "diameter_m": 99,
+        "close_approach_date": "2026-12-21",
+        "miss_distance_km": 54375014,
+        "velocity_kmh": 35077
+      },
+      {
+        "name": "(2015 XG352)",
+        "hazardous": false,
+        "diameter_m": 47,
+        "close_approach_date": "2026-12-21",
+        "miss_distance_km": 71603365,
+        "velocity_kmh": 101413
+      },
+      {
+        "name": "(2019 MG2)",
+        "hazardous": false,
+        "diameter_m": 222,
+        "close_approach_date": "2026-12-21",
+        "miss_distance_km": 71610954,
+        "velocity_kmh": 78625
       }
     ]
   },
   "weather": {
-    "city": "Donji grad",
-    "temp_c": 9.8,
-    "feels_c": 7.7,
-    "humidity": 83,
+    "city": "Zagreb",
+    "temp_c": 9.4,
+    "feels_c": 8.9,
+    "humidity": 82,
     "condition": "Clear",
     "description": "clear sky",
     "icon": "01n",
-    "wind_kmh": 14.8
+    "wind_kmh": 5.5
   },
   "forecast_today": {
-    "date": "2026-12-19",
-    "city": "Donji grad",
-    "temp_min_c": 9.8,
-    "temp_max_c": 9.8,
-    "humidity": 83,
-    "condition": "Clear",
-    "description": "clear",
+    "date": "2026-12-20",
+    "city": "City of Zagreb",
+    "temp_min_c": 9.2,
+    "temp_max_c": 19.4,
+    "humidity": 78,
+    "condition": "Clouds",
+    "description": "clouds",
     "icon": "01n",
-    "wind_kmh": 14.8,
-    "samples": 1
+    "wind_kmh": 12.3,
+    "samples": 8
   },
   "forecast": {
-    "date": "2026-12-20",
-    "city": "Donji grad",
-    "temp_min_c": 9.9,
-    "temp_max_c": 19.4,
-    "humidity": 80,
-    "condition": "Clouds",
-    "description": "overcast clouds",
-    "icon": "04d",
-    "wind_kmh": 12.4
-  },
-  "forecast_day_after": {
     "date": "2026-12-21",
-    "city": "Donji grad",
+    "city": "City of Zagreb",
     "temp_min_c": 4.4,
     "temp_max_c": 14.5,
     "humidity": 92,
-    "condition": "Clouds",
+    "condition": "Rain",
     "description": "overcast clouds",
     "icon": "04d",
     "wind_kmh": 4.7
   },
+  "forecast_day_after": {
+    "date": "2026-12-22",
+    "city": "City of Zagreb",
+    "temp_min_c": 3.7,
+    "temp_max_c": 7.2,
+    "humidity": 95,
+    "condition": "Rain",
+    "description": "broken clouds",
+    "icon": "04d",
+    "wind_kmh": 3.3
+  },
   "uv": {
     "uv": 0.0,
     "band": "low",
-    "daily_max": 1.2,
-    "peak_time": "2026-12-19T14:00",
+    "daily_max": 1.1,
+    "peak_time": "2026-12-20T11:00",
     "safe_minutes": null,
     "skin_type": 2,
     "hourly": [
       {
-        "time": "2026-12-19T00:00",
+        "time": "2026-12-20T00:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-19T01:00",
+        "time": "2026-12-20T01:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-19T02:00",
+        "time": "2026-12-20T02:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-19T03:00",
+        "time": "2026-12-20T03:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-19T04:00",
+        "time": "2026-12-20T04:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-19T05:00",
+        "time": "2026-12-20T05:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-19T06:00",
+        "time": "2026-12-20T06:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-19T07:00",
+        "time": "2026-12-20T07:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-19T08:00",
+        "time": "2026-12-20T08:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-19T09:00",
+        "time": "2026-12-20T09:00",
         "uv": 0.3
       },
       {
-        "time": "2026-12-19T10:00",
+        "time": "2026-12-20T10:00",
+        "uv": 0.8
+      },
+      {
+        "time": "2026-12-20T11:00",
+        "uv": 1.1
+      },
+      {
+        "time": "2026-12-20T12:00",
+        "uv": 1.1
+      },
+      {
+        "time": "2026-12-20T13:00",
+        "uv": 0.3
+      },
+      {
+        "time": "2026-12-20T14:00",
         "uv": 0.2
       },
       {
-        "time": "2026-12-19T11:00",
-        "uv": 0.5
+        "time": "2026-12-20T15:00",
+        "uv": 0.1
       },
       {
-        "time": "2026-12-19T12:00",
-        "uv": 1.0
+        "time": "2026-12-20T16:00",
+        "uv": 0.1
       },
       {
-        "time": "2026-12-19T13:00",
-        "uv": 0.2
-      },
-      {
-        "time": "2026-12-19T14:00",
-        "uv": 1.2
-      },
-      {
-        "time": "2026-12-19T15:00",
-        "uv": 0.6
-      },
-      {
-        "time": "2026-12-19T16:00",
-        "uv": 0.2
-      },
-      {
-        "time": "2026-12-19T17:00",
+        "time": "2026-12-20T17:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-19T18:00",
+        "time": "2026-12-20T18:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-19T19:00",
+        "time": "2026-12-20T19:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-19T20:00",
+        "time": "2026-12-20T20:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-19T21:00",
+        "time": "2026-12-20T21:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-19T22:00",
+        "time": "2026-12-20T22:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-19T23:00",
+        "time": "2026-12-20T23:00",
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-19T22:52:24+01:00"
+    "fetched_at": "2026-12-20T01:26:49+01:00"
   }
 }
