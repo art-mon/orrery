@@ -1,10 +1,30 @@
 {
   "generated": "2026-12-21",
   "apod": {
-    "error": "503 Server Error: Service Unavailable for url: https://api.nasa.gov/planetary/apod?api_key=yfd7roIVefAGFw0bhPilw6Wnby8oweeCEga8asPl"
+    "error": "HTTPSConnectionPool(host='api.nasa.gov', port=443): Read timed out. (read timeout=10)"
   },
   "events": {
     "events": [
+      {
+        "id": "us7000u7lg",
+        "title": "M5.3 Earthquake - 32 km ESE of Erci\u015f, Turkey",
+        "category": "Earthquake",
+        "date": "2026-12-21T12:40:37.432000Z",
+        "coordinates": [
+          43.6766,
+          38.866
+        ]
+      },
+      {
+        "id": "us7000u7kb",
+        "title": "M5.0 Earthquake - 8 km NE of La Cocha, Argentina",
+        "category": "Earthquake",
+        "date": "2026-12-21T07:23:11.957000Z",
+        "coordinates": [
+          -65.5325,
+          -27.7143
+        ]
+      },
       {
         "id": "us7000u7f6",
         "title": "M5.2 Earthquake - 185 km NE of Neiafu, Tonga",
@@ -134,26 +154,6 @@
           147.6085,
           44.0264
         ]
-      },
-      {
-        "id": "us7000u6yx",
-        "title": "M5.9 Earthquake - 76 km SSW of Ende, Indonesia",
-        "category": "Earthquake",
-        "date": "2026-12-18T07:06:48.168000Z",
-        "coordinates": [
-          121.3981,
-          -9.4871
-        ]
-      },
-      {
-        "id": "us7000u6ya",
-        "title": "M5.2 Earthquake - 52 km ENE of Ossora, Russia",
-        "category": "Earthquake",
-        "date": "2026-12-18T03:45:23.218000Z",
-        "coordinates": [
-          163.9563,
-          59.3649
-        ]
       }
     ]
   },
@@ -242,54 +242,54 @@
     ]
   },
   "weather": {
-    "city": "Zagreb",
-    "temp_c": 9.8,
+    "city": "City of Zagreb",
+    "temp_c": 10.4,
     "feels_c": 9.8,
-    "humidity": 91,
+    "humidity": 88,
     "condition": "Clouds",
-    "description": "few clouds",
-    "icon": "02d",
-    "wind_kmh": 1.8
+    "description": "broken clouds",
+    "icon": "04n",
+    "wind_kmh": 11.1
   },
   "forecast_today": {
     "date": "2026-12-21",
     "city": "Zagreb",
-    "temp_min_c": 9.0,
-    "temp_max_c": 11.2,
-    "humidity": 93,
+    "temp_min_c": 9.7,
+    "temp_max_c": 10.4,
+    "humidity": 89,
     "condition": "Clouds",
     "description": "clouds",
-    "icon": "02d",
-    "wind_kmh": 4.0,
-    "samples": 6
+    "icon": "04n",
+    "wind_kmh": 6.8,
+    "samples": 3
   },
   "forecast": {
     "date": "2026-12-22",
     "city": "Zagreb",
-    "temp_min_c": 4.4,
-    "temp_max_c": 11.4,
+    "temp_min_c": 6.7,
+    "temp_max_c": 11,
     "humidity": 94,
     "condition": "Clouds",
     "description": "overcast clouds",
     "icon": "04d",
-    "wind_kmh": 2.9
+    "wind_kmh": 3.9
   },
   "forecast_day_after": {
     "date": "2026-12-23",
     "city": "Zagreb",
-    "temp_min_c": 2.1,
-    "temp_max_c": 6.9,
-    "humidity": 92,
+    "temp_min_c": 2.2,
+    "temp_max_c": 9.1,
+    "humidity": 94,
     "condition": "Clouds",
     "description": "overcast clouds",
     "icon": "04d",
-    "wind_kmh": 3.8
+    "wind_kmh": 3.3
   },
   "uv": {
     "uv": 0.0,
     "band": "low",
-    "daily_max": 1.1,
-    "peak_time": "2026-12-21T14:00",
+    "daily_max": 1.2,
+    "peak_time": "2026-12-21T12:00",
     "safe_minutes": null,
     "skin_type": 2,
     "hourly": [
@@ -335,7 +335,7 @@
       },
       {
         "time": "2026-12-21T10:00",
-        "uv": 0.4
+        "uv": 0.2
       },
       {
         "time": "2026-12-21T11:00",
@@ -343,11 +343,11 @@
       },
       {
         "time": "2026-12-21T12:00",
-        "uv": 0.8
+        "uv": 1.2
       },
       {
         "time": "2026-12-21T13:00",
-        "uv": 0.6
+        "uv": 0.9
       },
       {
         "time": "2026-12-21T14:00",
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-21T07:50:38+01:00"
+    "fetched_at": "2026-12-21T17:36:11+01:00"
   }
 }
