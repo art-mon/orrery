@@ -160,62 +160,6 @@
   "asteroids": {
     "asteroids": [
       {
-        "name": "(2013 UX2)",
-        "hazardous": false,
-        "diameter_m": 9,
-        "close_approach_date": "2026-12-21",
-        "miss_distance_km": 10054978,
-        "velocity_kmh": 10765
-      },
-      {
-        "name": "(2018 RO5)",
-        "hazardous": false,
-        "diameter_m": 45,
-        "close_approach_date": "2026-12-21",
-        "miss_distance_km": 32062667,
-        "velocity_kmh": 21707
-      },
-      {
-        "name": "(2009 WQ6)",
-        "hazardous": false,
-        "diameter_m": 9,
-        "close_approach_date": "2026-12-21",
-        "miss_distance_km": 35477010,
-        "velocity_kmh": 34539
-      },
-      {
-        "name": "(2006 TL)",
-        "hazardous": false,
-        "diameter_m": 99,
-        "close_approach_date": "2026-12-21",
-        "miss_distance_km": 54375014,
-        "velocity_kmh": 35077
-      },
-      {
-        "name": "(2015 XG352)",
-        "hazardous": false,
-        "diameter_m": 47,
-        "close_approach_date": "2026-12-21",
-        "miss_distance_km": 71603365,
-        "velocity_kmh": 101413
-      },
-      {
-        "name": "(2019 MG2)",
-        "hazardous": false,
-        "diameter_m": 222,
-        "close_approach_date": "2026-12-21",
-        "miss_distance_km": 71610954,
-        "velocity_kmh": 78625
-      },
-      {
-        "name": "(2014 YC)",
-        "hazardous": false,
-        "diameter_m": 209,
-        "close_approach_date": "2026-12-21",
-        "miss_distance_km": 71951907,
-        "velocity_kmh": 60852
-      },
-      {
         "name": "(2020 AZ1)",
         "hazardous": false,
         "diameter_m": 28,
@@ -238,37 +182,93 @@
         "close_approach_date": "2026-12-22",
         "miss_distance_km": 65671710,
         "velocity_kmh": 16933
+      },
+      {
+        "name": "(2012 YK)",
+        "hazardous": false,
+        "diameter_m": 149,
+        "close_approach_date": "2026-12-22",
+        "miss_distance_km": 73161165,
+        "velocity_kmh": 92079
+      },
+      {
+        "name": "(2003 YR1)",
+        "hazardous": false,
+        "diameter_m": 216,
+        "close_approach_date": "2026-12-23",
+        "miss_distance_km": 14178409,
+        "velocity_kmh": 63554
+      },
+      {
+        "name": "208023 (1999 AQ10)",
+        "hazardous": true,
+        "diameter_m": 466,
+        "close_approach_date": "2026-12-23",
+        "miss_distance_km": 29642577,
+        "velocity_kmh": 22507
+      },
+      {
+        "name": "(2013 DU)",
+        "hazardous": false,
+        "diameter_m": 99,
+        "close_approach_date": "2026-12-23",
+        "miss_distance_km": 33116483,
+        "velocity_kmh": 43632
+      },
+      {
+        "name": "(2016 LC2)",
+        "hazardous": false,
+        "diameter_m": 261,
+        "close_approach_date": "2026-12-23",
+        "miss_distance_km": 35156885,
+        "velocity_kmh": 47689
+      },
+      {
+        "name": "(2018 YA3)",
+        "hazardous": false,
+        "diameter_m": 161,
+        "close_approach_date": "2026-12-23",
+        "miss_distance_km": 53657896,
+        "velocity_kmh": 19461
+      },
+      {
+        "name": "(2019 WD)",
+        "hazardous": false,
+        "diameter_m": 33,
+        "close_approach_date": "2026-12-23",
+        "miss_distance_km": 54766874,
+        "velocity_kmh": 72157
       }
     ]
   },
   "weather": {
-    "city": "Donji grad",
-    "temp_c": 9.2,
-    "feels_c": 9.2,
+    "city": "Zagreb",
+    "temp_c": 8.7,
+    "feels_c": 8.7,
     "humidity": 91,
-    "condition": "Mist",
-    "description": "mist",
-    "icon": "50n",
+    "condition": "Rain",
+    "description": "light rain",
+    "icon": "10n",
     "wind_kmh": 1.8
   },
   "forecast_today": {
     "date": "2026-12-22",
     "city": "Donji grad",
-    "temp_min_c": 7.2,
-    "temp_max_c": 10.3,
-    "humidity": 94,
+    "temp_min_c": 6.9,
+    "temp_max_c": 10.1,
+    "humidity": 93,
     "condition": "Clouds",
     "description": "clouds",
-    "icon": "50n",
-    "wind_kmh": 3.3,
-    "samples": 9
+    "icon": "10n",
+    "wind_kmh": 2.5,
+    "samples": 7
   },
   "forecast": {
     "date": "2026-12-23",
     "city": "Donji grad",
-    "temp_min_c": 2.4,
-    "temp_max_c": 8.9,
-    "humidity": 94,
+    "temp_min_c": 2.1,
+    "temp_max_c": 9.4,
+    "humidity": 92,
     "condition": "Clouds",
     "description": "overcast clouds",
     "icon": "04d",
@@ -277,13 +277,13 @@
   "forecast_day_after": {
     "date": "2026-12-24",
     "city": "Donji grad",
-    "temp_min_c": 0.5,
-    "temp_max_c": 4.6,
-    "humidity": 96,
-    "condition": "Rain",
+    "temp_min_c": 0.1,
+    "temp_max_c": 4.9,
+    "humidity": 89,
+    "condition": "Clouds",
     "description": "overcast clouds",
     "icon": "04d",
-    "wind_kmh": 4.6
+    "wind_kmh": 4.2
   },
   "uv": {
     "uv": 0.0,
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-22T00:26:47+01:00"
+    "fetched_at": "2026-12-22T06:30:10+01:00"
   }
 }
