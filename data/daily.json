@@ -1,10 +1,30 @@
 {
   "generated": "2026-12-23",
   "apod": {
-    "error": "503 Server Error: Service Unavailable for url: https://api.nasa.gov/planetary/apod?api_key=yfd7roIVefAGFw0bhPilw6Wnby8oweeCEga8asPl"
+    "error": "HTTPSConnectionPool(host='api.nasa.gov', port=443): Read timed out. (read timeout=10)"
   },
   "events": {
     "events": [
+      {
+        "id": "us7000u85u",
+        "title": "M5.1 Earthquake - 124 km S of Kokopo, Papua New Guinea",
+        "category": "Earthquake",
+        "date": "2026-12-23T20:12:15.246000Z",
+        "coordinates": [
+          152.2608,
+          -5.4651
+        ]
+      },
+      {
+        "id": "us7000u83r",
+        "title": "M5.3 Earthquake - South Sandwich Islands region",
+        "category": "Earthquake",
+        "date": "2026-12-23T16:21:55.041000Z",
+        "coordinates": [
+          -25.2217,
+          -57.7781
+        ]
+      },
       {
         "id": "us7000u837",
         "title": "M5.0 Earthquake - Southwest Indian Ridge",
@@ -134,26 +154,6 @@
           43.7259,
           38.91
         ]
-      },
-      {
-        "id": "us7000u78j",
-        "title": "M5.7 Earthquake - 252 km SE of Masohi, Indonesia",
-        "category": "Earthquake",
-        "date": "2026-12-19T06:03:01.622000Z",
-        "coordinates": [
-          130.4188,
-          -5.059
-        ]
-      },
-      {
-        "id": "us7000u78e",
-        "title": "M5.5 Earthquake - 56 km S of Champerico, Guatemala",
-        "category": "Earthquake",
-        "date": "2026-12-19T04:56:46.701000Z",
-        "coordinates": [
-          -91.9133,
-          13.7809
-        ]
       }
     ]
   },
@@ -242,30 +242,30 @@
     ]
   },
   "weather": {
-    "city": "Zagreb",
-    "temp_c": 9.2,
-    "feels_c": 8.8,
-    "humidity": 78,
-    "condition": "Clouds",
-    "description": "few clouds",
-    "icon": "02n",
+    "city": "Donji grad",
+    "temp_c": 4.8,
+    "feels_c": 3.7,
+    "humidity": 90,
+    "condition": "Fog",
+    "description": "fog",
+    "icon": "50n",
     "wind_kmh": 5.5
   },
   "forecast_today": {
     "date": "2026-12-23",
-    "city": "Zagreb",
-    "temp_min_c": 7.1,
-    "temp_max_c": 9.2,
-    "humidity": 84,
-    "condition": "Clouds",
-    "description": "clouds",
-    "icon": "02n",
-    "wind_kmh": 3.8,
-    "samples": 3
+    "city": "City of Zagreb",
+    "temp_min_c": 4.8,
+    "temp_max_c": 4.8,
+    "humidity": 90,
+    "condition": "Fog",
+    "description": "fog",
+    "icon": "50n",
+    "wind_kmh": 5.5,
+    "samples": 1
   },
   "forecast": {
     "date": "2026-12-24",
-    "city": "Zagreb",
+    "city": "City of Zagreb",
     "temp_min_c": 2.6,
     "temp_max_c": 7.2,
     "humidity": 88,
@@ -276,7 +276,7 @@
   },
   "forecast_day_after": {
     "date": "2026-12-25",
-    "city": "Zagreb",
+    "city": "City of Zagreb",
     "temp_min_c": 4.1,
     "temp_max_c": 7.7,
     "humidity": 85,
@@ -355,11 +355,11 @@
       },
       {
         "time": "2026-12-23T15:00",
-        "uv": 0.6
+        "uv": 0.5
       },
       {
         "time": "2026-12-23T16:00",
-        "uv": 0.1
+        "uv": 0.2
       },
       {
         "time": "2026-12-23T17:00",
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-23T16:29:18+01:00"
+    "fetched_at": "2026-12-23T22:02:55+01:00"
   }
 }
