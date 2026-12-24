@@ -6,6 +6,46 @@
   "events": {
     "events": [
       {
+        "id": "us7000u8c3",
+        "title": "M5.0 Earthquake - 17 km NNE of Dharamsala, India",
+        "category": "Earthquake",
+        "date": "2026-12-24T16:23:53.844000Z",
+        "coordinates": [
+          76.39,
+          32.3667
+        ]
+      },
+      {
+        "id": "us7000u8bk",
+        "title": "M5.3 Earthquake - 76 km SSE of Pondaguitan, Philippines",
+        "category": "Earthquake",
+        "date": "2026-12-24T14:37:12.397000Z",
+        "coordinates": [
+          126.344,
+          5.6923
+        ]
+      },
+      {
+        "id": "us7000u8bi",
+        "title": "M5.2 Earthquake - 78 km WSW of Tuapejat, Indonesia",
+        "category": "Earthquake",
+        "date": "2026-12-24T14:22:39.831000Z",
+        "coordinates": [
+          98.8987,
+          -2.1893
+        ]
+      },
+      {
+        "id": "us7000u8b6",
+        "title": "M5.0 Earthquake - south of the Fiji Islands",
+        "category": "Earthquake",
+        "date": "2026-12-24T12:47:37.365000Z",
+        "coordinates": [
+          179.2782,
+          -25.8638
+        ]
+      },
+      {
         "id": "us7000u89z",
         "title": "M5.4 Earthquake - Pacific-Antarctic Ridge",
         "category": "Earthquake",
@@ -114,46 +154,6 @@
           -174.9995,
           52.2169
         ]
-      },
-      {
-        "id": "us7000u7pn",
-        "title": "M5.1 Earthquake - Izu Islands, Japan region",
-        "category": "Earthquake",
-        "date": "2026-12-21T18:55:31.717000Z",
-        "coordinates": [
-          141.4622,
-          29.1149
-        ]
-      },
-      {
-        "id": "us7000u7lg",
-        "title": "M5.3 Earthquake - 32 km ESE of Erci\u015f, Turkey",
-        "category": "Earthquake",
-        "date": "2026-12-21T12:40:37.432000Z",
-        "coordinates": [
-          43.6766,
-          38.866
-        ]
-      },
-      {
-        "id": "us7000u7kb",
-        "title": "M5.0 Earthquake - 8 km NE of La Cocha, Argentina",
-        "category": "Earthquake",
-        "date": "2026-12-21T07:23:11.957000Z",
-        "coordinates": [
-          -65.5325,
-          -27.7143
-        ]
-      },
-      {
-        "id": "us7000u7f6",
-        "title": "M5.2 Earthquake - 185 km NE of Neiafu, Tonga",
-        "category": "Earthquake",
-        "date": "2026-12-20T13:09:25.881000Z",
-        "coordinates": [
-          -172.5998,
-          -17.6194
-        ]
       }
     ]
   },
@@ -243,54 +243,54 @@
   },
   "weather": {
     "city": "Zagreb",
-    "temp_c": -0.3,
-    "feels_c": -3.5,
-    "humidity": 100,
-    "condition": "Fog",
-    "description": "fog",
-    "icon": "50d",
-    "wind_kmh": 9.3
+    "temp_c": 4.2,
+    "feels_c": 4.2,
+    "humidity": 90,
+    "condition": "Rain",
+    "description": "heavy intensity rain",
+    "icon": "10n",
+    "wind_kmh": 3.7
   },
   "forecast_today": {
     "date": "2026-12-24",
-    "city": "City of Zagreb",
-    "temp_min_c": -0.3,
-    "temp_max_c": 5.5,
-    "humidity": 90,
-    "condition": "Clouds",
-    "description": "clouds",
-    "icon": "50d",
-    "wind_kmh": 4.5,
-    "samples": 5
+    "city": "Zagreb",
+    "temp_min_c": 4.2,
+    "temp_max_c": 4.7,
+    "humidity": 89,
+    "condition": "Rain",
+    "description": "rain",
+    "icon": "10n",
+    "wind_kmh": 2.7,
+    "samples": 3
   },
   "forecast": {
     "date": "2026-12-25",
-    "city": "City of Zagreb",
-    "temp_min_c": 4.6,
-    "temp_max_c": 8.4,
-    "humidity": 79,
+    "city": "Zagreb",
+    "temp_min_c": 4.3,
+    "temp_max_c": 9.9,
+    "humidity": 86,
     "condition": "Clouds",
     "description": "broken clouds",
     "icon": "04d",
-    "wind_kmh": 5.2
+    "wind_kmh": 6.2
   },
   "forecast_day_after": {
     "date": "2026-12-26",
-    "city": "City of Zagreb",
-    "temp_min_c": 3.2,
+    "city": "Zagreb",
+    "temp_min_c": -0.0,
     "temp_max_c": 6.7,
-    "humidity": 82,
-    "condition": "Clouds",
-    "description": "scattered clouds",
-    "icon": "03d",
-    "wind_kmh": 3.3
+    "humidity": 87,
+    "condition": "Clear",
+    "description": "broken clouds",
+    "icon": "04d",
+    "wind_kmh": 4.8
   },
   "uv": {
-    "uv": 1.0,
+    "uv": 0.0,
     "band": "low",
-    "daily_max": 1.0,
+    "daily_max": 1.1,
     "peak_time": "2026-12-24T11:00",
-    "safe_minutes": 167,
+    "safe_minutes": null,
     "skin_type": 2,
     "hourly": [
       {
@@ -339,19 +339,19 @@
       },
       {
         "time": "2026-12-24T11:00",
-        "uv": 1.0
+        "uv": 1.1
       },
       {
         "time": "2026-12-24T12:00",
-        "uv": 0.8
+        "uv": 0.9
       },
       {
         "time": "2026-12-24T13:00",
-        "uv": 0.6
+        "uv": 0.7
       },
       {
         "time": "2026-12-24T14:00",
-        "uv": 0.7
+        "uv": 0.9
       },
       {
         "time": "2026-12-24T15:00",
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-24T10:49:16+01:00"
+    "fetched_at": "2026-12-24T18:00:07+01:00"
   }
 }
