@@ -6,6 +6,16 @@
   "events": {
     "events": [
       {
+        "id": "us7000u8fv",
+        "title": "M5.1 Earthquake - 173 km ESE of Gizo, Solomon Islands",
+        "category": "Earthquake",
+        "date": "2026-12-25T09:16:36.739000Z",
+        "coordinates": [
+          158.1527,
+          -8.9773
+        ]
+      },
+      {
         "id": "us7000u8cg",
         "title": "M5.0 Earthquake - Southwest Indian Ridge",
         "category": "Earthquake",
@@ -144,16 +154,6 @@
           -172.1082,
           -17.2391
         ]
-      },
-      {
-        "id": "us7000u7xj",
-        "title": "M5.4 Earthquake - 120 km S of Akureyri, Iceland",
-        "category": "Earthquake",
-        "date": "2026-12-22T17:43:31.332000Z",
-        "coordinates": [
-          -17.7905,
-          64.6137
-        ]
       }
     ]
   },
@@ -243,54 +243,54 @@
   },
   "weather": {
     "city": "Zagreb",
-    "temp_c": 2.6,
-    "feels_c": 2.6,
+    "temp_c": 5.4,
+    "feels_c": 2.9,
     "humidity": 93,
-    "condition": "Rain",
-    "description": "moderate rain",
-    "icon": "10n",
-    "wind_kmh": 1.8
+    "condition": "Clouds",
+    "description": "scattered clouds",
+    "icon": "03d",
+    "wind_kmh": 11.1
   },
   "forecast_today": {
     "date": "2026-12-25",
     "city": "Zagreb",
-    "temp_min_c": 2.6,
-    "temp_max_c": 7.5,
-    "humidity": 87,
-    "condition": "Rain",
-    "description": "rain",
-    "icon": "10n",
-    "wind_kmh": 5.8,
-    "samples": 8
+    "temp_min_c": 2.3,
+    "temp_max_c": 5.4,
+    "humidity": 92,
+    "condition": "Clouds",
+    "description": "clouds",
+    "icon": "03d",
+    "wind_kmh": 7.6,
+    "samples": 5
   },
   "forecast": {
     "date": "2026-12-26",
     "city": "Zagreb",
-    "temp_min_c": 0.5,
-    "temp_max_c": 6.9,
-    "humidity": 86,
-    "condition": "Clear",
-    "description": "scattered clouds",
-    "icon": "03d",
-    "wind_kmh": 4.6
+    "temp_min_c": 1.3,
+    "temp_max_c": 6.5,
+    "humidity": 89,
+    "condition": "Clouds",
+    "description": "overcast clouds",
+    "icon": "04d",
+    "wind_kmh": 3.9
   },
   "forecast_day_after": {
     "date": "2026-12-27",
     "city": "Zagreb",
-    "temp_min_c": 1.6,
+    "temp_min_c": -0.4,
     "temp_max_c": 5.5,
-    "humidity": 87,
+    "humidity": 90,
     "condition": "Clouds",
-    "description": "clear sky",
-    "icon": "01d",
-    "wind_kmh": 3.1
+    "description": "few clouds",
+    "icon": "02d",
+    "wind_kmh": 2.3
   },
   "uv": {
-    "uv": 0.0,
+    "uv": 0.5,
     "band": "low",
-    "daily_max": 1.4,
-    "peak_time": "2026-12-25T13:00",
-    "safe_minutes": null,
+    "daily_max": 0.7,
+    "peak_time": "2026-12-25T12:00",
+    "safe_minutes": 370,
     "skin_type": 2,
     "hourly": [
       {
@@ -335,27 +335,27 @@
       },
       {
         "time": "2026-12-25T10:00",
-        "uv": 0.5
+        "uv": 0.1
       },
       {
         "time": "2026-12-25T11:00",
-        "uv": 0.8
+        "uv": 0.4
       },
       {
         "time": "2026-12-25T12:00",
-        "uv": 0.9
+        "uv": 0.7
       },
       {
         "time": "2026-12-25T13:00",
-        "uv": 1.4
+        "uv": 0.6
       },
       {
         "time": "2026-12-25T14:00",
-        "uv": 1.0
+        "uv": 0.7
       },
       {
         "time": "2026-12-25T15:00",
-        "uv": 0.5
+        "uv": 0.7
       },
       {
         "time": "2026-12-25T16:00",
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-25T03:09:19+01:00"
+    "fetched_at": "2026-12-25T10:52:17+01:00"
   }
 }
