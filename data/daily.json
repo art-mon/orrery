@@ -6,6 +6,16 @@
   "events": {
     "events": [
       {
+        "id": "us7000u8nl",
+        "title": "M5.0 Earthquake - 77 km WNW of Diego de Almagro, Chile",
+        "category": "Earthquake",
+        "date": "2026-12-26T14:57:32.650000Z",
+        "coordinates": [
+          -70.8028,
+          -26.248
+        ]
+      },
+      {
         "id": "us7000u8mq",
         "title": "M5.1 Earthquake - 0 km WNW of Yunjin, China",
         "category": "Earthquake",
@@ -144,16 +154,6 @@
           152.2608,
           -5.4651
         ]
-      },
-      {
-        "id": "us7000u83r",
-        "title": "M5.3 Earthquake - South Sandwich Islands region",
-        "category": "Earthquake",
-        "date": "2026-12-23T16:21:55.041000Z",
-        "coordinates": [
-          -25.2217,
-          -57.7781
-        ]
       }
     ]
   },
@@ -242,55 +242,55 @@
     ]
   },
   "weather": {
-    "city": "City of Zagreb",
-    "temp_c": 5.5,
-    "feels_c": 5.5,
-    "humidity": 84,
+    "city": "Zagreb",
+    "temp_c": 7.0,
+    "feels_c": 6.2,
+    "humidity": 76,
     "condition": "Clouds",
     "description": "overcast clouds",
-    "icon": "04d",
-    "wind_kmh": 3.7
+    "icon": "04n",
+    "wind_kmh": 5.5
   },
   "forecast_today": {
     "date": "2026-12-26",
     "city": "Zagreb",
-    "temp_min_c": 5.5,
-    "temp_max_c": 8.7,
-    "humidity": 85,
+    "temp_min_c": 6.7,
+    "temp_max_c": 7.2,
+    "humidity": 80,
     "condition": "Clouds",
     "description": "clouds",
-    "icon": "04d",
-    "wind_kmh": 3.4,
-    "samples": 5
+    "icon": "04n",
+    "wind_kmh": 4.4,
+    "samples": 3
   },
   "forecast": {
     "date": "2026-12-27",
     "city": "Zagreb",
-    "temp_min_c": 0.9,
-    "temp_max_c": 9.4,
-    "humidity": 93,
+    "temp_min_c": 1.6,
+    "temp_max_c": 9.9,
+    "humidity": 91,
     "condition": "Clouds",
     "description": "overcast clouds",
     "icon": "04d",
-    "wind_kmh": 1.6
+    "wind_kmh": 1.8
   },
   "forecast_day_after": {
     "date": "2026-12-28",
     "city": "Zagreb",
-    "temp_min_c": -0.3,
-    "temp_max_c": 5.0,
-    "humidity": 84,
+    "temp_min_c": 1.6,
+    "temp_max_c": 5.6,
+    "humidity": 82,
     "condition": "Clouds",
     "description": "overcast clouds",
     "icon": "04d",
-    "wind_kmh": 4.7
+    "wind_kmh": 5.1
   },
   "uv": {
-    "uv": 1.2,
+    "uv": 0.0,
     "band": "low",
     "daily_max": 1.6,
     "peak_time": "2026-12-26T12:00",
-    "safe_minutes": 139,
+    "safe_minutes": null,
     "skin_type": 2,
     "hourly": [
       {
@@ -351,11 +351,11 @@
       },
       {
         "time": "2026-12-26T14:00",
-        "uv": 0.8
+        "uv": 0.7
       },
       {
         "time": "2026-12-26T15:00",
-        "uv": 0.3
+        "uv": 0.4
       },
       {
         "time": "2026-12-26T16:00",
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-26T10:24:39+01:00"
+    "fetched_at": "2026-12-26T17:00:18+01:00"
   }
 }
