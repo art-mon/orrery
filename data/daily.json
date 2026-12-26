@@ -242,33 +242,33 @@
     ]
   },
   "weather": {
-    "city": "Zagreb",
-    "temp_c": 7.0,
-    "feels_c": 6.2,
-    "humidity": 76,
+    "city": "City of Zagreb",
+    "temp_c": 6.5,
+    "feels_c": 6.5,
+    "humidity": 82,
     "condition": "Clouds",
     "description": "overcast clouds",
     "icon": "04n",
-    "wind_kmh": 5.5
+    "wind_kmh": 3.7
   },
   "forecast_today": {
     "date": "2026-12-26",
     "city": "Zagreb",
-    "temp_min_c": 6.7,
-    "temp_max_c": 7.2,
-    "humidity": 80,
+    "temp_min_c": 6.5,
+    "temp_max_c": 6.5,
+    "humidity": 82,
     "condition": "Clouds",
     "description": "clouds",
     "icon": "04n",
-    "wind_kmh": 4.4,
-    "samples": 3
+    "wind_kmh": 4.1,
+    "samples": 2
   },
   "forecast": {
     "date": "2026-12-27",
     "city": "Zagreb",
     "temp_min_c": 1.6,
     "temp_max_c": 9.9,
-    "humidity": 91,
+    "humidity": 90,
     "condition": "Clouds",
     "description": "overcast clouds",
     "icon": "04d",
@@ -351,7 +351,7 @@
       },
       {
         "time": "2026-12-26T14:00",
-        "uv": 0.7
+        "uv": 0.9
       },
       {
         "time": "2026-12-26T15:00",
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-26T17:00:18+01:00"
+    "fetched_at": "2026-12-26T21:01:52+01:00"
   }
 }
