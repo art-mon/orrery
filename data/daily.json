@@ -6,6 +6,26 @@
   "events": {
     "events": [
       {
+        "id": "us7000u8rs",
+        "title": "M5.4 Earthquake - 124 km WNW of Ambon, Indonesia",
+        "category": "Earthquake",
+        "date": "2026-12-27T04:03:08.377000Z",
+        "coordinates": [
+          127.2231,
+          -3.1129
+        ]
+      },
+      {
+        "id": "us7000u8ra",
+        "title": "M5.1 Earthquake - 115 km E of Sarangani, Philippines",
+        "category": "Earthquake",
+        "date": "2026-12-27T02:30:34.799000Z",
+        "coordinates": [
+          126.5033,
+          5.326
+        ]
+      },
+      {
         "id": "us7000u8pv",
         "title": "M5.3 Earthquake - South Sandwich Islands region",
         "category": "Earthquake",
@@ -134,26 +154,6 @@
           179.2782,
           -25.8638
         ]
-      },
-      {
-        "id": "us7000u89z",
-        "title": "M5.4 Earthquake - Pacific-Antarctic Ridge",
-        "category": "Earthquake",
-        "date": "2026-12-24T05:55:15.373000Z",
-        "coordinates": [
-          -141.7883,
-          -56.6385
-        ]
-      },
-      {
-        "id": "us7000u89g",
-        "title": "M5.1 Earthquake - 88 km SE of Shinmachi, Japan",
-        "category": "Earthquake",
-        "date": "2026-12-24T04:06:29.632000Z",
-        "coordinates": [
-          141.0788,
-          34.6553
-        ]
       }
     ]
   },
@@ -242,48 +242,48 @@
     ]
   },
   "weather": {
-    "city": "Zagreb",
-    "temp_c": 6.0,
-    "feels_c": 4.1,
-    "humidity": 85,
+    "city": "Donji grad",
+    "temp_c": 4.8,
+    "feels_c": 4.8,
+    "humidity": 84,
     "condition": "Clouds",
-    "description": "overcast clouds",
-    "icon": "04n",
-    "wind_kmh": 9.3
+    "description": "broken clouds",
+    "icon": "04d",
+    "wind_kmh": 3.7
   },
   "forecast_today": {
     "date": "2026-12-27",
-    "city": "City of Zagreb",
-    "temp_min_c": 4.1,
-    "temp_max_c": 9.7,
-    "humidity": 90,
+    "city": "Zagreb",
+    "temp_min_c": 4.7,
+    "temp_max_c": 8.0,
+    "humidity": 88,
     "condition": "Clouds",
     "description": "clouds",
-    "icon": "04n",
-    "wind_kmh": 3.3,
-    "samples": 8
+    "icon": "04d",
+    "wind_kmh": 3.2,
+    "samples": 6
   },
   "forecast": {
     "date": "2026-12-28",
-    "city": "City of Zagreb",
-    "temp_min_c": 1.3,
-    "temp_max_c": 9.8,
-    "humidity": 85,
+    "city": "Zagreb",
+    "temp_min_c": 4.0,
+    "temp_max_c": 9.2,
+    "humidity": 86,
     "condition": "Clouds",
-    "description": "light rain",
-    "icon": "10d",
-    "wind_kmh": 4.5
+    "description": "overcast clouds",
+    "icon": "04d",
+    "wind_kmh": 4.6
   },
   "forecast_day_after": {
     "date": "2026-12-29",
-    "city": "City of Zagreb",
-    "temp_min_c": 1.4,
-    "temp_max_c": 8.2,
-    "humidity": 78,
+    "city": "Zagreb",
+    "temp_min_c": 1.2,
+    "temp_max_c": 8.8,
+    "humidity": 79,
     "condition": "Clear",
     "description": "clear sky",
     "icon": "01d",
-    "wind_kmh": 2.7
+    "wind_kmh": 3.1
   },
   "uv": {
     "uv": 0.0,
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-27T01:20:51+01:00"
+    "fetched_at": "2026-12-27T07:50:03+01:00"
   }
 }
