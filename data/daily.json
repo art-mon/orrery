@@ -1,10 +1,30 @@
 {
   "generated": "2026-12-27",
   "apod": {
-    "error": "503 Server Error: Service Unavailable for url: https://api.nasa.gov/planetary/apod?api_key=yfd7roIVefAGFw0bhPilw6Wnby8oweeCEga8asPl"
+    "error": "HTTPSConnectionPool(host='api.nasa.gov', port=443): Read timed out. (read timeout=10)"
   },
   "events": {
     "events": [
+      {
+        "id": "us7000u8tj",
+        "title": "M5.0 Earthquake - Reykjanes Ridge",
+        "category": "Earthquake",
+        "date": "2026-12-27T11:47:22.498000Z",
+        "coordinates": [
+          -32.7721,
+          57.7208
+        ]
+      },
+      {
+        "id": "us7000u8sg",
+        "title": "M5.0 Earthquake - South Sandwich Islands region",
+        "category": "Earthquake",
+        "date": "2026-12-27T08:41:30.972000Z",
+        "coordinates": [
+          -27.9694,
+          -60.0381
+        ]
+      },
       {
         "id": "us7000u8rs",
         "title": "M5.4 Earthquake - 124 km WNW of Ambon, Indonesia",
@@ -134,26 +154,6 @@
           126.344,
           5.6923
         ]
-      },
-      {
-        "id": "us7000u8bi",
-        "title": "M5.2 Earthquake - 78 km WSW of Tuapejat, Indonesia",
-        "category": "Earthquake",
-        "date": "2026-12-24T14:22:39.831000Z",
-        "coordinates": [
-          98.8987,
-          -2.1893
-        ]
-      },
-      {
-        "id": "us7000u8b6",
-        "title": "M5.0 Earthquake - south of the Fiji Islands",
-        "category": "Earthquake",
-        "date": "2026-12-24T12:47:37.365000Z",
-        "coordinates": [
-          179.2782,
-          -25.8638
-        ]
       }
     ]
   },
@@ -242,55 +242,55 @@
     ]
   },
   "weather": {
-    "city": "Donji grad",
-    "temp_c": 4.8,
-    "feels_c": 4.8,
-    "humidity": 84,
+    "city": "Zagreb",
+    "temp_c": 7.6,
+    "feels_c": 5.3,
+    "humidity": 72,
     "condition": "Clouds",
     "description": "broken clouds",
     "icon": "04d",
-    "wind_kmh": 3.7
+    "wind_kmh": 13.0
   },
   "forecast_today": {
     "date": "2026-12-27",
-    "city": "Zagreb",
-    "temp_min_c": 4.7,
-    "temp_max_c": 8.0,
-    "humidity": 88,
+    "city": "City of Zagreb",
+    "temp_min_c": 5.8,
+    "temp_max_c": 7.6,
+    "humidity": 78,
     "condition": "Clouds",
     "description": "clouds",
     "icon": "04d",
-    "wind_kmh": 3.2,
-    "samples": 6
+    "wind_kmh": 6.4,
+    "samples": 4
   },
   "forecast": {
     "date": "2026-12-28",
-    "city": "Zagreb",
-    "temp_min_c": 4.0,
-    "temp_max_c": 9.2,
-    "humidity": 86,
+    "city": "City of Zagreb",
+    "temp_min_c": 4.3,
+    "temp_max_c": 8.6,
+    "humidity": 87,
     "condition": "Clouds",
     "description": "overcast clouds",
     "icon": "04d",
-    "wind_kmh": 4.6
+    "wind_kmh": 5.0
   },
   "forecast_day_after": {
     "date": "2026-12-29",
-    "city": "Zagreb",
-    "temp_min_c": 1.2,
-    "temp_max_c": 8.8,
+    "city": "City of Zagreb",
+    "temp_min_c": 1.3,
+    "temp_max_c": 8.0,
     "humidity": 79,
     "condition": "Clear",
     "description": "clear sky",
     "icon": "01d",
-    "wind_kmh": 3.1
+    "wind_kmh": 3.0
   },
   "uv": {
-    "uv": 0.0,
+    "uv": 0.3,
     "band": "low",
-    "daily_max": 1.6,
+    "daily_max": 1.7,
     "peak_time": "2026-12-27T12:00",
-    "safe_minutes": null,
+    "safe_minutes": 476,
     "skin_type": 2,
     "hourly": [
       {
@@ -343,7 +343,7 @@
       },
       {
         "time": "2026-12-27T12:00",
-        "uv": 1.6
+        "uv": 1.7
       },
       {
         "time": "2026-12-27T13:00",
@@ -351,11 +351,11 @@
       },
       {
         "time": "2026-12-27T14:00",
-        "uv": 1.1
+        "uv": 0.9
       },
       {
         "time": "2026-12-27T15:00",
-        "uv": 0.6
+        "uv": 0.5
       },
       {
         "time": "2026-12-27T16:00",
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-27T07:50:03+01:00"
+    "fetched_at": "2026-12-27T15:12:39+01:00"
   }
 }
