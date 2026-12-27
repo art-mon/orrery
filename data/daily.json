@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-27",
   "apod": {
-    "error": "HTTPSConnectionPool(host='api.nasa.gov', port=443): Read timed out. (read timeout=10)"
+    "error": "503 Server Error: Service Unavailable for url: https://api.nasa.gov/planetary/apod?api_key=yfd7roIVefAGFw0bhPilw6Wnby8oweeCEga8asPl"
   },
   "events": {
     "events": [
@@ -242,33 +242,33 @@
     ]
   },
   "weather": {
-    "city": "Zagreb",
-    "temp_c": 7.6,
-    "feels_c": 5.3,
-    "humidity": 72,
+    "city": "Donji grad",
+    "temp_c": 6.1,
+    "feels_c": 5.1,
+    "humidity": 81,
     "condition": "Clouds",
-    "description": "broken clouds",
-    "icon": "04d",
-    "wind_kmh": 13.0
+    "description": "few clouds",
+    "icon": "02n",
+    "wind_kmh": 5.5
   },
   "forecast_today": {
     "date": "2026-12-27",
     "city": "City of Zagreb",
     "temp_min_c": 5.8,
-    "temp_max_c": 7.6,
-    "humidity": 78,
-    "condition": "Clouds",
-    "description": "clouds",
-    "icon": "04d",
-    "wind_kmh": 6.4,
-    "samples": 4
+    "temp_max_c": 6.1,
+    "humidity": 83,
+    "condition": "Rain",
+    "description": "rain",
+    "icon": "02n",
+    "wind_kmh": 4.6,
+    "samples": 2
   },
   "forecast": {
     "date": "2026-12-28",
     "city": "City of Zagreb",
-    "temp_min_c": 4.3,
-    "temp_max_c": 8.6,
-    "humidity": 87,
+    "temp_min_c": 4.0,
+    "temp_max_c": 8.2,
+    "humidity": 84,
     "condition": "Clouds",
     "description": "overcast clouds",
     "icon": "04d",
@@ -277,20 +277,20 @@
   "forecast_day_after": {
     "date": "2026-12-29",
     "city": "City of Zagreb",
-    "temp_min_c": 1.3,
+    "temp_min_c": 2.9,
     "temp_max_c": 8.0,
-    "humidity": 79,
-    "condition": "Clear",
+    "humidity": 78,
+    "condition": "Clouds",
     "description": "clear sky",
     "icon": "01d",
-    "wind_kmh": 3.0
+    "wind_kmh": 2.9
   },
   "uv": {
-    "uv": 0.3,
+    "uv": 0.0,
     "band": "low",
     "daily_max": 1.7,
     "peak_time": "2026-12-27T12:00",
-    "safe_minutes": 476,
+    "safe_minutes": null,
     "skin_type": 2,
     "hourly": [
       {
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-27T15:12:39+01:00"
+    "fetched_at": "2026-12-27T20:25:07+01:00"
   }
 }
