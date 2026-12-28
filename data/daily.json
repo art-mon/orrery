@@ -1,10 +1,40 @@
 {
   "generated": "2026-12-28",
   "apod": {
-    "error": "503 Server Error: Service Unavailable for url: https://api.nasa.gov/planetary/apod?api_key=yfd7roIVefAGFw0bhPilw6Wnby8oweeCEga8asPl"
+    "error": "HTTPSConnectionPool(host='api.nasa.gov', port=443): Read timed out. (read timeout=10)"
   },
   "events": {
     "events": [
+      {
+        "id": "us7000u8zz",
+        "title": "M5.0 Earthquake - 29 km W of Fry, Greece",
+        "category": "Earthquake",
+        "date": "2026-12-28T11:26:32.865000Z",
+        "coordinates": [
+          26.6019,
+          35.4687
+        ]
+      },
+      {
+        "id": "us7000u8zv",
+        "title": "M5.0 Earthquake - 37 km WNW of Fry, Greece",
+        "category": "Earthquake",
+        "date": "2026-12-28T10:27:14.919000Z",
+        "coordinates": [
+          26.5551,
+          35.572
+        ]
+      },
+      {
+        "id": "us7000u8z1",
+        "title": "M5.6 Earthquake - 295 km E of Levuka, Fiji",
+        "category": "Earthquake",
+        "date": "2026-12-28T07:08:44.591000Z",
+        "coordinates": [
+          -177.8961,
+          -17.9939
+        ]
+      },
       {
         "id": "us7000u8wt",
         "title": "M5.0 Earthquake - 31 km SW of Ashk\u0101sham, Afghanistan",
@@ -124,36 +154,6 @@
           -70.8028,
           -26.248
         ]
-      },
-      {
-        "id": "us7000u8mq",
-        "title": "M5.1 Earthquake - 0 km WNW of Yunjin, China",
-        "category": "Earthquake",
-        "date": "2026-12-26T08:58:07.116000Z",
-        "coordinates": [
-          105.6369,
-          29.0843
-        ]
-      },
-      {
-        "id": "us7000u8jv",
-        "title": "M5.5 Earthquake - 199 km N of Palu, Indonesia",
-        "category": "Earthquake",
-        "date": "2026-12-25T21:52:23.612000Z",
-        "coordinates": [
-          119.93,
-          0.8933
-        ]
-      },
-      {
-        "id": "us7000u8gw",
-        "title": "M5.0 Earthquake - South Sandwich Islands region",
-        "category": "Earthquake",
-        "date": "2026-12-25T11:45:56.417000Z",
-        "coordinates": [
-          -27.7758,
-          -56.0527
-        ]
       }
     ]
   },
@@ -242,55 +242,55 @@
     ]
   },
   "weather": {
-    "city": "City of Zagreb",
-    "temp_c": 4.2,
-    "feels_c": 2.4,
-    "humidity": 89,
+    "city": "Zagreb",
+    "temp_c": 9.8,
+    "feels_c": 8.0,
+    "humidity": 64,
     "condition": "Clear",
     "description": "clear sky",
-    "icon": "01n",
-    "wind_kmh": 7.4
+    "icon": "01d",
+    "wind_kmh": 13.0
   },
   "forecast_today": {
     "date": "2026-12-28",
     "city": "City of Zagreb",
-    "temp_min_c": 4.2,
-    "temp_max_c": 8.4,
-    "humidity": 82,
+    "temp_min_c": 9.2,
+    "temp_max_c": 9.8,
+    "humidity": 66,
     "condition": "Clouds",
     "description": "clouds",
-    "icon": "01n",
-    "wind_kmh": 5.1,
-    "samples": 7
+    "icon": "01d",
+    "wind_kmh": 7.7,
+    "samples": 4
   },
   "forecast": {
     "date": "2026-12-29",
     "city": "City of Zagreb",
-    "temp_min_c": 2.9,
-    "temp_max_c": 11.1,
-    "humidity": 79,
+    "temp_min_c": 4.9,
+    "temp_max_c": 12.3,
+    "humidity": 77,
     "condition": "Clouds",
-    "description": "clear sky",
-    "icon": "01d",
-    "wind_kmh": 3.0
+    "description": "few clouds",
+    "icon": "02d",
+    "wind_kmh": 3.3
   },
   "forecast_day_after": {
     "date": "2026-12-30",
     "city": "City of Zagreb",
-    "temp_min_c": 0.7,
-    "temp_max_c": 9.1,
-    "humidity": 85,
+    "temp_min_c": 4.1,
+    "temp_max_c": 8.2,
+    "humidity": 87,
     "condition": "Clouds",
     "description": "broken clouds",
     "icon": "04d",
-    "wind_kmh": 8.3
+    "wind_kmh": 8.4
   },
   "uv": {
-    "uv": 0.0,
+    "uv": 0.8,
     "band": "low",
     "daily_max": 1.6,
     "peak_time": "2026-12-28T12:00",
-    "safe_minutes": null,
+    "safe_minutes": 222,
     "skin_type": 2,
     "hourly": [
       {
@@ -339,7 +339,7 @@
       },
       {
         "time": "2026-12-28T11:00",
-        "uv": 1.4
+        "uv": 1.0
       },
       {
         "time": "2026-12-28T12:00",
@@ -347,7 +347,7 @@
       },
       {
         "time": "2026-12-28T13:00",
-        "uv": 1.5
+        "uv": 1.6
       },
       {
         "time": "2026-12-28T14:00",
@@ -359,7 +359,7 @@
       },
       {
         "time": "2026-12-28T16:00",
-        "uv": 0.2
+        "uv": 0.3
       },
       {
         "time": "2026-12-28T17:00",
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-28T05:43:29+01:00"
+    "fetched_at": "2026-12-28T14:53:55+01:00"
   }
 }
