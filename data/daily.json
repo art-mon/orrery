@@ -1,28 +1,28 @@
 {
   "generated": "2026-12-28",
   "apod": {
-    "error": "HTTPSConnectionPool(host='api.nasa.gov', port=443): Read timed out. (read timeout=10)"
+    "error": "503 Server Error: Service Unavailable for url: https://api.nasa.gov/planetary/apod?api_key=yfd7roIVefAGFw0bhPilw6Wnby8oweeCEga8asPl"
   },
   "events": {
     "events": [
       {
         "id": "us7000u8wt",
-        "title": "M5.0 Earthquake - 30 km SW of Ashk\u0101sham, Afghanistan",
+        "title": "M5.0 Earthquake - 31 km SW of Ashk\u0101sham, Afghanistan",
         "category": "Earthquake",
-        "date": "2026-12-27T22:11:39.725000Z",
+        "date": "2026-12-27T22:11:38.834000Z",
         "coordinates": [
-          71.2692,
-          36.5121
+          71.2612,
+          36.5095
         ]
       },
       {
         "id": "us7000u8wr",
-        "title": "M5.3 Earthquake - 39 km NW of Fry, Greece",
+        "title": "M5.3 Earthquake - 43 km NW of Fry, Greece",
         "category": "Earthquake",
-        "date": "2026-12-27T22:04:06.753000Z",
+        "date": "2026-12-27T22:04:06.382000Z",
         "coordinates": [
-          26.5764,
-          35.6289
+          26.53,
+          35.644
         ]
       },
       {
@@ -160,54 +160,6 @@
   "asteroids": {
     "asteroids": [
       {
-        "name": "(2020 AF2)",
-        "hazardous": false,
-        "diameter_m": 68,
-        "close_approach_date": "2026-12-27",
-        "miss_distance_km": 17224365,
-        "velocity_kmh": 27922
-      },
-      {
-        "name": "393569 (2003 JC13)",
-        "hazardous": false,
-        "diameter_m": 518,
-        "close_approach_date": "2026-12-27",
-        "miss_distance_km": 25100799,
-        "velocity_kmh": 26785
-      },
-      {
-        "name": "(2012 UE34)",
-        "hazardous": false,
-        "diameter_m": 130,
-        "close_approach_date": "2026-12-27",
-        "miss_distance_km": 37067825,
-        "velocity_kmh": 13519
-      },
-      {
-        "name": "(2019 AX11)",
-        "hazardous": false,
-        "diameter_m": 59,
-        "close_approach_date": "2026-12-27",
-        "miss_distance_km": 37321321,
-        "velocity_kmh": 66551
-      },
-      {
-        "name": "(2015 UG51)",
-        "hazardous": false,
-        "diameter_m": 41,
-        "close_approach_date": "2026-12-27",
-        "miss_distance_km": 48744694,
-        "velocity_kmh": 27145
-      },
-      {
-        "name": "(2010 BB3)",
-        "hazardous": false,
-        "diameter_m": 532,
-        "close_approach_date": "2026-12-27",
-        "miss_distance_km": 57827837,
-        "velocity_kmh": 16162
-      },
-      {
         "name": "(2015 XN)",
         "hazardous": false,
         "diameter_m": 90,
@@ -238,34 +190,82 @@
         "close_approach_date": "2026-12-28",
         "miss_distance_km": 39377797,
         "velocity_kmh": 68287
+      },
+      {
+        "name": "(2015 PP291)",
+        "hazardous": false,
+        "diameter_m": 1306,
+        "close_approach_date": "2026-12-28",
+        "miss_distance_km": 55820658,
+        "velocity_kmh": 76966
+      },
+      {
+        "name": "(2008 FS6)",
+        "hazardous": false,
+        "diameter_m": 198,
+        "close_approach_date": "2026-12-28",
+        "miss_distance_km": 67747418,
+        "velocity_kmh": 24153
+      },
+      {
+        "name": "(2009 SW171)",
+        "hazardous": false,
+        "diameter_m": 36,
+        "close_approach_date": "2026-12-28",
+        "miss_distance_km": 73327704,
+        "velocity_kmh": 25999
+      },
+      {
+        "name": "(2004 EU22)",
+        "hazardous": false,
+        "diameter_m": 98,
+        "close_approach_date": "2026-12-29",
+        "miss_distance_km": 43967185,
+        "velocity_kmh": 39923
+      },
+      {
+        "name": "(2017 TH2)",
+        "hazardous": false,
+        "diameter_m": 10,
+        "close_approach_date": "2026-12-29",
+        "miss_distance_km": 61958611,
+        "velocity_kmh": 21935
+      },
+      {
+        "name": "(2019 KG2)",
+        "hazardous": false,
+        "diameter_m": 39,
+        "close_approach_date": "2026-12-29",
+        "miss_distance_km": 71401543,
+        "velocity_kmh": 85786
       }
     ]
   },
   "weather": {
-    "city": "Zagreb",
-    "temp_c": 5.9,
-    "feels_c": 3.9,
-    "humidity": 86,
+    "city": "City of Zagreb",
+    "temp_c": 4.2,
+    "feels_c": 2.4,
+    "humidity": 89,
     "condition": "Clear",
     "description": "clear sky",
     "icon": "01n",
-    "wind_kmh": 9.3
+    "wind_kmh": 7.4
   },
   "forecast_today": {
     "date": "2026-12-28",
-    "city": "Zagreb",
-    "temp_min_c": 4.7,
+    "city": "City of Zagreb",
+    "temp_min_c": 4.2,
     "temp_max_c": 8.4,
-    "humidity": 83,
+    "humidity": 82,
     "condition": "Clouds",
     "description": "clouds",
     "icon": "01n",
-    "wind_kmh": 5.0,
-    "samples": 9
+    "wind_kmh": 5.1,
+    "samples": 7
   },
   "forecast": {
     "date": "2026-12-29",
-    "city": "Zagreb",
+    "city": "City of Zagreb",
     "temp_min_c": 2.9,
     "temp_max_c": 11.1,
     "humidity": 79,
@@ -276,7 +276,7 @@
   },
   "forecast_day_after": {
     "date": "2026-12-30",
-    "city": "Zagreb",
+    "city": "City of Zagreb",
     "temp_min_c": 0.7,
     "temp_max_c": 9.1,
     "humidity": 85,
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-28T00:28:36+01:00"
+    "fetched_at": "2026-12-28T05:43:29+01:00"
   }
 }
