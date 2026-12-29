@@ -6,6 +6,16 @@
   "events": {
     "events": [
       {
+        "id": "us7000u94w",
+        "title": "M5.0 Earthquake - southern Mid-Atlantic Ridge",
+        "category": "Earthquake",
+        "date": "2026-12-29T04:46:17.367000Z",
+        "coordinates": [
+          -13.7961,
+          -14.2084
+        ]
+      },
+      {
         "id": "us7000u928",
         "title": "M5.3 Earthquake - 86 km SSW of Acajutla, El Salvador",
         "category": "Earthquake",
@@ -144,77 +154,11 @@
           126.5033,
           5.326
         ]
-      },
-      {
-        "id": "us7000u8pv",
-        "title": "M5.3 Earthquake - South Sandwich Islands region",
-        "category": "Earthquake",
-        "date": "2026-12-26T21:29:20.884000Z",
-        "coordinates": [
-          -25.5328,
-          -58.7072
-        ]
       }
     ]
   },
   "asteroids": {
     "asteroids": [
-      {
-        "name": "(2015 XN)",
-        "hazardous": false,
-        "diameter_m": 90,
-        "close_approach_date": "2026-12-28",
-        "miss_distance_km": 19628957,
-        "velocity_kmh": 16690
-      },
-      {
-        "name": "(2020 AM)",
-        "hazardous": false,
-        "diameter_m": 68,
-        "close_approach_date": "2026-12-28",
-        "miss_distance_km": 25429328,
-        "velocity_kmh": 10181
-      },
-      {
-        "name": "(2018 YC2)",
-        "hazardous": false,
-        "diameter_m": 171,
-        "close_approach_date": "2026-12-28",
-        "miss_distance_km": 25486312,
-        "velocity_kmh": 149438
-      },
-      {
-        "name": "(2019 UT9)",
-        "hazardous": false,
-        "diameter_m": 1159,
-        "close_approach_date": "2026-12-28",
-        "miss_distance_km": 39377797,
-        "velocity_kmh": 68287
-      },
-      {
-        "name": "(2015 PP291)",
-        "hazardous": false,
-        "diameter_m": 1306,
-        "close_approach_date": "2026-12-28",
-        "miss_distance_km": 55820658,
-        "velocity_kmh": 76966
-      },
-      {
-        "name": "(2008 FS6)",
-        "hazardous": false,
-        "diameter_m": 198,
-        "close_approach_date": "2026-12-28",
-        "miss_distance_km": 67747418,
-        "velocity_kmh": 24153
-      },
-      {
-        "name": "(2009 SW171)",
-        "hazardous": false,
-        "diameter_m": 36,
-        "close_approach_date": "2026-12-28",
-        "miss_distance_km": 73327704,
-        "velocity_kmh": 25999
-      },
       {
         "name": "(2004 EU22)",
         "hazardous": false,
@@ -238,54 +182,214 @@
         "close_approach_date": "2026-12-29",
         "miss_distance_km": 71401543,
         "velocity_kmh": 85786
+      },
+      {
+        "name": "5693 (1993 EA)",
+        "hazardous": true,
+        "diameter_m": 2618,
+        "close_approach_date": "2026-12-30",
+        "miss_distance_km": 7939188,
+        "velocity_kmh": 61990
+      },
+      {
+        "name": "(2016 AG65)",
+        "hazardous": false,
+        "diameter_m": 124,
+        "close_approach_date": "2026-12-30",
+        "miss_distance_km": 43982562,
+        "velocity_kmh": 11792
+      },
+      {
+        "name": "(2016 AO9)",
+        "hazardous": false,
+        "diameter_m": 206,
+        "close_approach_date": "2026-12-31",
+        "miss_distance_km": 35820112,
+        "velocity_kmh": 87408
+      },
+      {
+        "name": "(2015 NG13)",
+        "hazardous": false,
+        "diameter_m": 62,
+        "close_approach_date": "2026-12-31",
+        "miss_distance_km": 47426684,
+        "velocity_kmh": 37696
+      },
+      {
+        "name": "(2017 DB)",
+        "hazardous": false,
+        "diameter_m": 24,
+        "close_approach_date": "2026-12-31",
+        "miss_distance_km": 53699516,
+        "velocity_kmh": 23331
+      },
+      {
+        "name": "(2014 UN114)",
+        "hazardous": false,
+        "diameter_m": 75,
+        "close_approach_date": "2026-12-31",
+        "miss_distance_km": 68514610,
+        "velocity_kmh": 67011
+      },
+      {
+        "name": "(2008 BX2)",
+        "hazardous": false,
+        "diameter_m": 113,
+        "close_approach_date": "2027-01-01",
+        "miss_distance_km": 16596667,
+        "velocity_kmh": 45686
       }
     ]
   },
   "weather": {
     "city": "Zagreb",
-    "temp_c": 4.8,
-    "feels_c": 3.7,
-    "humidity": 79,
-    "condition": "Clear",
-    "description": "clear sky",
-    "icon": "01n",
-    "wind_kmh": 5.5
+    "temp_c": 2.6,
+    "feels_c": 2.6,
+    "humidity": 87,
+    "condition": "Clouds",
+    "description": "broken clouds",
+    "icon": "04n",
+    "wind_kmh": 3.7
   },
   "forecast_today": {
     "date": "2026-12-29",
-    "city": "Zagreb",
-    "temp_min_c": 4.4,
-    "temp_max_c": 12.9,
-    "humidity": 76,
-    "condition": "Clear",
-    "description": "clear",
-    "icon": "01n",
-    "wind_kmh": 3.5,
-    "samples": 9
+    "city": "Donji grad",
+    "temp_min_c": 2.6,
+    "temp_max_c": 9.7,
+    "humidity": 78,
+    "condition": "Clouds",
+    "description": "clouds",
+    "icon": "04n",
+    "wind_kmh": 2.8,
+    "samples": 7
   },
   "forecast": {
     "date": "2026-12-30",
-    "city": "Zagreb",
-    "temp_min_c": 4.1,
-    "temp_max_c": 12.8,
+    "city": "Donji grad",
+    "temp_min_c": 4.2,
+    "temp_max_c": 11.9,
     "humidity": 85,
     "condition": "Clouds",
     "description": "broken clouds",
     "icon": "04d",
-    "wind_kmh": 7.7
+    "wind_kmh": 8.1
   },
   "forecast_day_after": {
     "date": "2026-12-31",
-    "city": "Zagreb",
+    "city": "Donji grad",
     "temp_min_c": 7.5,
-    "temp_max_c": 12.6,
-    "humidity": 78,
+    "temp_max_c": 12.4,
+    "humidity": 79,
     "condition": "Clouds",
-    "description": "overcast clouds",
+    "description": "broken clouds",
     "icon": "04d",
-    "wind_kmh": 16.2
+    "wind_kmh": 16.9
   },
   "uv": {
-    "error": "open-meteo request failed: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=45.8150&longitude=15.9819&hourly=uv_index&daily=uv_index_max&current=uv_index&timezone=Europe%2FZagreb&forecast_days=1"
+    "uv": 0.0,
+    "band": "low",
+    "daily_max": 1.6,
+    "peak_time": "2026-12-29T12:00",
+    "safe_minutes": null,
+    "skin_type": 2,
+    "hourly": [
+      {
+        "time": "2026-12-29T00:00",
+        "uv": 0.0
+      },
+      {
+        "time": "2026-12-29T01:00",
+        "uv": 0.0
+      },
+      {
+        "time": "2026-12-29T02:00",
+        "uv": 0.0
+      },
+      {
+        "time": "2026-12-29T03:00",
+        "uv": 0.0
+      },
+      {
+        "time": "2026-12-29T04:00",
+        "uv": 0.0
+      },
+      {
+        "time": "2026-12-29T05:00",
+        "uv": 0.0
+      },
+      {
+        "time": "2026-12-29T06:00",
+        "uv": 0.0
+      },
+      {
+        "time": "2026-12-29T07:00",
+        "uv": 0.0
+      },
+      {
+        "time": "2026-12-29T08:00",
+        "uv": 0.0
+      },
+      {
+        "time": "2026-12-29T09:00",
+        "uv": 0.3
+      },
+      {
+        "time": "2026-12-29T10:00",
+        "uv": 0.8
+      },
+      {
+        "time": "2026-12-29T11:00",
+        "uv": 1.2
+      },
+      {
+        "time": "2026-12-29T12:00",
+        "uv": 1.6
+      },
+      {
+        "time": "2026-12-29T13:00",
+        "uv": 1.6
+      },
+      {
+        "time": "2026-12-29T14:00",
+        "uv": 1.4
+      },
+      {
+        "time": "2026-12-29T15:00",
+        "uv": 0.8
+      },
+      {
+        "time": "2026-12-29T16:00",
+        "uv": 0.3
+      },
+      {
+        "time": "2026-12-29T17:00",
+        "uv": 0.0
+      },
+      {
+        "time": "2026-12-29T18:00",
+        "uv": 0.0
+      },
+      {
+        "time": "2026-12-29T19:00",
+        "uv": 0.0
+      },
+      {
+        "time": "2026-12-29T20:00",
+        "uv": 0.0
+      },
+      {
+        "time": "2026-12-29T21:00",
+        "uv": 0.0
+      },
+      {
+        "time": "2026-12-29T22:00",
+        "uv": 0.0
+      },
+      {
+        "time": "2026-12-29T23:00",
+        "uv": 0.0
+      }
+    ],
+    "fetched_at": "2026-12-29T06:53:00+01:00"
   }
 }
