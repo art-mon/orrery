@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "apod": {
-    "error": "HTTPSConnectionPool(host='api.nasa.gov', port=443): Read timed out. (read timeout=10)"
+    "error": "503 Server Error: Service Unavailable for url: https://api.nasa.gov/planetary/apod?api_key=yfd7roIVefAGFw0bhPilw6Wnby8oweeCEga8asPl"
   },
   "events": {
     "events": [
@@ -160,38 +160,6 @@
   "asteroids": {
     "asteroids": [
       {
-        "name": "(2016 AO9)",
-        "hazardous": false,
-        "diameter_m": 206,
-        "close_approach_date": "2026-12-31",
-        "miss_distance_km": 35820112,
-        "velocity_kmh": 87408
-      },
-      {
-        "name": "(2015 NG13)",
-        "hazardous": false,
-        "diameter_m": 62,
-        "close_approach_date": "2026-12-31",
-        "miss_distance_km": 47426684,
-        "velocity_kmh": 37696
-      },
-      {
-        "name": "(2017 DB)",
-        "hazardous": false,
-        "diameter_m": 24,
-        "close_approach_date": "2026-12-31",
-        "miss_distance_km": 53699516,
-        "velocity_kmh": 23331
-      },
-      {
-        "name": "(2014 UN114)",
-        "hazardous": false,
-        "diameter_m": 75,
-        "close_approach_date": "2026-12-31",
-        "miss_distance_km": 68514610,
-        "velocity_kmh": 67011
-      },
-      {
         "name": "(2008 BX2)",
         "hazardous": false,
         "diameter_m": 113,
@@ -238,158 +206,190 @@
         "close_approach_date": "2027-01-01",
         "miss_distance_km": 54551668,
         "velocity_kmh": 36633
+      },
+      {
+        "name": "613397 (2006 FE)",
+        "hazardous": false,
+        "diameter_m": 518,
+        "close_approach_date": "2027-01-01",
+        "miss_distance_km": 55690930,
+        "velocity_kmh": 51706
+      },
+      {
+        "name": "(2006 FE)",
+        "hazardous": false,
+        "diameter_m": 513,
+        "close_approach_date": "2027-01-01",
+        "miss_distance_km": 55690932,
+        "velocity_kmh": 51706
+      },
+      {
+        "name": "(2019 AJ8)",
+        "hazardous": false,
+        "diameter_m": 134,
+        "close_approach_date": "2027-01-01",
+        "miss_distance_km": 55852195,
+        "velocity_kmh": 52806
+      },
+      {
+        "name": "(2019 WR6)",
+        "hazardous": false,
+        "diameter_m": 297,
+        "close_approach_date": "2027-01-01",
+        "miss_distance_km": 66951903,
+        "velocity_kmh": 57020
       }
     ]
   },
   "weather": {
-    "city": "City of Zagreb",
-    "temp_c": 12.0,
-    "feels_c": 11.3,
-    "humidity": 76,
-    "condition": "Rain",
-    "description": "moderate rain",
-    "icon": "10n",
-    "wind_kmh": 5.5
+    "city": "Zagreb",
+    "temp_c": 7.6,
+    "feels_c": 5.0,
+    "humidity": 83,
+    "condition": "Clouds",
+    "description": "broken clouds",
+    "icon": "04n",
+    "wind_kmh": 14.8
   },
   "forecast_today": {
-    "date": "2026-12-31",
-    "city": "Donji grad",
-    "temp_min_c": 12.0,
-    "temp_max_c": 12.0,
-    "humidity": 76,
-    "condition": "Rain",
-    "description": "rain",
-    "icon": "10n",
-    "wind_kmh": 5.5,
-    "samples": 1
-  },
-  "forecast": {
     "date": "2027-01-01",
     "city": "Donji grad",
-    "temp_min_c": 3.4,
-    "temp_max_c": 11.6,
-    "humidity": 80,
+    "temp_min_c": 6.5,
+    "temp_max_c": 11.8,
+    "humidity": 79,
     "condition": "Clouds",
-    "description": "clear sky",
-    "icon": "01d",
-    "wind_kmh": 9.5
+    "description": "clouds",
+    "icon": "04n",
+    "wind_kmh": 10.3,
+    "samples": 8
   },
-  "forecast_day_after": {
+  "forecast": {
     "date": "2027-01-02",
     "city": "Donji grad",
-    "temp_min_c": 1.2,
-    "temp_max_c": 12,
-    "humidity": 93,
+    "temp_min_c": 0.4,
+    "temp_max_c": 12.1,
+    "humidity": 94,
     "condition": "Rain",
     "description": "moderate rain",
     "icon": "10d",
-    "wind_kmh": 14.9
+    "wind_kmh": 13.1
+  },
+  "forecast_day_after": {
+    "date": "2027-01-03",
+    "city": "Donji grad",
+    "temp_min_c": -0.5,
+    "temp_max_c": 0.9,
+    "humidity": 93,
+    "condition": "Snow",
+    "description": "overcast clouds",
+    "icon": "04d",
+    "wind_kmh": 6.7
   },
   "uv": {
     "uv": 0.0,
     "band": "low",
-    "daily_max": 1.3,
-    "peak_time": "2026-12-31T14:00",
+    "daily_max": 1.6,
+    "peak_time": "2027-01-01T12:00",
     "safe_minutes": null,
     "skin_type": 2,
     "hourly": [
       {
-        "time": "2026-12-31T00:00",
+        "time": "2027-01-01T00:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-31T01:00",
+        "time": "2027-01-01T01:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-31T02:00",
+        "time": "2027-01-01T02:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-31T03:00",
+        "time": "2027-01-01T03:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-31T04:00",
+        "time": "2027-01-01T04:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-31T05:00",
+        "time": "2027-01-01T05:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-31T06:00",
+        "time": "2027-01-01T06:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-31T07:00",
+        "time": "2027-01-01T07:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-31T08:00",
+        "time": "2027-01-01T08:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-31T09:00",
-        "uv": 0.1
-      },
-      {
-        "time": "2026-12-31T10:00",
+        "time": "2027-01-01T09:00",
         "uv": 0.2
       },
       {
-        "time": "2026-12-31T11:00",
+        "time": "2027-01-01T10:00",
+        "uv": 0.7
+      },
+      {
+        "time": "2027-01-01T11:00",
+        "uv": 1.4
+      },
+      {
+        "time": "2027-01-01T12:00",
+        "uv": 1.6
+      },
+      {
+        "time": "2027-01-01T13:00",
+        "uv": 1.6
+      },
+      {
+        "time": "2027-01-01T14:00",
+        "uv": 1.4
+      },
+      {
+        "time": "2027-01-01T15:00",
         "uv": 0.8
       },
       {
-        "time": "2026-12-31T12:00",
-        "uv": 0.8
+        "time": "2027-01-01T16:00",
+        "uv": 0.3
       },
       {
-        "time": "2026-12-31T13:00",
-        "uv": 0.6
-      },
-      {
-        "time": "2026-12-31T14:00",
-        "uv": 1.3
-      },
-      {
-        "time": "2026-12-31T15:00",
-        "uv": 0.2
-      },
-      {
-        "time": "2026-12-31T16:00",
-        "uv": 0.1
-      },
-      {
-        "time": "2026-12-31T17:00",
+        "time": "2027-01-01T17:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-31T18:00",
+        "time": "2027-01-01T18:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-31T19:00",
+        "time": "2027-01-01T19:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-31T20:00",
+        "time": "2027-01-01T20:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-31T21:00",
+        "time": "2027-01-01T21:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-31T22:00",
+        "time": "2027-01-01T22:00",
         "uv": 0.0
       },
       {
-        "time": "2026-12-31T23:00",
+        "time": "2027-01-01T23:00",
         "uv": 0.0
       }
     ],
-    "fetched_at": "2026-12-31T22:45:20+01:00"
+    "fetched_at": "2027-01-01T03:24:59+01:00"
   }
 }
