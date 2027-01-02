@@ -1,10 +1,20 @@
 {
   "generated": "2027-01-02",
   "apod": {
-    "error": "503 Server Error: Service Unavailable for url: https://api.nasa.gov/planetary/apod?api_key=yfd7roIVefAGFw0bhPilw6Wnby8oweeCEga8asPl"
+    "error": "HTTPSConnectionPool(host='api.nasa.gov', port=443): Read timed out. (read timeout=10)"
   },
   "events": {
     "events": [
+      {
+        "id": "us7000u9uc",
+        "title": "M5.1 Earthquake - Southwest Indian Ridge",
+        "category": "Earthquake",
+        "date": "2027-01-02T04:35:58.015000Z",
+        "coordinates": [
+          58.4697,
+          -31.2736
+        ]
+      },
       {
         "id": "us7000u9tn",
         "title": "M5.4 Earthquake - 80 km WNW of Kirakira, Solomon Islands",
@@ -144,16 +154,6 @@
           -174.4985,
           -21.4256
         ]
-      },
-      {
-        "id": "us7000u94w",
-        "title": "M5.0 Earthquake - southern Mid-Atlantic Ridge",
-        "category": "Earthquake",
-        "date": "2026-12-29T04:46:17.367000Z",
-        "coordinates": [
-          -13.7961,
-          -14.2084
-        ]
       }
     ]
   },
@@ -242,54 +242,54 @@
     ]
   },
   "weather": {
-    "city": "Zagreb",
-    "temp_c": 10.9,
-    "feels_c": 9.5,
-    "humidity": 55,
-    "condition": "Clear",
-    "description": "clear sky",
-    "icon": "01n",
-    "wind_kmh": 35.2
+    "city": "Donji grad",
+    "temp_c": 10.5,
+    "feels_c": 9.7,
+    "humidity": 80,
+    "condition": "Rain",
+    "description": "moderate rain",
+    "icon": "10d",
+    "wind_kmh": 14.8
   },
   "forecast_today": {
     "date": "2027-01-02",
     "city": "Zagreb",
-    "temp_min_c": 1.7,
-    "temp_max_c": 10.9,
-    "humidity": 85,
+    "temp_min_c": 5.8,
+    "temp_max_c": 11.8,
+    "humidity": 89,
     "condition": "Rain",
     "description": "rain",
-    "icon": "01n",
-    "wind_kmh": 16.3,
-    "samples": 8
+    "icon": "10d",
+    "wind_kmh": 14.5,
+    "samples": 6
   },
   "forecast": {
     "date": "2027-01-03",
     "city": "Zagreb",
-    "temp_min_c": -0.9,
-    "temp_max_c": 2.4,
-    "humidity": 92,
+    "temp_min_c": -0.8,
+    "temp_max_c": 4.4,
+    "humidity": 93,
     "condition": "Snow",
     "description": "light snow",
     "icon": "13d",
-    "wind_kmh": 5.4
+    "wind_kmh": 5.1
   },
   "forecast_day_after": {
     "date": "2027-01-04",
     "city": "Zagreb",
-    "temp_min_c": -3.5,
-    "temp_max_c": 1.2,
+    "temp_min_c": -4,
+    "temp_max_c": 2.5,
     "humidity": 91,
     "condition": "Clouds",
-    "description": "broken clouds",
-    "icon": "04d",
-    "wind_kmh": 8.1
+    "description": "scattered clouds",
+    "icon": "03d",
+    "wind_kmh": 9.2
   },
   "uv": {
     "uv": 0.0,
     "band": "low",
     "daily_max": 0.1,
-    "peak_time": "2027-01-02T09:00",
+    "peak_time": "2027-01-02T10:00",
     "safe_minutes": null,
     "skin_type": 2,
     "hourly": [
@@ -331,7 +331,7 @@
       },
       {
         "time": "2027-01-02T09:00",
-        "uv": 0.1
+        "uv": 0.0
       },
       {
         "time": "2027-01-02T10:00",
@@ -355,7 +355,7 @@
       },
       {
         "time": "2027-01-02T15:00",
-        "uv": 0.0
+        "uv": 0.1
       },
       {
         "time": "2027-01-02T16:00",
@@ -390,6 +390,6 @@
         "uv": 0.0
       }
     ],
-    "fetched_at": "2027-01-02T01:27:18+01:00"
+    "fetched_at": "2027-01-02T08:28:49+01:00"
   }
 }
