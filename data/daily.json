@@ -1,10 +1,30 @@
 {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "apod": {
-    "error": "HTTPSConnectionPool(host='api.nasa.gov', port=443): Read timed out. (read timeout=10)"
+    "error": "503 Server Error: Service Unavailable for url: https://api.nasa.gov/planetary/apod?api_key=yfd7roIVefAGFw0bhPilw6Wnby8oweeCEga8asPl"
   },
   "events": {
     "events": [
+      {
+        "id": "us7000u9tn",
+        "title": "M5.4 Earthquake - 80 km WNW of Kirakira, Solomon Islands",
+        "category": "Earthquake",
+        "date": "2027-01-01T22:43:33.385000Z",
+        "coordinates": [
+          161.2215,
+          -10.2383
+        ]
+      },
+      {
+        "id": "us7000u9t0",
+        "title": "M5.2 Earthquake - 117 km SSE of Pangai, Tonga",
+        "category": "Earthquake",
+        "date": "2027-01-01T20:35:32.406000Z",
+        "coordinates": [
+          -173.8909,
+          -20.7776
+        ]
+      },
       {
         "id": "us7000u9qi",
         "title": "M5.0 Earthquake - southeast of the Loyalty Islands",
@@ -134,262 +154,242 @@
           -13.7961,
           -14.2084
         ]
-      },
-      {
-        "id": "us7000u928",
-        "title": "M5.3 Earthquake - 86 km SSW of Acajutla, El Salvador",
-        "category": "Earthquake",
-        "date": "2026-12-28T19:48:14.766000Z",
-        "coordinates": [
-          -90.1782,
-          12.8949
-        ]
-      },
-      {
-        "id": "us7000u91t",
-        "title": "M5.1 Earthquake - 61 km WSW of Ternate, Indonesia",
-        "category": "Earthquake",
-        "date": "2026-12-28T18:45:33.494000Z",
-        "coordinates": [
-          126.9013,
-          0.5208
-        ]
       }
     ]
   },
   "asteroids": {
     "asteroids": [
       {
-        "name": "(2008 BX2)",
+        "name": "(2019 YP3)",
         "hazardous": false,
-        "diameter_m": 113,
-        "close_approach_date": "2027-01-01",
-        "miss_distance_km": 16596667,
-        "velocity_kmh": 45686
+        "diameter_m": 43,
+        "close_approach_date": "2027-01-02",
+        "miss_distance_km": 7844568,
+        "velocity_kmh": 43204
       },
       {
-        "name": "(2004 XO29)",
-        "hazardous": false,
-        "diameter_m": 380,
-        "close_approach_date": "2027-01-01",
-        "miss_distance_km": 28424827,
-        "velocity_kmh": 96062
+        "name": "(2018 PK24)",
+        "hazardous": true,
+        "diameter_m": 257,
+        "close_approach_date": "2027-01-02",
+        "miss_distance_km": 46896185,
+        "velocity_kmh": 58638
       },
       {
-        "name": "(2013 FZ7)",
+        "name": "(2018 LG4)",
         "hazardous": false,
-        "diameter_m": 156,
-        "close_approach_date": "2027-01-01",
-        "miss_distance_km": 34546825,
-        "velocity_kmh": 30303
+        "diameter_m": 24,
+        "close_approach_date": "2027-01-02",
+        "miss_distance_km": 48409782,
+        "velocity_kmh": 39756
       },
       {
-        "name": "(2007 YN56)",
-        "hazardous": false,
-        "diameter_m": 149,
-        "close_approach_date": "2027-01-01",
-        "miss_distance_km": 47442277,
-        "velocity_kmh": 74296
+        "name": "152561 (1991 RB)",
+        "hazardous": true,
+        "diameter_m": 900,
+        "close_approach_date": "2027-01-02",
+        "miss_distance_km": 54230210,
+        "velocity_kmh": 35579
       },
       {
-        "name": "163454 (2002 RN129)",
+        "name": "(2017 BH3)",
         "hazardous": false,
-        "diameter_m": 895,
-        "close_approach_date": "2027-01-01",
-        "miss_distance_km": 51061712,
-        "velocity_kmh": 68259
+        "diameter_m": 86,
+        "close_approach_date": "2027-01-02",
+        "miss_distance_km": 55077418,
+        "velocity_kmh": 22045
       },
       {
-        "name": "(2017 EH1)",
-        "hazardous": false,
-        "diameter_m": 131,
-        "close_approach_date": "2027-01-01",
-        "miss_distance_km": 54551668,
-        "velocity_kmh": 36633
+        "name": "(2011 YG6)",
+        "hazardous": true,
+        "diameter_m": 360,
+        "close_approach_date": "2027-01-02",
+        "miss_distance_km": 63305533,
+        "velocity_kmh": 92790
       },
       {
-        "name": "613397 (2006 FE)",
+        "name": "(2010 AF)",
         "hazardous": false,
-        "diameter_m": 518,
-        "close_approach_date": "2027-01-01",
-        "miss_distance_km": 55690930,
-        "velocity_kmh": 51706
+        "diameter_m": 59,
+        "close_approach_date": "2027-01-03",
+        "miss_distance_km": 16561903,
+        "velocity_kmh": 47599
       },
       {
-        "name": "(2006 FE)",
+        "name": "(2015 YD10)",
         "hazardous": false,
-        "diameter_m": 513,
-        "close_approach_date": "2027-01-01",
-        "miss_distance_km": 55690932,
-        "velocity_kmh": 51706
+        "diameter_m": 103,
+        "close_approach_date": "2027-01-03",
+        "miss_distance_km": 21124485,
+        "velocity_kmh": 46806
       },
       {
-        "name": "(2019 AJ8)",
+        "name": "(2019 AY3)",
         "hazardous": false,
-        "diameter_m": 134,
-        "close_approach_date": "2027-01-01",
-        "miss_distance_km": 55852195,
-        "velocity_kmh": 52806
+        "diameter_m": 102,
+        "close_approach_date": "2027-01-04",
+        "miss_distance_km": 7640726,
+        "velocity_kmh": 71974
       },
       {
-        "name": "(2019 WR6)",
-        "hazardous": false,
-        "diameter_m": 297,
-        "close_approach_date": "2027-01-01",
-        "miss_distance_km": 66951903,
-        "velocity_kmh": 57020
+        "name": "(2017 AE3)",
+        "hazardous": true,
+        "diameter_m": 248,
+        "close_approach_date": "2027-01-04",
+        "miss_distance_km": 17903037,
+        "velocity_kmh": 80019
       }
     ]
   },
   "weather": {
     "city": "Zagreb",
-    "temp_c": 4.8,
-    "feels_c": 3.1,
-    "humidity": 85,
+    "temp_c": 10.9,
+    "feels_c": 9.5,
+    "humidity": 55,
     "condition": "Clear",
     "description": "clear sky",
     "icon": "01n",
-    "wind_kmh": 7.4
+    "wind_kmh": 35.2
   },
   "forecast_today": {
-    "date": "2027-01-01",
-    "city": "Zagreb",
-    "temp_min_c": 4.8,
-    "temp_max_c": 6.1,
-    "humidity": 84,
-    "condition": "Clouds",
-    "description": "clouds",
-    "icon": "01n",
-    "wind_kmh": 13.0,
-    "samples": 2
-  },
-  "forecast": {
     "date": "2027-01-02",
     "city": "Zagreb",
-    "temp_min_c": 5.5,
-    "temp_max_c": 10.1,
-    "humidity": 92,
+    "temp_min_c": 1.7,
+    "temp_max_c": 10.9,
+    "humidity": 85,
     "condition": "Rain",
-    "description": "moderate rain",
-    "icon": "10d",
-    "wind_kmh": 14.0
+    "description": "rain",
+    "icon": "01n",
+    "wind_kmh": 16.3,
+    "samples": 8
   },
-  "forecast_day_after": {
+  "forecast": {
     "date": "2027-01-03",
     "city": "Zagreb",
-    "temp_min_c": -2.0,
-    "temp_max_c": 3.1,
-    "humidity": 94,
+    "temp_min_c": -0.9,
+    "temp_max_c": 2.4,
+    "humidity": 92,
+    "condition": "Snow",
+    "description": "light snow",
+    "icon": "13d",
+    "wind_kmh": 5.4
+  },
+  "forecast_day_after": {
+    "date": "2027-01-04",
+    "city": "Zagreb",
+    "temp_min_c": -3.5,
+    "temp_max_c": 1.2,
+    "humidity": 91,
     "condition": "Clouds",
-    "description": "overcast clouds",
+    "description": "broken clouds",
     "icon": "04d",
-    "wind_kmh": 3.8
+    "wind_kmh": 8.1
   },
   "uv": {
     "uv": 0.0,
     "band": "low",
-    "daily_max": 1.6,
-    "peak_time": "2027-01-01T12:00",
+    "daily_max": 0.1,
+    "peak_time": "2027-01-02T09:00",
     "safe_minutes": null,
     "skin_type": 2,
     "hourly": [
       {
-        "time": "2027-01-01T00:00",
+        "time": "2027-01-02T00:00",
         "uv": 0.0
       },
       {
-        "time": "2027-01-01T01:00",
+        "time": "2027-01-02T01:00",
         "uv": 0.0
       },
       {
-        "time": "2027-01-01T02:00",
+        "time": "2027-01-02T02:00",
         "uv": 0.0
       },
       {
-        "time": "2027-01-01T03:00",
+        "time": "2027-01-02T03:00",
         "uv": 0.0
       },
       {
-        "time": "2027-01-01T04:00",
+        "time": "2027-01-02T04:00",
         "uv": 0.0
       },
       {
-        "time": "2027-01-01T05:00",
+        "time": "2027-01-02T05:00",
         "uv": 0.0
       },
       {
-        "time": "2027-01-01T06:00",
+        "time": "2027-01-02T06:00",
         "uv": 0.0
       },
       {
-        "time": "2027-01-01T07:00",
+        "time": "2027-01-02T07:00",
         "uv": 0.0
       },
       {
-        "time": "2027-01-01T08:00",
+        "time": "2027-01-02T08:00",
         "uv": 0.0
       },
       {
-        "time": "2027-01-01T09:00",
-        "uv": 0.2
+        "time": "2027-01-02T09:00",
+        "uv": 0.1
       },
       {
-        "time": "2027-01-01T10:00",
-        "uv": 0.3
+        "time": "2027-01-02T10:00",
+        "uv": 0.1
       },
       {
-        "time": "2027-01-01T11:00",
-        "uv": 1.4
+        "time": "2027-01-02T11:00",
+        "uv": 0.1
       },
       {
-        "time": "2027-01-01T12:00",
-        "uv": 1.6
+        "time": "2027-01-02T12:00",
+        "uv": 0.1
       },
       {
-        "time": "2027-01-01T13:00",
-        "uv": 1.6
+        "time": "2027-01-02T13:00",
+        "uv": 0.1
       },
       {
-        "time": "2027-01-01T14:00",
-        "uv": 1.4
+        "time": "2027-01-02T14:00",
+        "uv": 0.1
       },
       {
-        "time": "2027-01-01T15:00",
-        "uv": 0.7
-      },
-      {
-        "time": "2027-01-01T16:00",
-        "uv": 0.3
-      },
-      {
-        "time": "2027-01-01T17:00",
+        "time": "2027-01-02T15:00",
         "uv": 0.0
       },
       {
-        "time": "2027-01-01T18:00",
+        "time": "2027-01-02T16:00",
         "uv": 0.0
       },
       {
-        "time": "2027-01-01T19:00",
+        "time": "2027-01-02T17:00",
         "uv": 0.0
       },
       {
-        "time": "2027-01-01T20:00",
+        "time": "2027-01-02T18:00",
         "uv": 0.0
       },
       {
-        "time": "2027-01-01T21:00",
+        "time": "2027-01-02T19:00",
         "uv": 0.0
       },
       {
-        "time": "2027-01-01T22:00",
+        "time": "2027-01-02T20:00",
         "uv": 0.0
       },
       {
-        "time": "2027-01-01T23:00",
+        "time": "2027-01-02T21:00",
+        "uv": 0.0
+      },
+      {
+        "time": "2027-01-02T22:00",
+        "uv": 0.0
+      },
+      {
+        "time": "2027-01-02T23:00",
         "uv": 0.0
       }
     ],
-    "fetched_at": "2027-01-01T19:42:54+01:00"
+    "fetched_at": "2027-01-02T01:27:18+01:00"
   }
 }
